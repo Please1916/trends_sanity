@@ -1,0 +1,88 @@
+# Page snapshot
+
+```yaml
+- main [ref=e5]:
+  - generic [ref=e7]:
+    - generic [ref=e8]:
+      - paragraph [ref=e10]: Welcome Sanjeet
+      - paragraph [ref=e11]: Choose an account role to continue
+    - generic [ref=e12]:
+      - generic [ref=e13] [cursor=pointer]:
+        - generic [ref=e14]:
+          - paragraph [ref=e16]: I
+          - generic [ref=e17]: IMPETUS
+          - generic [ref=e21]: vendor
+        - generic [ref=e22]:
+          - generic [ref=e26]: Current
+          - img [ref=e27]
+      - generic [ref=e31] [cursor=pointer]:
+        - generic [ref=e32]:
+          - paragraph [ref=e34]: I
+          - generic [ref=e35]: IMPETUS
+          - generic [ref=e39]: odm-buyer
+        - generic [ref=e40]:
+          - generic [ref=e44]: Current
+          - img [ref=e45]
+      - generic [ref=e49] [cursor=pointer]:
+        - generic [ref=e50]:
+          - paragraph [ref=e52]: I
+          - generic [ref=e53]: IMPETUS
+          - generic [ref=e57]: odm-cluster
+        - generic [ref=e58]:
+          - generic [ref=e62]: Current
+          - img [ref=e63]
+      - generic [ref=e67] [cursor=pointer]:
+        - generic [ref=e68]:
+          - paragraph [ref=e70]: S
+          - generic [ref=e71]: Shein
+          - generic [ref=e75]: vendor
+        - img [ref=e77]
+      - generic [ref=e81] [cursor=pointer]:
+        - generic [ref=e82]:
+          - paragraph [ref=e84]: S
+          - generic [ref=e85]: Shein
+          - generic [ref=e89]: odm-buyer
+        - img [ref=e91]
+      - generic [ref=e95] [cursor=pointer]:
+        - generic [ref=e96]:
+          - paragraph [ref=e98]: S
+          - generic [ref=e99]: Shein
+          - generic [ref=e103]: odm-cluster
+        - img [ref=e105]
+      - generic [ref=e109] [cursor=pointer]:
+        - generic [ref=e110]:
+          - paragraph [ref=e112]: S
+          - generic [ref=e113]: Shein
+          - generic [ref=e117]: studio-ops
+        - img [ref=e119]
+      - generic [ref=e123] [cursor=pointer]:
+        - generic [ref=e124]:
+          - paragraph [ref=e126]: S
+          - generic [ref=e127]: Shein
+          - generic [ref=e131]: odm-procuro-admin
+        - img [ref=e133]
+      - generic [ref=e137] [cursor=pointer]:
+        - generic [ref=e138]:
+          - paragraph [ref=e140]: S
+          - generic [ref=e141]: Shein
+          - generic [ref=e145]: ril-opex
+        - img [ref=e147]
+      - generic [ref=e151] [cursor=pointer]:
+        - generic [ref=e152]:
+          - paragraph [ref=e154]: A
+          - generic [ref=e155]: Ajio
+          - generic [ref=e159]: odm-buyer
+        - img [ref=e161]
+      - generic [ref=e165] [cursor=pointer]:
+        - generic [ref=e166]:
+          - paragraph [ref=e168]: A
+          - generic [ref=e169]: Ajio
+          - generic [ref=e173]: odm-cluster
+        - img [ref=e175]
+      - generic [ref=e179] [cursor=pointer]:
+        - generic [ref=e180]:
+          - paragraph [ref=e182]: A
+          - generic [ref=e183]: Ajio
+          - generic [ref=e187]: vendor
+        - img [ref=e189]
+```

@@ -1,0 +1,21 @@
+📊 Theme to search: CASUALWEAR-H1-SHORTS
+📍 After IMPETUS vendor click: https://platform.impetusz0.de/workspace
+📍 After SUP1012 click: https://platform.impetusz0.de/workspace?view=suppliers
+📍 Navigated to ODM: https://platform.impetusz0.de/uvp/odm
+🔍 Searched for: CASUALWEAR-H1-SHORTS
+✅ Clicked View button
+📍 Detail page URL: https://platform.impetusz0.de/uvp/odm/details?moodboardId=MB/260226/0009&tab=0&moodboardStatus=ACTIVE
+✅ Scrolled to Applicable Bricks section
+✅ Clicked Submit button in Applicable Bricks
+📝 Vendor Style Code: VSC-1774273267209
+✅ Filled Vendor Style Code: VSC-1774273267209
+🔍 Typed 620 in HSN dropdown
+✅ Selected HSN Code: 61032200
+🔽 Opened Size Range dropdown
+✅ Selected Size Range: 28 - 44 (MW Waist)
+🔽 Opened Available Sizes dropdown
+✅ Selected size: 30
+✅ Clicked Apply for Available Sizes
+✅ Uploaded design image
+
+🎨 Adding colorway: AQUA

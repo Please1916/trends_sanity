@@ -1,0 +1,8 @@
+✅ RA ID ascending sort verified
+✅ RA ID descending sort verified
+✅ Brand ascending sort verified
+✅ Brand descending sort verified
+✅ Hit ascending sort verified
+✅ Hit descending sort verified
+
+✅ All sorting validations passed!

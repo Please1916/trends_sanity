@@ -1,0 +1,12 @@
+📊 Theme to search: CASUALWEAR-H1-SHORTS
+📋 Total rows found: 1
+✅ Match found at row 0: CASUALWEAR-H1-SHORTS
+🔗 Clicked share icon
+📦 Share dialog opened
+✅ Clicked "Share moodboards to single vendor"
+🔽 Clicked vendor input to open dropdown
+🔍 Typed SUP1012 to filter
+✅ Selected vendor: MARS FASHIONS - SUP1012
+✅ Clicked Share button
+
+✅ TC14 — Inspiration shared to MARS FASHIONS - SUP1012 successfully!

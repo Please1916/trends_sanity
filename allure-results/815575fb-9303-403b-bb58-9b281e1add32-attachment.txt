@@ -1,0 +1,7 @@
+📋 Total rows found: 1
+  Row 0: Theme=[CASUALWEAR-H3-SHIRTS]
+🔗 Clicking Inspiration ID: MB/260314/0002
+📍 Current URL: https://platform.impetusz0.de/uvp/odm/details?moodboardId=MB/260314/0002&tab=0
+✅ FTF Generated section is present for: MB/260314/0002
+
+✅ ODM FTF Generated verified successfully!

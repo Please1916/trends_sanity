@@ -1,0 +1,50 @@
+📊 Theme to search: CASUALWEAR-H1-SHORTS
+📍 After IMPETUS vendor click: https://platform.impetusz0.de/workspace
+📍 After SUP1012 click: https://platform.impetusz0.de/vendor/brands
+📍 Navigated to ODM: https://platform.impetusz0.de/uvp/odm
+🔍 Searched for: CASUALWEAR-H1-SHORTS
+✅ Clicked View button
+📍 Detail page URL: https://platform.impetusz0.de/uvp/odm/details?moodboardId=MB/260226/0009&tab=0&moodboardStatus=ACTIVE
+✅ Scrolled to Applicable Bricks section
+✅ Clicked Submit button in Applicable Bricks
+📝 Vendor Style Code: VSC-1774520903953
+✅ Filled Vendor Style Code: VSC-1774520903953
+🔍 Typed 620 in HSN dropdown
+✅ Selected HSN Code: 61032200
+✅ Selected Size Range: 28 - 44 (MW Waist)
+✅ Selected size: 30
+✅ Clicked Apply for Available Sizes
+✅ Uploaded design image
+
+🎨 Adding colorway: AQUA
+✅ Uploaded file: IMG1.jpg
+✅ Selected SAP ID: AQUA
+✅ Entered cost: 333
+
+🎨 Adding colorway: ROSE GOLD
+✅ Uploaded file: rosegold.jpeg
+✅ Selected SAP ID: ROSE GOLD
+✅ Entered cost: 350
+
+🎨 Adding colorway: PISTA GREEN
+✅ Uploaded file: green.jpeg
+✅ Selected SAP ID: PISTA GREEN
+✅ Entered cost: 370
+✅ Clicked Upload button
+✅ Filled Fabric Composition: cotton90%
+✅ Filled Thread Count/GSM: 120/100
+✅ Filled Cost per unit: 100
+✅ Filled Quantity: 100
+✅ Selected UOM: KG
+✅ Filled cost-0: 10
+✅ Filled cost-1: 10
+✅ Filled cost-2: 10
+✅ Filled cost-3: 10
+✅ Filled cost-4: 10
+✅ Filled margin-0: 10
+✅ Filled margin-1: 10
+✅ Filled margin-2: 10
+✅ Clicked Submit button
+✅ Toast: Successfully submitted the design
+
+✅ TC15 — Design submitted successfully!

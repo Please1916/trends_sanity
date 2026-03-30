@@ -1,0 +1,13 @@
+✅ Read 1 rows from RA sheet
+📊 First row: {
+  RAID: 'RA-260205-0001',
+  Format: 'TRENDS',
+  Brand: 'ALTHEORY BY AZORTE',
+  Season: 'SS-25',
+  Hit: 'H1'
+}
+
+🔍 Validating: RA ID=RA-260205-0001 | Format=TRENDS | Brand=ALTHEORY BY AZORTE | Season=SS-25 | Hit=H1
+✅ Match found: RA-260205-0001 | TRENDS | ALTHEORY BY AZORTE | SS-25 | H1
+
+✅ All Excel RA rows validated successfully against UI!

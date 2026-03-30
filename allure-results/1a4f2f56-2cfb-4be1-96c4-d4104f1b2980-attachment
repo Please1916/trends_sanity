@@ -1,0 +1,780 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Impetus" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: Impetus
+      - navigation "side-navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]:
+                - img [ref=e19]
+                - generic [ref=e21]: Purchasing
+              - img [ref=e22]
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e27] [cursor=pointer]:
+              - generic [ref=e28]:
+                - img [ref=e29]
+                - generic [ref=e31]: Intell INR
+              - img [ref=e32]
+        - list [ref=e34]:
+          - listitem [ref=e35]:
+            - link "Store Utility" [ref=e36] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/invoice
+              - generic [ref=e39]:
+                - img [ref=e40]
+                - generic [ref=e42]: Store Utility
+        - list [ref=e43]:
+          - listitem [ref=e44]:
+            - link "IntelliStore" [ref=e45] [cursor=pointer]:
+              - /url: https://scan-recv.impetusz0.de/
+              - generic [ref=e48]:
+                - img [ref=e49]
+                - generic [ref=e51]: IntelliStore
+        - list [ref=e52]:
+          - listitem [ref=e53]:
+            - link "IntelliMake" [ref=e54] [cursor=pointer]:
+              - /url: https://scan-make.impetusz0.de/
+              - generic [ref=e57]:
+                - img [ref=e58]
+                - generic [ref=e61]: IntelliMake
+        - list [ref=e62]:
+          - listitem [ref=e63]:
+            - generic [ref=e65] [cursor=pointer]:
+              - generic [ref=e66]:
+                - img [ref=e67]
+                - generic [ref=e69]: UVP
+              - img [ref=e70]
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - generic [ref=e75] [cursor=pointer]:
+              - generic [ref=e76]:
+                - img [ref=e77]
+                - generic [ref=e79]: Analytics
+              - img [ref=e80]
+        - list [ref=e82]:
+          - listitem:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - generic: Settings
+      - generic [ref=e83]:
+        - generic [ref=e86] [cursor=pointer]:
+          - img [ref=e88]
+          - generic [ref=e90]: Notification
+          - generic [ref=e92]: "+2"
+        - navigation "side-navigation" [ref=e94]:
+          - list [ref=e95]:
+            - listitem [ref=e96]:
+              - generic [ref=e99] [cursor=pointer]:
+                - img [ref=e100]
+                - generic [ref=e102]: Ask Impetus
+          - list [ref=e103]:
+            - listitem [ref=e104]:
+              - link "Support" [ref=e105] [cursor=pointer]:
+                - /url: https://instadesk.impetusz0.de/tickets
+                - generic [ref=e108]:
+                  - img [ref=e109]
+                  - generic [ref=e111]: Support
+        - generic [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: SS
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - generic "Sanjeet Sharma" [ref=e117]
+              - paragraph [ref=e118]: odm-buyer
+            - img [ref=e119]
+    - main [ref=e121]:
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - generic [ref=e124]:
+            - img [ref=e125]
+            - paragraph [ref=e127]: Back
+            - paragraph [ref=e129]: "Inspiration ID : MB/260226/0009"
+          - button "Share" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]:
+              - img [ref=e133]
+              - text: Share
+        - generic [ref=e136]:
+          - paragraph [ref=e137]: Bricks
+          - generic [ref=e138]:
+            - paragraph [ref=e140]:
+              - text: Theme
+              - generic [ref=e141]: CASUALWEAR-H1-SHORTS
+            - paragraph [ref=e143]:
+              - text: Expiry Date
+              - generic [ref=e144]: Feb 24, 2036
+          - generic [ref=e146]:
+            - paragraph [ref=e148]:
+              - text: Segment
+              - generic [ref=e149]: MENS CASUAL
+            - paragraph [ref=e151]:
+              - text: Family
+              - generic [ref=e152]: CASUAL WEAR
+            - paragraph [ref=e154]:
+              - text: Brick
+              - generic [ref=e155]: SHORTS
+            - paragraph [ref=e157]:
+              - text: Top Brick
+              - generic [ref=e158]: N/A
+            - paragraph [ref=e160]:
+              - text: Class Name
+              - generic [ref=e161]: BOTTOMS
+            - paragraph [ref=e163]:
+              - text: Brick Name
+              - generic [ref=e164]: SHORTS
+            - paragraph [ref=e166]:
+              - text: Enrichment
+              - generic [ref=e167]: N/A
+            - paragraph [ref=e169]:
+              - text: Brand
+              - generic [ref=e170]: ALTHEORY BY AZORTE
+            - paragraph [ref=e172]:
+              - text: Fit
+              - generic [ref=e173]: BAGGY
+        - generic [ref=e174]:
+          - paragraph [ref=e175]: Uploaded Inspiration
+          - paragraph [ref=e176]:
+            - text: Please wait we are loading ...
+            - img [ref=e177]
+        - generic [ref=e179]:
+          - paragraph [ref=e180]: Submitted by vendors
+          - table [ref=e185]:
+            - rowgroup [ref=e186]:
+              - row "Inspiration ID Vendor Style Code Brand PLM Style ID Vendor Name Vendor ID Submission Date Cluster Approval Date Buyer Approval Date Family Class Name Brick Name Top Brick Brick Enrichment Colorways Submitted Colorways Selected Target Cost Vendor Cost ex GST Quantity Requested Vendor Capacity Status Fabric Composition Thread Count/GSM" [ref=e187]:
+                - columnheader "Inspiration ID" [ref=e188] [cursor=pointer]:
+                  - generic [ref=e189]:
+                    - generic [ref=e190]: Inspiration ID
+                    - img [ref=e192]
+                - columnheader "Vendor Style Code" [ref=e194]:
+                  - generic [ref=e196]: Vendor Style Code
+                - columnheader "Brand" [ref=e197] [cursor=pointer]:
+                  - generic [ref=e198]:
+                    - generic [ref=e199]: Brand
+                    - img [ref=e201]
+                - columnheader "PLM Style ID" [ref=e203]:
+                  - generic [ref=e205]: PLM Style ID
+                - columnheader "Vendor Name" [ref=e206] [cursor=pointer]:
+                  - generic [ref=e207]:
+                    - generic [ref=e208]: Vendor Name
+                    - img [ref=e210]
+                - columnheader "Vendor ID" [ref=e212] [cursor=pointer]:
+                  - generic [ref=e213]:
+                    - generic [ref=e214]: Vendor ID
+                    - img [ref=e216]
+                - columnheader "Submission Date" [ref=e218] [cursor=pointer]:
+                  - generic [ref=e219]:
+                    - generic [ref=e220]: Submission Date
+                    - img [ref=e222]
+                - columnheader "Cluster Approval Date" [ref=e224] [cursor=pointer]:
+                  - generic [ref=e225]:
+                    - generic [ref=e226]: Cluster Approval Date
+                    - img [ref=e228]
+                - columnheader "Buyer Approval Date" [ref=e230] [cursor=pointer]:
+                  - generic [ref=e231]:
+                    - generic [ref=e232]: Buyer Approval Date
+                    - img [ref=e234]
+                - columnheader "Family" [ref=e236] [cursor=pointer]:
+                  - generic [ref=e237]:
+                    - generic [ref=e238]: Family
+                    - img [ref=e240]
+                - columnheader "Class Name" [ref=e242] [cursor=pointer]:
+                  - generic [ref=e243]:
+                    - generic [ref=e244]: Class Name
+                    - img [ref=e246]
+                - columnheader "Brick Name" [ref=e248] [cursor=pointer]:
+                  - generic [ref=e249]:
+                    - generic [ref=e250]: Brick Name
+                    - img [ref=e252]
+                - columnheader "Top Brick" [ref=e254] [cursor=pointer]:
+                  - generic [ref=e255]:
+                    - generic [ref=e256]: Top Brick
+                    - img [ref=e258]
+                - columnheader "Brick" [ref=e260] [cursor=pointer]:
+                  - generic [ref=e261]:
+                    - generic [ref=e262]: Brick
+                    - img [ref=e264]
+                - columnheader "Enrichment" [ref=e266] [cursor=pointer]:
+                  - generic [ref=e267]:
+                    - generic [ref=e268]: Enrichment
+                    - img [ref=e270]
+                - columnheader "Colorways Submitted" [ref=e272]:
+                  - generic [ref=e274]: Colorways Submitted
+                - columnheader "Colorways Selected" [ref=e275]:
+                  - generic [ref=e277]: Colorways Selected
+                - columnheader "Target Cost" [ref=e278]:
+                  - generic [ref=e280]: Target Cost
+                - columnheader "Vendor Cost ex GST" [ref=e281]:
+                  - generic [ref=e283]: Vendor Cost ex GST
+                - columnheader "Quantity Requested" [ref=e284]:
+                  - generic [ref=e286]: Quantity Requested
+                - columnheader "Vendor Capacity" [ref=e287]:
+                  - generic [ref=e289]: Vendor Capacity
+                - columnheader "Status" [ref=e290]:
+                  - generic [ref=e292]: Status
+                - columnheader "Fabric Composition" [ref=e293] [cursor=pointer]:
+                  - generic [ref=e294]:
+                    - generic [ref=e295]: Fabric Composition
+                    - img [ref=e297]
+                - columnheader "Thread Count/GSM" [ref=e299] [cursor=pointer]:
+                  - generic [ref=e300]:
+                    - generic [ref=e301]: Thread Count/GSM
+                    - img [ref=e303]
+            - rowgroup [ref=e305]:
+              - row "MB/260226/0009 testmahesh1 ALTHEORY BY AZORTE ASS25ZCCWAT4675 Manasa R 32140590 Feb 27, 2026 Feb 27, 2026 Mar 03, 2026 CASUAL WEAR BOTTOMS SHORTS N/A SHORTS N/A 4 2 300 -- 100 0 BUYER APPROVED cotton 90% 230/120" [ref=e306]:
+                - cell "MB/260226/0009" [ref=e307]:
+                  - generic [ref=e309] [cursor=pointer]:
+                    - img [ref=e310]
+                    - generic [ref=e311]: MB/260226/0009
+                - cell "testmahesh1" [ref=e312]:
+                  - paragraph [ref=e314]: testmahesh1
+                - cell "ALTHEORY BY AZORTE" [ref=e315]:
+                  - paragraph [ref=e317]: ALTHEORY BY AZORTE
+                - cell "ASS25ZCCWAT4675" [ref=e318]:
+                  - generic [ref=e320] [cursor=pointer]: ASS25ZCCWAT4675
+                - cell "Manasa R" [ref=e321]:
+                  - paragraph [ref=e323]: Manasa R
+                - cell "32140590" [ref=e324]:
+                  - generic [ref=e326] [cursor=pointer]: "32140590"
+                - cell "Feb 27, 2026" [ref=e327]:
+                  - paragraph [ref=e329]: Feb 27, 2026
+                - cell "Feb 27, 2026" [ref=e330]:
+                  - paragraph [ref=e332]: Feb 27, 2026
+                - cell "Mar 03, 2026" [ref=e333]:
+                  - paragraph [ref=e335]: Mar 03, 2026
+                - cell "CASUAL WEAR" [ref=e336]:
+                  - paragraph [ref=e338]: CASUAL WEAR
+                - cell "BOTTOMS" [ref=e339]:
+                  - paragraph [ref=e341]: BOTTOMS
+                - cell "SHORTS" [ref=e342]:
+                  - paragraph [ref=e344]: SHORTS
+                - cell "N/A" [ref=e345]:
+                  - paragraph [ref=e347]: N/A
+                - cell "SHORTS" [ref=e348]:
+                  - paragraph [ref=e350]: SHORTS
+                - cell "N/A" [ref=e351]:
+                  - paragraph [ref=e353]: N/A
+                - cell "4" [ref=e354]:
+                  - generic [ref=e356] [cursor=pointer]:
+                    - paragraph [ref=e357]: "4"
+                    - img [ref=e359]
+                - cell "2" [ref=e361]:
+                  - generic [ref=e363] [cursor=pointer]:
+                    - paragraph [ref=e364]: "2"
+                    - img [ref=e366]
+                - cell "300" [ref=e368]:
+                  - paragraph [ref=e370]: "300"
+                - cell "--" [ref=e371]:
+                  - paragraph [ref=e373]: "--"
+                - cell "100" [ref=e374]:
+                  - paragraph [ref=e376]: "100"
+                - cell "0" [ref=e377]:
+                  - paragraph [ref=e379]: "0"
+                - cell "BUYER APPROVED" [ref=e380]:
+                  - paragraph [ref=e382] [cursor=pointer]: BUYER APPROVED
+                - cell "cotton 90%" [ref=e383]:
+                  - paragraph [ref=e385]: cotton 90%
+                - cell "230/120" [ref=e386]:
+                  - paragraph [ref=e388]: 230/120
+              - row "MB/260226/0009 Style_Default testing ALTHEORY BY AZORTE ASS25ZCCWAT4676 Sanjeet Sharma SUP1012 Mar 02, 2026 Mar 03, 2026 Mar 03, 2026 CASUAL WEAR BOTTOMS SHORTS N/A SHORTS N/A 1 1 700 -- 100 0 BUYER APPROVED cotton100% 240/90" [ref=e389]:
+                - cell "MB/260226/0009" [ref=e390]:
+                  - generic [ref=e392] [cursor=pointer]:
+                    - img [ref=e393]
+                    - generic [ref=e394]: MB/260226/0009
+                - cell "Style_Default testing" [ref=e395]:
+                  - paragraph [ref=e397]: Style_Default testing
+                - cell "ALTHEORY BY AZORTE" [ref=e398]:
+                  - paragraph [ref=e400]: ALTHEORY BY AZORTE
+                - cell "ASS25ZCCWAT4676" [ref=e401]:
+                  - generic [ref=e403] [cursor=pointer]: ASS25ZCCWAT4676
+                - cell "Sanjeet Sharma" [ref=e404]:
+                  - paragraph [ref=e406]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e407]:
+                  - generic [ref=e409] [cursor=pointer]: SUP1012
+                - cell "Mar 02, 2026" [ref=e410]:
+                  - paragraph [ref=e412]: Mar 02, 2026
+                - cell "Mar 03, 2026" [ref=e413]:
+                  - paragraph [ref=e415]: Mar 03, 2026
+                - cell "Mar 03, 2026" [ref=e416]:
+                  - paragraph [ref=e418]: Mar 03, 2026
+                - cell "CASUAL WEAR" [ref=e419]:
+                  - paragraph [ref=e421]: CASUAL WEAR
+                - cell "BOTTOMS" [ref=e422]:
+                  - paragraph [ref=e424]: BOTTOMS
+                - cell "SHORTS" [ref=e425]:
+                  - paragraph [ref=e427]: SHORTS
+                - cell "N/A" [ref=e428]:
+                  - paragraph [ref=e430]: N/A
+                - cell "SHORTS" [ref=e431]:
+                  - paragraph [ref=e433]: SHORTS
+                - cell "N/A" [ref=e434]:
+                  - paragraph [ref=e436]: N/A
+                - cell "1" [ref=e437]:
+                  - generic [ref=e439] [cursor=pointer]:
+                    - paragraph [ref=e440]: "1"
+                    - img [ref=e442]
+                - cell "1" [ref=e444]:
+                  - generic [ref=e446] [cursor=pointer]:
+                    - paragraph [ref=e447]: "1"
+                    - img [ref=e449]
+                - cell "700" [ref=e451]:
+                  - paragraph [ref=e453]: "700"
+                - cell "--" [ref=e454]:
+                  - paragraph [ref=e456]: "--"
+                - cell "100" [ref=e457]:
+                  - paragraph [ref=e459]: "100"
+                - cell "0" [ref=e460]:
+                  - paragraph [ref=e462]: "0"
+                - cell "BUYER APPROVED" [ref=e463]:
+                  - paragraph [ref=e465] [cursor=pointer]: BUYER APPROVED
+                - cell "cotton100%" [ref=e466]:
+                  - paragraph [ref=e468]: cotton100%
+                - cell "240/90" [ref=e469]:
+                  - paragraph [ref=e471]: 240/90
+              - row "MB/260226/0009 test12345mahesh ALTHEORY BY AZORTE N/A Mahesh Hegde 32140590 Mar 03, 2026 -- -- CASUAL WEAR BOTTOMS SHORTS N/A SHORTS N/A 1 0 10 -- 100 0 PENDING cotton 100% 240/160" [ref=e472]:
+                - cell "MB/260226/0009" [ref=e473]:
+                  - generic [ref=e475] [cursor=pointer]:
+                    - img [ref=e476]
+                    - generic [ref=e477]: MB/260226/0009
+                - cell "test12345mahesh" [ref=e478]:
+                  - paragraph [ref=e480]: test12345mahesh
+                - cell "ALTHEORY BY AZORTE" [ref=e481]:
+                  - paragraph [ref=e483]: ALTHEORY BY AZORTE
+                - cell "N/A" [ref=e484]:
+                  - paragraph [ref=e486]: N/A
+                - cell "Mahesh Hegde" [ref=e487]:
+                  - paragraph [ref=e489]: Mahesh Hegde
+                - cell "32140590" [ref=e490]:
+                  - generic [ref=e492] [cursor=pointer]: "32140590"
+                - cell "Mar 03, 2026" [ref=e493]:
+                  - paragraph [ref=e495]: Mar 03, 2026
+                - cell "--" [ref=e496]:
+                  - paragraph [ref=e498]: "--"
+                - cell "--" [ref=e499]:
+                  - paragraph [ref=e501]: "--"
+                - cell "CASUAL WEAR" [ref=e502]:
+                  - paragraph [ref=e504]: CASUAL WEAR
+                - cell "BOTTOMS" [ref=e505]:
+                  - paragraph [ref=e507]: BOTTOMS
+                - cell "SHORTS" [ref=e508]:
+                  - paragraph [ref=e510]: SHORTS
+                - cell "N/A" [ref=e511]:
+                  - paragraph [ref=e513]: N/A
+                - cell "SHORTS" [ref=e514]:
+                  - paragraph [ref=e516]: SHORTS
+                - cell "N/A" [ref=e517]:
+                  - paragraph [ref=e519]: N/A
+                - cell "1" [ref=e520]:
+                  - generic [ref=e522] [cursor=pointer]:
+                    - paragraph [ref=e523]: "1"
+                    - img [ref=e525]
+                - cell "0" [ref=e527]:
+                  - generic [ref=e529] [cursor=pointer]:
+                    - paragraph [ref=e530]: "0"
+                    - img [ref=e531]
+                - cell "10" [ref=e533]:
+                  - paragraph [ref=e535]: "10"
+                - cell "--" [ref=e536]:
+                  - paragraph [ref=e538]: "--"
+                - cell "100" [ref=e539]:
+                  - paragraph [ref=e541]: "100"
+                - cell "0" [ref=e542]:
+                  - paragraph [ref=e544]: "0"
+                - cell "PENDING" [ref=e545]:
+                  - paragraph [ref=e547] [cursor=pointer]: PENDING
+                - cell "cotton 100%" [ref=e548]:
+                  - paragraph [ref=e550]: cotton 100%
+                - cell "240/160" [ref=e551]:
+                  - paragraph [ref=e553]: 240/160
+              - row "MB/260226/0009 Style_altheory_short ALTHEORY BY AZORTE ASS25ZCCWAT4677 Sanjeet Sharma SUP1012 Mar 03, 2026 Mar 03, 2026 Mar 03, 2026 CASUAL WEAR BOTTOMS SHORTS N/A SHORTS N/A 7 5 300 -- 150 0 BUYER APPROVED cotton100% 200/90" [ref=e554]:
+                - cell "MB/260226/0009" [ref=e555]:
+                  - generic [ref=e557] [cursor=pointer]:
+                    - img [ref=e558]
+                    - generic [ref=e559]: MB/260226/0009
+                - cell "Style_altheory_short" [ref=e560]:
+                  - paragraph [ref=e562]: Style_altheory_short
+                - cell "ALTHEORY BY AZORTE" [ref=e563]:
+                  - paragraph [ref=e565]: ALTHEORY BY AZORTE
+                - cell "ASS25ZCCWAT4677" [ref=e566]:
+                  - generic [ref=e568] [cursor=pointer]: ASS25ZCCWAT4677
+                - cell "Sanjeet Sharma" [ref=e569]:
+                  - paragraph [ref=e571]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e572]:
+                  - generic [ref=e574] [cursor=pointer]: SUP1012
+                - cell "Mar 03, 2026" [ref=e575]:
+                  - paragraph [ref=e577]: Mar 03, 2026
+                - cell "Mar 03, 2026" [ref=e578]:
+                  - paragraph [ref=e580]: Mar 03, 2026
+                - cell "Mar 03, 2026" [ref=e581]:
+                  - paragraph [ref=e583]: Mar 03, 2026
+                - cell "CASUAL WEAR" [ref=e584]:
+                  - paragraph [ref=e586]: CASUAL WEAR
+                - cell "BOTTOMS" [ref=e587]:
+                  - paragraph [ref=e589]: BOTTOMS
+                - cell "SHORTS" [ref=e590]:
+                  - paragraph [ref=e592]: SHORTS
+                - cell "N/A" [ref=e593]:
+                  - paragraph [ref=e595]: N/A
+                - cell "SHORTS" [ref=e596]:
+                  - paragraph [ref=e598]: SHORTS
+                - cell "N/A" [ref=e599]:
+                  - paragraph [ref=e601]: N/A
+                - cell "7" [ref=e602]:
+                  - generic [ref=e604] [cursor=pointer]:
+                    - paragraph [ref=e605]: "7"
+                    - img [ref=e607]
+                - cell "5" [ref=e609]:
+                  - generic [ref=e611] [cursor=pointer]:
+                    - paragraph [ref=e612]: "5"
+                    - img [ref=e614]
+                - cell "300" [ref=e616]:
+                  - paragraph [ref=e618]: "300"
+                - cell "--" [ref=e619]:
+                  - paragraph [ref=e621]: "--"
+                - cell "150" [ref=e622]:
+                  - paragraph [ref=e624]: "150"
+                - cell "0" [ref=e625]:
+                  - paragraph [ref=e627]: "0"
+                - cell "BUYER APPROVED" [ref=e628]:
+                  - paragraph [ref=e630] [cursor=pointer]: BUYER APPROVED
+                - cell "cotton100%" [ref=e631]:
+                  - paragraph [ref=e633]: cotton100%
+                - cell "200/90" [ref=e634]:
+                  - paragraph [ref=e636]: 200/90
+              - row "MB/260226/0009 Style_ABA_shorts ALTHEORY BY AZORTE ASS25ZCCWAT4678 Sanjeet Sharma SUP1012 Mar 03, 2026 Mar 03, 2026 Mar 03, 2026 CASUAL WEAR BOTTOMS SHORTS N/A SHORTS N/A 3 3 300 -- 100 0 BUYER APPROVED cotton100% 200/90" [ref=e637]:
+                - cell "MB/260226/0009" [ref=e638]:
+                  - generic [ref=e640] [cursor=pointer]:
+                    - img [ref=e641]
+                    - generic [ref=e642]: MB/260226/0009
+                - cell "Style_ABA_shorts" [ref=e643]:
+                  - paragraph [ref=e645]: Style_ABA_shorts
+                - cell "ALTHEORY BY AZORTE" [ref=e646]:
+                  - paragraph [ref=e648]: ALTHEORY BY AZORTE
+                - cell "ASS25ZCCWAT4678" [ref=e649]:
+                  - generic [ref=e651] [cursor=pointer]: ASS25ZCCWAT4678
+                - cell "Sanjeet Sharma" [ref=e652]:
+                  - paragraph [ref=e654]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e655]:
+                  - generic [ref=e657] [cursor=pointer]: SUP1012
+                - cell "Mar 03, 2026" [ref=e658]:
+                  - paragraph [ref=e660]: Mar 03, 2026
+                - cell "Mar 03, 2026" [ref=e661]:
+                  - paragraph [ref=e663]: Mar 03, 2026
+                - cell "Mar 03, 2026" [ref=e664]:
+                  - paragraph [ref=e666]: Mar 03, 2026
+                - cell "CASUAL WEAR" [ref=e667]:
+                  - paragraph [ref=e669]: CASUAL WEAR
+                - cell "BOTTOMS" [ref=e670]:
+                  - paragraph [ref=e672]: BOTTOMS
+                - cell "SHORTS" [ref=e673]:
+                  - paragraph [ref=e675]: SHORTS
+                - cell "N/A" [ref=e676]:
+                  - paragraph [ref=e678]: N/A
+                - cell "SHORTS" [ref=e679]:
+                  - paragraph [ref=e681]: SHORTS
+                - cell "N/A" [ref=e682]:
+                  - paragraph [ref=e684]: N/A
+                - cell "3" [ref=e685]:
+                  - generic [ref=e687] [cursor=pointer]:
+                    - paragraph [ref=e688]: "3"
+                    - img [ref=e690]
+                - cell "3" [ref=e692]:
+                  - generic [ref=e694] [cursor=pointer]:
+                    - paragraph [ref=e695]: "3"
+                    - img [ref=e697]
+                - cell "300" [ref=e699]:
+                  - paragraph [ref=e701]: "300"
+                - cell "--" [ref=e702]:
+                  - paragraph [ref=e704]: "--"
+                - cell "100" [ref=e705]:
+                  - paragraph [ref=e707]: "100"
+                - cell "0" [ref=e708]:
+                  - paragraph [ref=e710]: "0"
+                - cell "BUYER APPROVED" [ref=e711]:
+                  - paragraph [ref=e713] [cursor=pointer]: BUYER APPROVED
+                - cell "cotton100%" [ref=e714]:
+                  - paragraph [ref=e716]: cotton100%
+                - cell "200/90" [ref=e717]:
+                  - paragraph [ref=e719]: 200/90
+              - row "MB/260226/0009 Style_ABA_shorts 2 ALTHEORY BY AZORTE ASS25ZCCWAT4679 Sanjeet Sharma SUP1012 Mar 03, 2026 Mar 03, 2026 Mar 03, 2026 CASUAL WEAR BOTTOMS SHORTS N/A SHORTS N/A 21 8 300 -- 100 0 BUYER APPROVED cotton100% 200/78" [ref=e720]:
+                - cell "MB/260226/0009" [ref=e721]:
+                  - generic [ref=e723] [cursor=pointer]:
+                    - img [ref=e724]
+                    - generic [ref=e725]: MB/260226/0009
+                - cell "Style_ABA_shorts 2" [ref=e726]:
+                  - paragraph [ref=e728]: Style_ABA_shorts 2
+                - cell "ALTHEORY BY AZORTE" [ref=e729]:
+                  - paragraph [ref=e731]: ALTHEORY BY AZORTE
+                - cell "ASS25ZCCWAT4679" [ref=e732]:
+                  - generic [ref=e734] [cursor=pointer]: ASS25ZCCWAT4679
+                - cell "Sanjeet Sharma" [ref=e735]:
+                  - paragraph [ref=e737]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e738]:
+                  - generic [ref=e740] [cursor=pointer]: SUP1012
+                - cell "Mar 03, 2026" [ref=e741]:
+                  - paragraph [ref=e743]: Mar 03, 2026
+                - cell "Mar 03, 2026" [ref=e744]:
+                  - paragraph [ref=e746]: Mar 03, 2026
+                - cell "Mar 03, 2026" [ref=e747]:
+                  - paragraph [ref=e749]: Mar 03, 2026
+                - cell "CASUAL WEAR" [ref=e750]:
+                  - paragraph [ref=e752]: CASUAL WEAR
+                - cell "BOTTOMS" [ref=e753]:
+                  - paragraph [ref=e755]: BOTTOMS
+                - cell "SHORTS" [ref=e756]:
+                  - paragraph [ref=e758]: SHORTS
+                - cell "N/A" [ref=e759]:
+                  - paragraph [ref=e761]: N/A
+                - cell "SHORTS" [ref=e762]:
+                  - paragraph [ref=e764]: SHORTS
+                - cell "N/A" [ref=e765]:
+                  - paragraph [ref=e767]: N/A
+                - cell "21" [ref=e768]:
+                  - generic [ref=e770] [cursor=pointer]:
+                    - paragraph [ref=e771]: "21"
+                    - img [ref=e773]
+                - cell "8" [ref=e775]:
+                  - generic [ref=e777] [cursor=pointer]:
+                    - paragraph [ref=e778]: "8"
+                    - img [ref=e780]
+                - cell "300" [ref=e782]:
+                  - paragraph [ref=e784]: "300"
+                - cell "--" [ref=e785]:
+                  - paragraph [ref=e787]: "--"
+                - cell "100" [ref=e788]:
+                  - paragraph [ref=e790]: "100"
+                - cell "0" [ref=e791]:
+                  - paragraph [ref=e793]: "0"
+                - cell "BUYER APPROVED" [ref=e794]:
+                  - paragraph [ref=e796] [cursor=pointer]: BUYER APPROVED
+                - cell "cotton100%" [ref=e797]:
+                  - paragraph [ref=e799]: cotton100%
+                - cell "200/78" [ref=e800]:
+                  - paragraph [ref=e802]: 200/78
+              - row "MB/260226/0009 maheshtesmarch ALTHEORY BY AZORTE N/A Mahesh Hegde 32140590 Mar 03, 2026 -- -- CASUAL WEAR BOTTOMS SHORTS N/A SHORTS N/A 1 0 10 -- 100 0 PENDING cotton 90% 230/120" [ref=e803]:
+                - cell "MB/260226/0009" [ref=e804]:
+                  - generic [ref=e806] [cursor=pointer]:
+                    - img [ref=e807]
+                    - generic [ref=e808]: MB/260226/0009
+                - cell "maheshtesmarch" [ref=e809]:
+                  - paragraph [ref=e811]: maheshtesmarch
+                - cell "ALTHEORY BY AZORTE" [ref=e812]:
+                  - paragraph [ref=e814]: ALTHEORY BY AZORTE
+                - cell "N/A" [ref=e815]:
+                  - paragraph [ref=e817]: N/A
+                - cell "Mahesh Hegde" [ref=e818]:
+                  - paragraph [ref=e820]: Mahesh Hegde
+                - cell "32140590" [ref=e821]:
+                  - generic [ref=e823] [cursor=pointer]: "32140590"
+                - cell "Mar 03, 2026" [ref=e824]:
+                  - paragraph [ref=e826]: Mar 03, 2026
+                - cell "--" [ref=e827]:
+                  - paragraph [ref=e829]: "--"
+                - cell "--" [ref=e830]:
+                  - paragraph [ref=e832]: "--"
+                - cell "CASUAL WEAR" [ref=e833]:
+                  - paragraph [ref=e835]: CASUAL WEAR
+                - cell "BOTTOMS" [ref=e836]:
+                  - paragraph [ref=e838]: BOTTOMS
+                - cell "SHORTS" [ref=e839]:
+                  - paragraph [ref=e841]: SHORTS
+                - cell "N/A" [ref=e842]:
+                  - paragraph [ref=e844]: N/A
+                - cell "SHORTS" [ref=e845]:
+                  - paragraph [ref=e847]: SHORTS
+                - cell "N/A" [ref=e848]:
+                  - paragraph [ref=e850]: N/A
+                - cell "1" [ref=e851]:
+                  - generic [ref=e853] [cursor=pointer]:
+                    - paragraph [ref=e854]: "1"
+                    - img [ref=e856]
+                - cell "0" [ref=e858]:
+                  - generic [ref=e860] [cursor=pointer]:
+                    - paragraph [ref=e861]: "0"
+                    - img [ref=e862]
+                - cell "10" [ref=e864]:
+                  - paragraph [ref=e866]: "10"
+                - cell "--" [ref=e867]:
+                  - paragraph [ref=e869]: "--"
+                - cell "100" [ref=e870]:
+                  - paragraph [ref=e872]: "100"
+                - cell "0" [ref=e873]:
+                  - paragraph [ref=e875]: "0"
+                - cell "PENDING" [ref=e876]:
+                  - paragraph [ref=e878] [cursor=pointer]: PENDING
+                - cell "cotton 90%" [ref=e879]:
+                  - paragraph [ref=e881]: cotton 90%
+                - cell "230/120" [ref=e882]:
+                  - paragraph [ref=e884]: 230/120
+              - row "MB/260226/0009 maheshmarch1111 ALTHEORY BY AZORTE N/A Mahesh Hegde 32140590 Mar 03, 2026 -- -- CASUAL WEAR BOTTOMS SHORTS N/A SHORTS N/A 1 0 10 -- 100 0 PENDING cotton99% 240/130" [ref=e885]:
+                - cell "MB/260226/0009" [ref=e886]:
+                  - generic [ref=e888] [cursor=pointer]:
+                    - img [ref=e889]
+                    - generic [ref=e890]: MB/260226/0009
+                - cell "maheshmarch1111" [ref=e891]:
+                  - paragraph [ref=e893]: maheshmarch1111
+                - cell "ALTHEORY BY AZORTE" [ref=e894]:
+                  - paragraph [ref=e896]: ALTHEORY BY AZORTE
+                - cell "N/A" [ref=e897]:
+                  - paragraph [ref=e899]: N/A
+                - cell "Mahesh Hegde" [ref=e900]:
+                  - paragraph [ref=e902]: Mahesh Hegde
+                - cell "32140590" [ref=e903]:
+                  - generic [ref=e905] [cursor=pointer]: "32140590"
+                - cell "Mar 03, 2026" [ref=e906]:
+                  - paragraph [ref=e908]: Mar 03, 2026
+                - cell "--" [ref=e909]:
+                  - paragraph [ref=e911]: "--"
+                - cell "--" [ref=e912]:
+                  - paragraph [ref=e914]: "--"
+                - cell "CASUAL WEAR" [ref=e915]:
+                  - paragraph [ref=e917]: CASUAL WEAR
+                - cell "BOTTOMS" [ref=e918]:
+                  - paragraph [ref=e920]: BOTTOMS
+                - cell "SHORTS" [ref=e921]:
+                  - paragraph [ref=e923]: SHORTS
+                - cell "N/A" [ref=e924]:
+                  - paragraph [ref=e926]: N/A
+                - cell "SHORTS" [ref=e927]:
+                  - paragraph [ref=e929]: SHORTS
+                - cell "N/A" [ref=e930]:
+                  - paragraph [ref=e932]: N/A
+                - cell "1" [ref=e933]:
+                  - generic [ref=e935] [cursor=pointer]:
+                    - paragraph [ref=e936]: "1"
+                    - img [ref=e938]
+                - cell "0" [ref=e940]:
+                  - generic [ref=e942] [cursor=pointer]:
+                    - paragraph [ref=e943]: "0"
+                    - img [ref=e944]
+                - cell "10" [ref=e946]:
+                  - paragraph [ref=e948]: "10"
+                - cell "--" [ref=e949]:
+                  - paragraph [ref=e951]: "--"
+                - cell "100" [ref=e952]:
+                  - paragraph [ref=e954]: "100"
+                - cell "0" [ref=e955]:
+                  - paragraph [ref=e957]: "0"
+                - cell "PENDING" [ref=e958]:
+                  - paragraph [ref=e960] [cursor=pointer]: PENDING
+                - cell "cotton99%" [ref=e961]:
+                  - paragraph [ref=e963]: cotton99%
+                - cell "240/130" [ref=e964]:
+                  - paragraph [ref=e966]: 240/130
+              - row "MB/260226/0009 test1111223mahesh ALTHEORY BY AZORTE N/A Mahesh Hegde 32140590 Mar 05, 2026 -- -- CASUAL WEAR BOTTOMS SHORTS N/A SHORTS N/A 1 0 10 -- 100 0 PENDING cotton 90% 230/120" [ref=e967]:
+                - cell "MB/260226/0009" [ref=e968]:
+                  - generic [ref=e970] [cursor=pointer]:
+                    - img [ref=e971]
+                    - generic [ref=e972]: MB/260226/0009
+                - cell "test1111223mahesh" [ref=e973]:
+                  - paragraph [ref=e975]: test1111223mahesh
+                - cell "ALTHEORY BY AZORTE" [ref=e976]:
+                  - paragraph [ref=e978]: ALTHEORY BY AZORTE
+                - cell "N/A" [ref=e979]:
+                  - paragraph [ref=e981]: N/A
+                - cell "Mahesh Hegde" [ref=e982]:
+                  - paragraph [ref=e984]: Mahesh Hegde
+                - cell "32140590" [ref=e985]:
+                  - generic [ref=e987] [cursor=pointer]: "32140590"
+                - cell "Mar 05, 2026" [ref=e988]:
+                  - paragraph [ref=e990]: Mar 05, 2026
+                - cell "--" [ref=e991]:
+                  - paragraph [ref=e993]: "--"
+                - cell "--" [ref=e994]:
+                  - paragraph [ref=e996]: "--"
+                - cell "CASUAL WEAR" [ref=e997]:
+                  - paragraph [ref=e999]: CASUAL WEAR
+                - cell "BOTTOMS" [ref=e1000]:
+                  - paragraph [ref=e1002]: BOTTOMS
+                - cell "SHORTS" [ref=e1003]:
+                  - paragraph [ref=e1005]: SHORTS
+                - cell "N/A" [ref=e1006]:
+                  - paragraph [ref=e1008]: N/A
+                - cell "SHORTS" [ref=e1009]:
+                  - paragraph [ref=e1011]: SHORTS
+                - cell "N/A" [ref=e1012]:
+                  - paragraph [ref=e1014]: N/A
+                - cell "1" [ref=e1015]:
+                  - generic [ref=e1017] [cursor=pointer]:
+                    - paragraph [ref=e1018]: "1"
+                    - img [ref=e1020]
+                - cell "0" [ref=e1022]:
+                  - generic [ref=e1024] [cursor=pointer]:
+                    - paragraph [ref=e1025]: "0"
+                    - img [ref=e1026]
+                - cell "10" [ref=e1028]:
+                  - paragraph [ref=e1030]: "10"
+                - cell "--" [ref=e1031]:
+                  - paragraph [ref=e1033]: "--"
+                - cell "100" [ref=e1034]:
+                  - paragraph [ref=e1036]: "100"
+                - cell "0" [ref=e1037]:
+                  - paragraph [ref=e1039]: "0"
+                - cell "PENDING" [ref=e1040]:
+                  - paragraph [ref=e1042] [cursor=pointer]: PENDING
+                - cell "cotton 90%" [ref=e1043]:
+                  - paragraph [ref=e1045]: cotton 90%
+                - cell "230/120" [ref=e1046]:
+                  - paragraph [ref=e1048]: 230/120
+              - row "MB/260226/0009 casualWearShorts10 ALTHEORY BY AZORTE ASS25ZCCWAT4681 Sanjeet Sharma SUP1012 Mar 10, 2026 Mar 10, 2026 Mar 10, 2026 CASUAL WEAR BOTTOMS SHORTS N/A SHORTS N/A 2 2 350 -- 100 0 BUYER APPROVED cotton 90% 240/160" [ref=e1049]:
+                - cell "MB/260226/0009" [ref=e1050]:
+                  - generic [ref=e1052] [cursor=pointer]:
+                    - img [ref=e1053]
+                    - generic [ref=e1054]: MB/260226/0009
+                - cell "casualWearShorts10" [ref=e1055]:
+                  - paragraph [ref=e1057]: casualWearShorts10
+                - cell "ALTHEORY BY AZORTE" [ref=e1058]:
+                  - paragraph [ref=e1060]: ALTHEORY BY AZORTE
+                - cell "ASS25ZCCWAT4681" [ref=e1061]:
+                  - generic [ref=e1063] [cursor=pointer]: ASS25ZCCWAT4681
+                - cell "Sanjeet Sharma" [ref=e1064]:
+                  - paragraph [ref=e1066]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e1067]:
+                  - generic [ref=e1069] [cursor=pointer]: SUP1012
+                - cell "Mar 10, 2026" [ref=e1070]:
+                  - paragraph [ref=e1072]: Mar 10, 2026
+                - cell "Mar 10, 2026" [ref=e1073]:
+                  - paragraph [ref=e1075]: Mar 10, 2026
+                - cell "Mar 10, 2026" [ref=e1076]:
+                  - paragraph [ref=e1078]: Mar 10, 2026
+                - cell "CASUAL WEAR" [ref=e1079]:
+                  - paragraph [ref=e1081]: CASUAL WEAR
+                - cell "BOTTOMS" [ref=e1082]:
+                  - paragraph [ref=e1084]: BOTTOMS
+                - cell "SHORTS" [ref=e1085]:
+                  - paragraph [ref=e1087]: SHORTS
+                - cell "N/A" [ref=e1088]:
+                  - paragraph [ref=e1090]: N/A
+                - cell "SHORTS" [ref=e1091]:
+                  - paragraph [ref=e1093]: SHORTS
+                - cell "N/A" [ref=e1094]:
+                  - paragraph [ref=e1096]: N/A
+                - cell "2" [ref=e1097]:
+                  - generic [ref=e1099] [cursor=pointer]:
+                    - paragraph [ref=e1100]: "2"
+                    - img [ref=e1102]
+                - cell "2" [ref=e1104]:
+                  - generic [ref=e1106] [cursor=pointer]:
+                    - paragraph [ref=e1107]: "2"
+                    - img [ref=e1109]
+                - cell "350" [ref=e1111]:
+                  - paragraph [ref=e1113]: "350"
+                - cell "--" [ref=e1114]:
+                  - paragraph [ref=e1116]: "--"
+                - cell "100" [ref=e1117]:
+                  - paragraph [ref=e1119]: "100"
+                - cell "0" [ref=e1120]:
+                  - paragraph [ref=e1122]: "0"
+                - cell "BUYER APPROVED" [ref=e1123]:
+                  - paragraph [ref=e1125] [cursor=pointer]: BUYER APPROVED
+                - cell "cotton 90%" [ref=e1126]:
+                  - paragraph [ref=e1128]: cotton 90%
+                - cell "240/160" [ref=e1129]:
+                  - paragraph [ref=e1131]: 240/160
+```

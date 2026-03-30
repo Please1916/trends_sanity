@@ -1,0 +1,19 @@
+📍 After cluster click: https://platform.impetusz0.de/project/intellinr/OTBList
+📍 Navigated to ODM: https://platform.impetusz0.de/uvp/odm
+✅ Clicked Submitted Design tab
+🔍 Looking for first PENDING/SUBMITTED design...
+📋 Total rows: 25
+✅ Opened design at row 1: https://platform.impetusz0.de/uvp/odm/view-odm-design?moodboardId=MB/260226/0009&tab=1&designId=ODM/260326/0011&techPackFile=
+📍 Design detail URL: https://platform.impetusz0.de/uvp/odm/view-odm-design?moodboardId=MB/260226/0009&tab=1&designId=ODM/260326/0011&techPackFile=
+✅ Clicked Create Pack button
+📋 Found 3 colorway inputs
+✅ Set Items Per Pack for colorway 1: 1
+✅ Set Items Per Pack for colorway 2: 1
+✅ Set Items Per Pack for colorway 3: 1
+✅ Clicked confirm Create Pack
+✅ Toast: Pack successfully added for design
+✅ Verified Approve button is disabled
+✅ Closed Create Pack panel
+✅ Clicked Rework button
+
+✅ TC16 — Pack created and design sent to rework successfully!

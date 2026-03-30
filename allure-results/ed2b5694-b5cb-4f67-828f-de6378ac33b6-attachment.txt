@@ -1,0 +1,11 @@
+📍 After buyer click: https://platform.impetusz0.de/workspace
+📍 Navigated to ODM: https://platform.impetusz0.de/uvp/odm
+✅ Clicked Submitted Design tab
+📋 Total rows: 5
+  Row 0: 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	
+  Row 1: 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	
+  Row 2: 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	
+  Row 3: 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	
+  Row 4: 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	 | 	
+🔍 Scanning all rows for CLUSTER APPROVED design...
+📋 Scanning 5 rows

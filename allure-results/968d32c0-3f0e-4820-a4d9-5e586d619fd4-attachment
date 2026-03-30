@@ -1,0 +1,114 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Impetus" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: Impetus
+      - navigation "side-navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]:
+                - img [ref=e19]
+                - generic [ref=e21]: Purchasing
+              - img [ref=e22]
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e27] [cursor=pointer]:
+              - generic [ref=e28]:
+                - img [ref=e29]
+                - generic [ref=e31]: Intell INR
+              - img [ref=e32]
+        - list [ref=e34]:
+          - listitem [ref=e35]:
+            - link "Store Utility" [ref=e36] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/invoice
+              - generic [ref=e39]:
+                - img [ref=e40]
+                - generic [ref=e42]: Store Utility
+        - list [ref=e43]:
+          - listitem [ref=e44]:
+            - link "IntelliStore" [ref=e45] [cursor=pointer]:
+              - /url: https://scan-recv.impetusz0.de/
+              - generic [ref=e48]:
+                - img [ref=e49]
+                - generic [ref=e51]: IntelliStore
+        - list [ref=e52]:
+          - listitem [ref=e53]:
+            - link "IntelliMake" [ref=e54] [cursor=pointer]:
+              - /url: https://scan-make.impetusz0.de/
+              - generic [ref=e57]:
+                - img [ref=e58]
+                - generic [ref=e61]: IntelliMake
+        - list [ref=e62]:
+          - listitem [ref=e63]:
+            - generic [ref=e65] [cursor=pointer]:
+              - generic [ref=e66]:
+                - img [ref=e67]
+                - generic [ref=e69]: UVP
+              - img [ref=e70]
+          - list [ref=e72]:
+            - listitem [ref=e73]:
+              - link "Range Architecture" [ref=e74] [cursor=pointer]:
+                - /url: /uvp/range-architecture
+                - generic [ref=e77]: Range Architecture
+            - listitem [ref=e78]:
+              - link "ODM" [active] [ref=e79] [cursor=pointer]:
+                - /url: /uvp/odm
+                - generic [ref=e82]: ODM
+            - listitem [ref=e83]:
+              - link "Size Set & Ratios" [ref=e84] [cursor=pointer]:
+                - /url: /uvp/sizeRatioFile
+                - generic [ref=e87]: Size Set & Ratios
+        - list [ref=e88]:
+          - listitem [ref=e89]:
+            - generic [ref=e91] [cursor=pointer]:
+              - generic [ref=e92]:
+                - img [ref=e93]
+                - generic [ref=e95]: Analytics
+              - img [ref=e96]
+        - list [ref=e98]:
+          - listitem [ref=e99]:
+            - link "PLM" [ref=e100] [cursor=pointer]:
+              - /url: https://xplm.impetusz0.de/styles
+              - generic [ref=e103]:
+                - img [ref=e104]
+                - generic [ref=e106]: PLM
+        - list [ref=e107]:
+          - listitem:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - generic: Settings
+      - generic [ref=e108]:
+        - generic [ref=e111] [cursor=pointer]:
+          - img [ref=e113]
+          - generic [ref=e115]: Notification
+          - generic [ref=e117]: "+2"
+        - navigation "side-navigation" [ref=e119]:
+          - list [ref=e120]:
+            - listitem [ref=e121]:
+              - generic [ref=e124] [cursor=pointer]:
+                - img [ref=e125]
+                - generic [ref=e127]: Ask Impetus
+          - list [ref=e128]:
+            - listitem [ref=e129]:
+              - link "Support" [ref=e130] [cursor=pointer]:
+                - /url: https://instadesk.impetusz0.de/tickets
+                - generic [ref=e133]:
+                  - img [ref=e134]
+                  - generic [ref=e136]: Support
+        - generic [ref=e138] [cursor=pointer]:
+          - generic [ref=e139]: SS
+          - generic [ref=e140]:
+            - generic [ref=e141]:
+              - generic "Sanjeet Sharma" [ref=e142]
+              - paragraph [ref=e143]: odm-buyer
+            - img [ref=e144]
+    - main [ref=e146]
+```

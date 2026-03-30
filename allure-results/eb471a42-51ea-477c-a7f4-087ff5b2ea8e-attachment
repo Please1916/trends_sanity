@@ -1,0 +1,261 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Impetus" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: Impetus
+      - navigation "side-navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]:
+                - img [ref=e19]
+                - generic [ref=e21]: Purchasing
+              - img [ref=e22]
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e27] [cursor=pointer]:
+              - generic [ref=e28]:
+                - img [ref=e29]
+                - generic [ref=e31]: Intell INR
+              - img [ref=e32]
+        - list [ref=e34]:
+          - listitem [ref=e35]:
+            - link "Store Utility" [ref=e36] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/invoice
+              - generic [ref=e39]:
+                - img [ref=e40]
+                - generic [ref=e42]: Store Utility
+        - list [ref=e43]:
+          - listitem [ref=e44]:
+            - link "IntelliStore" [ref=e45] [cursor=pointer]:
+              - /url: https://scan-recv.impetusz0.de/
+              - generic [ref=e48]:
+                - img [ref=e49]
+                - generic [ref=e51]: IntelliStore
+        - list [ref=e52]:
+          - listitem [ref=e53]:
+            - link "IntelliMake" [ref=e54] [cursor=pointer]:
+              - /url: https://scan-make.impetusz0.de/
+              - generic [ref=e57]:
+                - img [ref=e58]
+                - generic [ref=e61]: IntelliMake
+        - list [ref=e62]:
+          - listitem [ref=e63]:
+            - generic [ref=e65] [cursor=pointer]:
+              - generic [ref=e66]:
+                - img [ref=e67]
+                - generic [ref=e69]: UVP
+              - img [ref=e70]
+          - list [ref=e72]:
+            - listitem [ref=e73]:
+              - link "Range Architecture" [ref=e74] [cursor=pointer]:
+                - /url: /uvp/range-architecture
+                - generic [ref=e77]: Range Architecture
+            - listitem [ref=e78]:
+              - link "ODM" [active] [ref=e79] [cursor=pointer]:
+                - /url: /uvp/odm
+                - generic [ref=e82]: ODM
+            - listitem [ref=e83]:
+              - link "Size Set & Ratios" [ref=e84] [cursor=pointer]:
+                - /url: /uvp/sizeRatioFile
+                - generic [ref=e87]: Size Set & Ratios
+        - list [ref=e88]:
+          - listitem [ref=e89]:
+            - generic [ref=e91] [cursor=pointer]:
+              - generic [ref=e92]:
+                - img [ref=e93]
+                - generic [ref=e95]: Analytics
+              - img [ref=e96]
+        - list [ref=e98]:
+          - listitem [ref=e99]:
+            - link "PLM" [ref=e100] [cursor=pointer]:
+              - /url: https://xplm.impetusz0.de/styles
+              - generic [ref=e103]:
+                - img [ref=e104]
+                - generic [ref=e106]: PLM
+        - list [ref=e107]:
+          - listitem:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - generic: Settings
+      - generic [ref=e108]:
+        - generic [ref=e111] [cursor=pointer]:
+          - img [ref=e113]
+          - generic [ref=e115]: Notification
+          - generic [ref=e117]: "+2"
+        - navigation "side-navigation" [ref=e119]:
+          - list [ref=e120]:
+            - listitem [ref=e121]:
+              - generic [ref=e124] [cursor=pointer]:
+                - img [ref=e125]
+                - generic [ref=e127]: Ask Impetus
+          - list [ref=e128]:
+            - listitem [ref=e129]:
+              - link "Support" [ref=e130] [cursor=pointer]:
+                - /url: https://instadesk.impetusz0.de/tickets
+                - generic [ref=e133]:
+                  - img [ref=e134]
+                  - generic [ref=e136]: Support
+        - generic [ref=e138] [cursor=pointer]:
+          - generic [ref=e139]: SS
+          - generic [ref=e140]:
+            - generic [ref=e141]:
+              - generic "Sanjeet Sharma" [ref=e142]
+              - paragraph [ref=e143]: odm-buyer
+            - img [ref=e144]
+    - main [ref=e146]:
+      - generic [ref=e147]:
+        - generic [ref=e148]:
+          - generic [ref=e149]: ODM
+          - button "Email Inspiration Data" [ref=e151] [cursor=pointer]:
+            - generic [ref=e152]: Email Inspiration Data
+        - generic [ref=e153]:
+          - generic "Scrollable Tab Container" [ref=e156]:
+            - list [ref=e157]:
+              - listitem [ref=e158]:
+                - tab "Active Inspiration" [ref=e159] [cursor=pointer]:
+                  - generic [ref=e160]: Active Inspiration
+              - listitem [ref=e161]:
+                - tab "Submitted Design" [ref=e162] [cursor=pointer]:
+                  - generic [ref=e163]: Submitted Design
+              - listitem [ref=e164]:
+                - tab "Inspiration Archive" [ref=e165] [cursor=pointer]:
+                  - generic [ref=e166]: Inspiration Archive
+          - generic [ref=e168]:
+            - generic [ref=e170]:
+              - generic [ref=e173]:
+                - img [ref=e175]
+                - textbox "Search" [ref=e178]
+              - button [ref=e180] [cursor=pointer]:
+                - img [ref=e182]
+            - generic [ref=e188]:
+              - generic [ref=e194] [cursor=pointer]:
+                - generic [ref=e195]: "25"
+                - img [ref=e197]
+              - generic:
+                - img
+              - generic [ref=e200]: "1"
+              - generic:
+                - img
+          - table [ref=e210]:
+            - rowgroup [ref=e211]:
+              - row "Select all Inspiration ID Theme Name Brand Expiry Date Creation Date Associated Bricks Vendors Shared Vendors Submitted Status Share" [ref=e212]:
+                - cell "Select all" [ref=e213]:
+                  - checkbox "Select all" [ref=e216] [cursor=pointer]
+                - cell "Inspiration ID" [ref=e217]:
+                  - generic [ref=e218] [cursor=pointer]:
+                    - text: Inspiration ID
+                    - button [ref=e220]:
+                      - generic [ref=e223]:
+                        - img
+                - cell "Theme Name" [ref=e224]:
+                  - generic [ref=e225] [cursor=pointer]: Theme Name
+                - cell "Brand" [ref=e226]:
+                  - generic [ref=e227] [cursor=pointer]:
+                    - text: Brand
+                    - button [ref=e229]:
+                      - generic [ref=e232]:
+                        - img
+                - cell "Expiry Date" [ref=e233]:
+                  - generic [ref=e234] [cursor=pointer]:
+                    - text: Expiry Date
+                    - button [ref=e236]:
+                      - generic [ref=e239]:
+                        - img
+                - cell "Creation Date" [ref=e240]:
+                  - generic [ref=e241] [cursor=pointer]:
+                    - text: Creation Date
+                    - button [ref=e243]:
+                      - generic [ref=e246]:
+                        - img
+                - cell "Associated Bricks" [ref=e247]:
+                  - generic [ref=e248] [cursor=pointer]: Associated Bricks
+                - cell "Vendors Shared" [ref=e249]:
+                  - generic [ref=e250] [cursor=pointer]:
+                    - text: Vendors Shared
+                    - button [ref=e252]:
+                      - generic [ref=e255]:
+                        - img
+                - cell "Vendors Submitted" [ref=e256]:
+                  - generic [ref=e257] [cursor=pointer]:
+                    - text: Vendors Submitted
+                    - button [ref=e259]:
+                      - generic [ref=e262]:
+                        - img
+                - cell "Status" [ref=e263]:
+                  - generic [ref=e264] [cursor=pointer]:
+                    - text: Status
+                    - button [ref=e266]:
+                      - generic [ref=e269]:
+                        - img
+                - cell "Share" [ref=e270]:
+                  - generic [ref=e271] [cursor=pointer]: Share
+            - rowgroup [ref=e272]:
+              - row [ref=e273]:
+                - cell [ref=e274]
+                - cell [ref=e277]
+                - cell [ref=e280]
+                - cell [ref=e283]
+                - cell [ref=e286]
+                - cell [ref=e289]
+                - cell [ref=e292]
+                - cell [ref=e295]
+                - cell [ref=e298]
+                - cell [ref=e301]
+                - cell [ref=e304]
+              - row [ref=e307]:
+                - cell [ref=e308]
+                - cell [ref=e311]
+                - cell [ref=e314]
+                - cell [ref=e317]
+                - cell [ref=e320]
+                - cell [ref=e323]
+                - cell [ref=e326]
+                - cell [ref=e329]
+                - cell [ref=e332]
+                - cell [ref=e335]
+                - cell [ref=e338]
+              - row [ref=e341]:
+                - cell [ref=e342]
+                - cell [ref=e345]
+                - cell [ref=e348]
+                - cell [ref=e351]
+                - cell [ref=e354]
+                - cell [ref=e357]
+                - cell [ref=e360]
+                - cell [ref=e363]
+                - cell [ref=e366]
+                - cell [ref=e369]
+                - cell [ref=e372]
+              - row [ref=e375]:
+                - cell [ref=e376]
+                - cell [ref=e379]
+                - cell [ref=e382]
+                - cell [ref=e385]
+                - cell [ref=e388]
+                - cell [ref=e391]
+                - cell [ref=e394]
+                - cell [ref=e397]
+                - cell [ref=e400]
+                - cell [ref=e403]
+                - cell [ref=e406]
+              - row [ref=e409]:
+                - cell [ref=e410]
+                - cell [ref=e413]
+                - cell [ref=e416]
+                - cell [ref=e419]
+                - cell [ref=e422]
+                - cell [ref=e425]
+                - cell [ref=e428]
+                - cell [ref=e431]
+                - cell [ref=e434]
+                - cell [ref=e437]
+                - cell [ref=e440]
+```

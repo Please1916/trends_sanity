@@ -1,0 +1,5 @@
+📍 After cluster click: https://platform.impetusz0.de/project/intellinr/OTBList
+📍 Navigated to ODM: https://platform.impetusz0.de/uvp/odm
+✅ Clicked Submitted Design tab
+🔍 Looking for first PENDING/SUBMITTED design...
+📋 Total rows: 25

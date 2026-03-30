@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "_ga",
+      "value": "GA1.1.476840060.1774520772",
+      "domain": ".impetusz0.de",
+      "path": "/",
+      "expires": 1809080775.366531,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "bg.session",
+      "value": "s%3A_bnB1lcl9dp1Za3WnbtruUAP8SVM50-6.orJI2JSh8ciaTQjgcR6qy0lSO5yY328U%2FO4UeCMJ984",
+      "domain": ".impetusz0.de",
+      "path": "/",
+      "expires": 1775125574.049026,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_F745KEEGW3",
+      "value": "GS2.1.s1774520772$o1$g1$t1774520775$j57$l0$h1834917183",
+      "domain": ".impetusz0.de",
+      "path": "/",
+      "expires": 1809080775.465389,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

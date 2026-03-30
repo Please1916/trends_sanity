@@ -1,0 +1,141 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Impetus" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: Impetus
+      - navigation "side-navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]:
+                - img [ref=e19]
+                - generic [ref=e21]: Manage RFQs
+              - img [ref=e22]
+          - list [ref=e24]:
+            - listitem [ref=e25]:
+              - link "Bulk RFQs" [ref=e26] [cursor=pointer]:
+                - /url: /vendor/brands
+                - generic [ref=e29]: Bulk RFQs
+            - listitem [ref=e30]:
+              - link "Sample RFQs" [ref=e31] [cursor=pointer]:
+                - /url: /vendor/brands?type=sample_rfq
+                - generic [ref=e34]: Sample RFQs
+        - list [ref=e35]:
+          - listitem [ref=e36]:
+            - generic [ref=e38] [cursor=pointer]:
+              - generic [ref=e39]:
+                - img [ref=e40]
+                - generic [ref=e42]: Intell INR
+              - img [ref=e43]
+        - list [ref=e45]:
+          - listitem [ref=e46]:
+            - link "IntelliPack" [ref=e47] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/
+              - generic [ref=e50]:
+                - img [ref=e51]
+                - generic [ref=e53]: IntelliPack
+        - list [ref=e54]:
+          - listitem [ref=e55]:
+            - link "Store Utility" [ref=e56] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/invoice
+              - generic [ref=e59]:
+                - img [ref=e60]
+                - generic [ref=e62]: Store Utility
+        - list [ref=e63]:
+          - listitem [ref=e64]:
+            - link "IntelliStore" [ref=e65] [cursor=pointer]:
+              - /url: https://scan-recv.impetusz0.de/
+              - generic [ref=e68]:
+                - img [ref=e69]
+                - generic [ref=e71]: IntelliStore
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - link "IntelliMake" [ref=e74] [cursor=pointer]:
+              - /url: https://scan-make.impetusz0.de/
+              - generic [ref=e77]:
+                - img [ref=e78]
+                - generic [ref=e81]: IntelliMake
+        - list [ref=e82]:
+          - listitem [ref=e83]:
+            - generic [ref=e85] [cursor=pointer]:
+              - generic [ref=e86]:
+                - img [ref=e87]
+                - generic [ref=e89]: UVP
+              - img [ref=e90]
+        - list [ref=e92]:
+          - listitem [ref=e93]:
+            - generic [ref=e95] [cursor=pointer]:
+              - generic [ref=e96]:
+                - img [ref=e97]
+                - generic [ref=e99]: IntelliLoom
+              - img [ref=e100]
+        - list [ref=e102]:
+          - listitem [ref=e103]:
+            - generic [ref=e105] [cursor=pointer]:
+              - generic [ref=e106]:
+                - img [ref=e107]
+                - generic [ref=e109]: IntelliMasters
+              - img [ref=e110]
+        - list [ref=e112]:
+          - listitem [ref=e113]:
+            - generic [ref=e115] [cursor=pointer]:
+              - generic [ref=e116]:
+                - img [ref=e117]
+                - generic [ref=e119]: Analytics
+              - img [ref=e120]
+        - list [ref=e122]:
+          - listitem:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - generic: Settings
+      - generic [ref=e123]:
+        - generic [ref=e126] [cursor=pointer]:
+          - img [ref=e128]
+          - generic [ref=e130]: Notification
+        - navigation "side-navigation" [ref=e132]:
+          - list [ref=e133]:
+            - listitem [ref=e134]:
+              - generic [ref=e137] [cursor=pointer]:
+                - img [ref=e138]
+                - generic [ref=e140]: Ask Impetus
+          - list [ref=e141]:
+            - listitem [ref=e142]:
+              - link "Support" [ref=e143] [cursor=pointer]:
+                - /url: https://instadesk.impetusz0.de/tickets
+                - generic [ref=e146]:
+                  - img [ref=e147]
+                  - generic [ref=e149]: Support
+        - generic [ref=e151] [cursor=pointer]:
+          - generic [ref=e152]: SS
+          - generic [ref=e153]:
+            - generic [ref=e154]:
+              - generic "Sanjeet Sharma" [ref=e155]
+              - paragraph [ref=e156]: vendor
+            - img [ref=e157]
+    - main [ref=e159]:
+      - region "Notifications alt+T"
+      - generic [ref=e162]:
+        - paragraph [ref=e164]: Brands
+        - generic [ref=e165]:
+          - generic [ref=e171]:
+            - img [ref=e173]
+            - textbox "Search by Style Code" [active] [ref=e175]
+          - button "Name (Ascending)" [ref=e177] [cursor=pointer]:
+            - textbox "Search options" [ref=e180]:
+              - /placeholder: Search...
+              - text: Name (Ascending)
+            - img [ref=e182]
+        - link "AVAASA MIX N' MATCH 0 Pending" [ref=e185] [cursor=pointer]:
+          - /url: /vendor/brands/31?brandName=AVAASA%20MIX%20N'%20MATCH&page=1&page_size=100&sort_by=issue_date&order_by=desc
+          - paragraph [ref=e186]: AVAASA MIX N' MATCH
+          - generic [ref=e187]:
+            - img [ref=e188]
+            - paragraph [ref=e190]: 0 Pending
+```

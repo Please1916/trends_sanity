@@ -1,0 +1,24 @@
+
+⏳ Firing 10 DP creation requests simultaneously...
+
+📊 Results:
+✅ DFF25ZSMNSE2111 → Status: 200 | DP ID: N/A
+✅ DFF25ZSMNSE2110 → Status: 200 | DP ID: N/A
+❌ DFF25ZSMNSE2107 → Status: 400 | DP ID: N/A
+✅ DFF25ZSMNSE2077 → Status: 200 | DP ID: N/A
+✅ DFF25ZSMNSE2042 → Status: 200 | DP ID: N/A
+✅ DFF25ZSWNSE2003 → Status: 200 | DP ID: N/A
+✅ DFF25ZSMNSE2016 → Status: 200 | DP ID: N/A
+✅ DFF25ZSMNSE2005 → Status: 200 | DP ID: N/A
+✅ DFF25ZSMNSE2017 → Status: 200 | DP ID: N/A
+✅ DFF25ZSMNSE1984 → Status: 200 | DP ID: N/A
+
+📈 Summary:
+Total:      10
+Successful: 9
+Failed:     1
+Unique DPs: 0
+Duplicates: 0
+
+❌ Failed styles:
+  DFF25ZSMNSE2107: {"status":"FAILED","message":"DP Creation:DFF25ZSMNSE2107.Failed to fetch data from centric","data":{},"page":null,"error":null,"warnings":null}

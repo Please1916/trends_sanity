@@ -1,0 +1,535 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Impetus" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: Impetus
+      - navigation "side-navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]:
+                - img [ref=e19]
+                - generic [ref=e21]: Manage RFQs
+              - img [ref=e22]
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e27] [cursor=pointer]:
+              - generic [ref=e28]:
+                - img [ref=e29]
+                - generic [ref=e31]: Intell INR
+              - img [ref=e32]
+        - list [ref=e34]:
+          - listitem [ref=e35]:
+            - link "IntelliPack" [ref=e36] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/
+              - generic [ref=e39]:
+                - img [ref=e40]
+                - generic [ref=e42]: IntelliPack
+        - list [ref=e43]:
+          - listitem [ref=e44]:
+            - link "Store Utility" [ref=e45] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/invoice
+              - generic [ref=e48]:
+                - img [ref=e49]
+                - generic [ref=e51]: Store Utility
+        - list [ref=e52]:
+          - listitem [ref=e53]:
+            - link "IntelliStore" [ref=e54] [cursor=pointer]:
+              - /url: https://scan-recv.impetusz0.de/
+              - generic [ref=e57]:
+                - img [ref=e58]
+                - generic [ref=e60]: IntelliStore
+        - list [ref=e61]:
+          - listitem [ref=e62]:
+            - link "IntelliMake" [ref=e63] [cursor=pointer]:
+              - /url: https://scan-make.impetusz0.de/
+              - generic [ref=e66]:
+                - img [ref=e67]
+                - generic [ref=e70]: IntelliMake
+        - list [ref=e71]:
+          - listitem [ref=e72]:
+            - generic [ref=e74] [cursor=pointer]:
+              - generic [ref=e75]:
+                - img [ref=e76]
+                - generic [ref=e78]: UVP
+              - img [ref=e79]
+        - list [ref=e81]:
+          - listitem [ref=e82]:
+            - generic [ref=e84] [cursor=pointer]:
+              - generic [ref=e85]:
+                - img [ref=e86]
+                - generic [ref=e88]: IntelliLoom
+              - img [ref=e89]
+        - list [ref=e91]:
+          - listitem [ref=e92]:
+            - generic [ref=e94] [cursor=pointer]:
+              - generic [ref=e95]:
+                - img [ref=e96]
+                - generic [ref=e98]: IntelliMasters
+              - img [ref=e99]
+        - list [ref=e101]:
+          - listitem [ref=e102]:
+            - generic [ref=e104] [cursor=pointer]:
+              - generic [ref=e105]:
+                - img [ref=e106]
+                - generic [ref=e108]: Analytics
+              - img [ref=e109]
+        - list [ref=e111]:
+          - listitem [ref=e112]:
+            - link "PLM" [ref=e113] [cursor=pointer]:
+              - /url: https://xplm.impetusz0.de/styles
+              - generic [ref=e116]:
+                - img [ref=e117]
+                - generic [ref=e119]: PLM
+        - list [ref=e120]:
+          - listitem:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - generic: Settings
+      - generic [ref=e121]:
+        - generic [ref=e124] [cursor=pointer]:
+          - img [ref=e126]
+          - generic [ref=e128]: Notification
+        - navigation "side-navigation" [ref=e130]:
+          - list [ref=e131]:
+            - listitem [ref=e132]:
+              - generic [ref=e135] [cursor=pointer]:
+                - img [ref=e136]
+                - generic [ref=e138]: Ask Impetus
+          - list [ref=e139]:
+            - listitem [ref=e140]:
+              - link "Support" [ref=e141] [cursor=pointer]:
+                - /url: https://instadesk.impetusz0.de/tickets
+                - generic [ref=e144]:
+                  - img [ref=e145]
+                  - generic [ref=e147]: Support
+        - generic [ref=e149] [cursor=pointer]:
+          - generic [ref=e150]: SS
+          - generic [ref=e151]:
+            - generic [ref=e152]:
+              - generic "Sanjeet Sharma" [ref=e153]
+              - paragraph [ref=e154]: vendor
+            - img [ref=e155]
+    - main [ref=e157]:
+      - generic [ref=e158]:
+        - generic [ref=e159]:
+          - generic [ref=e160]:
+            - img [ref=e161]
+            - paragraph [ref=e163]: Back
+          - generic [ref=e164]: UVP Style ID - ODM/260324/0006
+        - button "Submit" [ref=e166] [cursor=pointer]:
+          - generic [ref=e167]: Submit
+      - generic [ref=e169]:
+        - generic [ref=e170]:
+          - generic [ref=e171] [cursor=pointer]:
+            - generic [ref=e172]: "1"
+            - text: Brick Description
+          - generic [ref=e173] [cursor=pointer]:
+            - generic [ref=e174]: "2"
+            - text: Design & Colorway
+          - generic [ref=e175] [cursor=pointer]:
+            - generic [ref=e176]: "3"
+            - text: Fabric Costing
+          - generic [ref=e177] [cursor=pointer]:
+            - generic [ref=e178]: "4"
+            - text: Comments
+        - generic [ref=e179]:
+          - generic [ref=e181]:
+            - paragraph [ref=e182]: Brick Description
+            - generic [ref=e183]:
+              - generic [ref=e184]:
+                - paragraph [ref=e185]:
+                  - text: Enter Vendor Style Code*
+                  - img [ref=e187] [cursor=pointer]
+                - generic [ref=e192]:
+                  - textbox "Enter Vendor Style Code.." [disabled]: Style_POM1
+              - generic [ref=e193]:
+                - paragraph [ref=e194]:
+                  - text: Enter HSN Code
+                  - generic [ref=e195]: "*"
+                  - img [ref=e197] [cursor=pointer]
+                - generic [ref=e203] [cursor=pointer]:
+                  - searchbox "Select HSN Code" [ref=e205]: "61033200"
+                  - img [ref=e207]
+            - generic [ref=e209]:
+              - generic [ref=e211]:
+                - paragraph [ref=e212]:
+                  - text: Bodyblock
+                  - generic [ref=e213]: "*"
+                - generic [ref=e214]:
+                  - textbox "Select bodyblock" [ref=e215] [cursor=pointer]: BAGGY
+                  - img
+                - paragraph [ref=e216]: Costing and POMs need to be submitted based on the body block
+              - generic [ref=e218]:
+                - paragraph [ref=e219]: Size Range
+                - generic [ref=e220]:
+                  - textbox "Select size range" [ref=e221] [cursor=pointer]: "*XXS - 4XL"
+                  - img
+              - generic [ref=e223]:
+                - paragraph [ref=e224]: Available Sizes
+                - generic [ref=e225]:
+                  - textbox "Select size" [ref=e226] [cursor=pointer]: XXS
+                  - img
+            - generic [ref=e227]:
+              - generic [ref=e228]:
+                - paragraph [ref=e229]: Vendor Style Code
+                - paragraph [ref=e230]: Style_POM1
+              - generic [ref=e231]:
+                - paragraph [ref=e232]: Segment
+                - paragraph [ref=e233]: MENS CASUAL
+              - generic [ref=e234]:
+                - paragraph [ref=e235]: Family
+                - paragraph [ref=e236]: CASUAL WEAR
+              - generic [ref=e237]:
+                - paragraph [ref=e238]: Class Name
+                - paragraph [ref=e239]: BOTTOMS
+              - generic [ref=e240]:
+                - paragraph [ref=e241]: Brick Name
+                - paragraph [ref=e242]: SHORTS
+              - generic [ref=e243]:
+                - paragraph [ref=e244]: Enrichment
+                - paragraph [ref=e245]: N/A
+              - generic [ref=e246]:
+                - paragraph [ref=e247]: Brand
+                - paragraph [ref=e248]: ALTHEORY BY AZORTE
+              - generic [ref=e249]:
+                - paragraph [ref=e250]: HSN Code
+                - paragraph [ref=e251]: "61033200"
+          - generic [ref=e252]:
+            - paragraph [ref=e253]: Upload Design and Colorway
+            - paragraph [ref=e254]: Design
+            - generic [ref=e256]:
+              - paragraph [ref=e257]: Upload design image front and back images are mandatory *
+              - generic [ref=e258] [cursor=pointer]:
+                - img [ref=e259]
+                - button "Upload Files" [ref=e261]:
+                  - generic [ref=e262]:
+                    - img [ref=e263]
+                    - text: Upload Files
+                - generic [ref=e265]: Drag and drop your files here
+                - generic [ref=e266]: "Supported Formats: jpg, png, jpeg (5MB)"
+              - generic [ref=e268]:
+                - generic [ref=e269]:
+                  - img "IMG1_20260324_090048.jpg" [ref=e270]
+                  - generic [ref=e271]:
+                    - paragraph [ref=e272]: IMG1_20260324_090048.jpg
+                    - paragraph [ref=e273]: 13.71 KB
+                - button [ref=e274] [cursor=pointer]:
+                  - img [ref=e275]
+            - paragraph [ref=e277]: Colorway
+            - generic [ref=e278]:
+              - generic [ref=e279]:
+                - generic [ref=e280]: Image
+                - generic [ref=e281]: Color Name
+                - generic [ref=e282]: Quantity Requested
+                - generic [ref=e283]: Cost per Piece ex GST
+                - generic [ref=e284]: Status
+                - generic [ref=e285]: Action
+              - generic [ref=e286]:
+                - img "pista green" [ref=e288] [cursor=pointer]
+                - generic [ref=e289]: pista green
+                - generic [ref=e290]: "100"
+                - generic [ref=e291]:
+                  - img [ref=e292]
+                  - text: "370"
+                - paragraph [ref=e295]: PENDING
+                - generic [ref=e296]:
+                  - button "Delete" [ref=e297] [cursor=pointer]:
+                    - img [ref=e298]
+                  - img "Edit" [ref=e300] [cursor=pointer]
+              - generic [ref=e302]:
+                - img "rose gold" [ref=e304] [cursor=pointer]
+                - generic [ref=e305]: rose gold
+                - generic [ref=e306]: "100"
+                - generic [ref=e307]:
+                  - img [ref=e308]
+                  - text: "370"
+                - paragraph [ref=e311]: PENDING
+                - generic [ref=e312]:
+                  - button "Delete" [ref=e313] [cursor=pointer]:
+                    - img [ref=e314]
+                  - img "Edit" [ref=e316] [cursor=pointer]
+              - generic [ref=e318]:
+                - img "aqua" [ref=e320] [cursor=pointer]
+                - generic [ref=e321]: aqua
+                - generic [ref=e322]: "100"
+                - generic [ref=e323]:
+                  - img [ref=e324]
+                  - text: "370"
+                - paragraph [ref=e327]: PENDING
+                - generic [ref=e328]:
+                  - button "Delete" [ref=e329] [cursor=pointer]:
+                    - img [ref=e330]
+                  - img "Edit" [ref=e332] [cursor=pointer]
+            - generic [ref=e336] [cursor=pointer]:
+              - img [ref=e337]
+              - button "Upload Files" [ref=e339]:
+                - generic [ref=e340]:
+                  - img [ref=e341]
+                  - text: Upload Files
+              - paragraph [ref=e343]: Drag and drop your files here
+              - paragraph [ref=e344]: "Supported Formats: jpg, png, jpeg (5MB)"
+            - generic [ref=e345]:
+              - button "Delete" [ref=e346] [cursor=pointer]:
+                - generic [ref=e347]: Delete
+              - button "Upload" [disabled]:
+                - generic: Upload
+            - generic [ref=e348]:
+              - paragraph [ref=e349]: Colorways Pack by IMPETUS
+              - generic [ref=e350]:
+                - generic [ref=e351]:
+                  - generic [ref=e352]: Image
+                  - generic [ref=e353]: Pack Name
+                  - generic [ref=e354]: Quantity
+                  - generic [ref=e355]: SAP Color ID
+                  - generic [ref=e356]: Vendor Cost
+                  - generic [ref=e357]: Items Per Pack
+                  - generic [ref=e358]: Status
+                  - generic [ref=e359]: Action
+                - generic [ref=e360]:
+                  - generic [ref=e362]:
+                    - img "Pack 1" [ref=e364] [cursor=pointer]
+                    - img "Pack 2" [ref=e366] [cursor=pointer]
+                    - img "Pack 3" [ref=e368] [cursor=pointer]
+                  - generic [ref=e370] [cursor=pointer]: Pack_1
+                  - generic [ref=e372]:
+                    - generic [ref=e373]: 100 Packs
+                    - generic [ref=e374]: (300 Units)
+                  - generic [ref=e375]: MULTI1
+                  - generic [ref=e377]:
+                    - generic [ref=e381]:
+                      - spinbutton: "750"
+                    - button "Link pack costs" [ref=e382] [cursor=pointer]:
+                      - img [ref=e383]
+                  - generic [ref=e385]: "3"
+                  - paragraph [ref=e387]: VENDOR APPROVED
+                  - generic [ref=e389]:
+                    - button "Approve Pack_1" [pressed] [ref=e390] [cursor=pointer]:
+                      - img [ref=e391]
+                    - button "Reject Pack_1" [ref=e393] [cursor=pointer]:
+                      - img [ref=e394]
+                - generic [ref=e396]:
+                  - generic [ref=e398]:
+                    - img "Pack 1" [ref=e400] [cursor=pointer]
+                    - img "Pack 2" [ref=e402] [cursor=pointer]
+                  - generic [ref=e406] [cursor=pointer]: Pack_2
+                  - generic [ref=e408]:
+                    - generic [ref=e409]: 100 Packs
+                    - generic [ref=e410]: (300 Units)
+                  - generic [ref=e411]: MULTI2
+                  - generic [ref=e417]:
+                    - spinbutton: "500"
+                  - generic [ref=e418]: "3"
+                  - paragraph [ref=e420]: VENDOR APPROVED
+                  - generic [ref=e422]:
+                    - button "Approve Pack_2" [pressed] [ref=e423] [cursor=pointer]:
+                      - img [ref=e424]
+                    - button "Reject Pack_2" [ref=e426] [cursor=pointer]:
+                      - img [ref=e427]
+            - generic [ref=e430]:
+              - generic [ref=e431]:
+                - generic [ref=e432]:
+                  - paragraph [ref=e433]: Colorways Pack
+                  - paragraph [ref=e434]: Create packs by bundling multiple colorways together
+                - button "Create Pack" [ref=e435] [cursor=pointer]:
+                  - generic [ref=e436]: Create Pack
+              - generic [ref=e438]:
+                - generic [ref=e439]:
+                  - paragraph [ref=e440]: Create Pack
+                  - button [ref=e441] [cursor=pointer]:
+                    - img [ref=e442]
+                - generic [ref=e444]:
+                  - generic [ref=e445]:
+                    - generic [ref=e446]: Image
+                    - generic [ref=e447]: Colorway
+                    - generic [ref=e448]: Items Per Pack
+                  - generic [ref=e449]:
+                    - img "pista green" [ref=e451] [cursor=pointer]
+                    - paragraph [ref=e453]: pista green
+                    - spinbutton [ref=e459]
+                  - generic [ref=e460]:
+                    - img "rose gold" [ref=e462] [cursor=pointer]
+                    - paragraph [ref=e464]: rose gold
+                    - spinbutton [ref=e470]: "2"
+                  - generic [ref=e471]:
+                    - img "aqua" [ref=e473] [cursor=pointer]
+                    - paragraph [ref=e475]: aqua
+                    - spinbutton [ref=e481]: "2"
+                - generic [ref=e482]:
+                  - generic [ref=e483]:
+                    - paragraph [ref=e484]: "Vendor Cost:"
+                    - spinbutton [ref=e489]: "650"
+                  - generic [ref=e490]:
+                    - button "Cancel" [active] [ref=e491] [cursor=pointer]:
+                      - generic [ref=e492]: Cancel
+                    - button "Create Pack" [ref=e493] [cursor=pointer]:
+                      - generic [ref=e494]: Create Pack
+          - generic [ref=e497]:
+            - generic [ref=e498]:
+              - generic [ref=e499]: Upload POM
+              - button "Download Sample" [ref=e500] [cursor=pointer]:
+                - img [ref=e501]
+                - text: Download Sample
+            - generic [ref=e503]:
+              - generic [ref=e504]: Upload the POM sheet based on the selected body block and size range*
+              - generic "Help" [ref=e506] [cursor=pointer]:
+                - img [ref=e507]
+            - generic [ref=e509] [cursor=pointer]:
+              - img [ref=e510]
+              - button "Upload File" [ref=e512]:
+                - generic [ref=e513]:
+                  - img [ref=e514]
+                  - text: Upload File
+              - generic [ref=e516]: Drag and drop your file here
+              - generic [ref=e517]: "Supported Format: XLS, XLSX (5MB)"
+            - generic [ref=e519]:
+              - generic [ref=e520]:
+                - img [ref=e522]
+                - generic [ref=e524]:
+                  - paragraph [ref=e525]: POM_Template (3)_20260324_110539.xlsx
+                  - paragraph [ref=e526]: 0.01 MB
+              - generic [ref=e527]: Approved
+          - generic [ref=e528]:
+            - paragraph [ref=e530]: Fabric Costing
+            - paragraph [ref=e531]: Submitted Fabric
+            - generic [ref=e533]:
+              - generic [ref=e534]:
+                - generic [ref=e535]: Cost Item Category
+                - generic [ref=e536]: Fabric Composition
+                - generic [ref=e537]: Thread Count/GSM
+                - generic [ref=e538]: Cost per unit
+                - generic [ref=e539]: Quantity
+                - generic [ref=e540]: UOM
+                - generic [ref=e541]: Total Cost
+              - generic [ref=e542]:
+                - generic [ref=e543]: Fabric
+                - textbox "Ex. cotton 90% Polyester 10%*" [ref=e549]: cotton100%
+                - textbox "Ex. 240/160*" [ref=e555]: 200/90
+                - generic [ref=e557]:
+                  - button "INR" [disabled] [ref=e559]:
+                    - text: INR
+                    - img [ref=e560]
+                  - spinbutton [ref=e566]: "10"
+                - textbox "Ex. 100" [ref=e572]: "10"
+                - generic [ref=e578] [cursor=pointer]:
+                  - generic [ref=e579]: KG
+                  - img [ref=e581]
+                - generic [ref=e584]: "100"
+              - generic [ref=e585]:
+                - generic [ref=e586]: Trim Fabric 1
+                - textbox "Ex. cotton 90% Polyester 10%" [ref=e592]
+                - textbox "Ex. 240/160" [ref=e598]
+                - generic [ref=e600]:
+                  - button "INR" [disabled] [ref=e602]:
+                    - text: INR
+                    - img [ref=e603]
+                  - spinbutton [ref=e609]
+                - textbox "Ex. 100" [ref=e615]: "0"
+                - generic [ref=e621] [cursor=pointer]:
+                  - generic [ref=e622]: "Ex: KG"
+                  - img [ref=e624]
+                - generic [ref=e627]: "0"
+              - generic [ref=e628]:
+                - generic [ref=e629]: Trim Fabric 2
+                - textbox "Ex. cotton 90% Polyester 10%" [ref=e635]
+                - textbox "Ex. 240/160" [ref=e641]
+                - generic [ref=e643]:
+                  - button "INR" [disabled] [ref=e645]:
+                    - text: INR
+                    - img [ref=e646]
+                  - spinbutton [ref=e652]
+                - textbox "Ex. 100" [ref=e658]: "0"
+                - generic [ref=e664] [cursor=pointer]:
+                  - generic [ref=e665]: "Ex: KG"
+                  - img [ref=e667]
+                - generic [ref=e670]: "0"
+            - paragraph [ref=e671]: Other Cost
+            - generic [ref=e672]:
+              - generic [ref=e673]:
+                - generic [ref=e674]: Cost Item Category
+                - generic [ref=e675]: Cost per unit
+              - generic [ref=e676]:
+                - generic [ref=e677]: Sewing Trims
+                - generic [ref=e679]:
+                  - button "INR" [disabled] [ref=e681]:
+                    - text: INR
+                    - img [ref=e682]
+                  - spinbutton [ref=e688]: "10"
+              - generic [ref=e689]:
+                - generic [ref=e690]: Labels and Tags
+                - generic [ref=e692]:
+                  - button "INR" [disabled] [ref=e694]:
+                    - text: INR
+                    - img [ref=e695]
+                  - spinbutton [ref=e701]: "10"
+              - generic [ref=e702]:
+                - generic [ref=e703]: Packing Trims
+                - generic [ref=e705]:
+                  - button "INR" [disabled] [ref=e707]:
+                    - text: INR
+                    - img [ref=e708]
+                  - spinbutton [ref=e714]: "10"
+              - generic [ref=e715]:
+                - generic [ref=e716]: Print/EMB/Washing
+                - generic [ref=e718]:
+                  - button "INR" [disabled] [ref=e720]:
+                    - text: INR
+                    - img [ref=e721]
+                  - spinbutton [ref=e727]: "10"
+              - generic [ref=e728]:
+                - generic [ref=e729]: Cutting and Making
+                - generic [ref=e731]:
+                  - button "INR" [disabled] [ref=e733]:
+                    - text: INR
+                    - img [ref=e734]
+                  - spinbutton [ref=e740]: "10"
+            - paragraph [ref=e741]: Margin in others
+            - generic [ref=e742]:
+              - generic [ref=e743]:
+                - generic [ref=e744]: Item Category
+                - generic [ref=e745]: Percentage and Cost
+              - generic [ref=e746]:
+                - generic [ref=e747]: Rejection
+                - generic [ref=e749]:
+                  - button "%" [disabled] [ref=e751]
+                  - spinbutton [ref=e756]: "10"
+              - generic [ref=e757]:
+                - generic [ref=e758]: Margin
+                - generic [ref=e760]:
+                  - button "%" [disabled] [ref=e762]
+                  - spinbutton [ref=e767]: "10"
+              - generic [ref=e768]:
+                - generic [ref=e769]: Testing
+                - generic [ref=e771]:
+                  - button [disabled] [ref=e773]:
+                    - img [ref=e774]
+                  - spinbutton [ref=e780]: "10"
+            - generic [ref=e781]:
+              - paragraph [ref=e782]: Total Estimated Cost
+              - paragraph [ref=e783]:
+                - img [ref=e784]
+                - text: "190"
+          - generic [ref=e787]:
+            - paragraph [ref=e788]: Comments
+            - generic [ref=e789]:
+              - generic [ref=e790]:
+                - button "B" [ref=e791] [cursor=pointer]:
+                  - generic [ref=e792]: B
+                - button "I" [ref=e793] [cursor=pointer]:
+                  - generic [ref=e794]: I
+                - button "U" [ref=e795] [cursor=pointer]:
+                  - generic [ref=e796]: U
+                - button "Attach file" [ref=e797] [cursor=pointer]:
+                  - img [ref=e798]
+              - generic [ref=e801]: Type your comment here
+            - generic [ref=e802]:
+              - button "Save Comment" [disabled]:
+                - generic: Save Comment
+```

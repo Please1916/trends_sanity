@@ -1,0 +1,12 @@
+✅ Read 1 rows from ODM sheet
+📊 First row: {
+  Theme: 'CASUALWEAR-H1-SHORTS',
+  Segment: 'MENS CASUAL',
+  Family: 'CASUAL WEAR',
+  Brick: 'SHORTS',
+  Brand: 'ALTHEORY BY AZORTE'
+}
+
+🔍 Validating: Theme=CASUALWEAR-H1-SHORTS | Brand=ALTHEORY BY AZORTE
+✅ Match found: Theme=CASUALWEAR-H1-SHORTS | Brand=ALTHEORY BY AZORTE
+🔗 Clicking Inspiration ID: MB/260226/0009

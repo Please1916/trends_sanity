@@ -1,0 +1,667 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Impetus" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: Impetus
+      - navigation "side-navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]:
+                - img [ref=e19]
+                - generic [ref=e21]: Purchasing
+              - img [ref=e22]
+          - list [ref=e24]:
+            - listitem [ref=e25]:
+              - link "Purchase Orders" [ref=e26] [cursor=pointer]:
+                - /url: /procuro/po
+                - generic [ref=e29]: Purchase Orders
+            - listitem [ref=e30]:
+              - link "Distribution Plans" [ref=e31] [cursor=pointer]:
+                - /url: /procuro/dp
+                - generic [ref=e34]: Distribution Plans
+            - listitem [ref=e35]:
+              - link "Commercial Reports" [ref=e36] [cursor=pointer]:
+                - /url: /procuro/cr
+                - generic [ref=e39]: Commercial Reports
+        - list [ref=e40]:
+          - listitem [ref=e41]:
+            - generic [ref=e43] [cursor=pointer]:
+              - generic [ref=e44]:
+                - img [ref=e45]
+                - generic [ref=e47]: Intell INR
+              - img [ref=e48]
+        - list [ref=e50]:
+          - listitem [ref=e51]:
+            - link "Store Utility" [ref=e52] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/invoice
+              - generic [ref=e55]:
+                - img [ref=e56]
+                - generic [ref=e58]: Store Utility
+        - list [ref=e59]:
+          - listitem [ref=e60]:
+            - link "IntelliStore" [ref=e61] [cursor=pointer]:
+              - /url: https://scan-recv.impetusz0.de/
+              - generic [ref=e64]:
+                - img [ref=e65]
+                - generic [ref=e67]: IntelliStore
+        - list [ref=e68]:
+          - listitem [ref=e69]:
+            - link "IntelliMake" [ref=e70] [cursor=pointer]:
+              - /url: https://scan-make.impetusz0.de/
+              - generic [ref=e73]:
+                - img [ref=e74]
+                - generic [ref=e77]: IntelliMake
+        - list [ref=e78]:
+          - listitem [ref=e79]:
+            - generic [ref=e81] [cursor=pointer]:
+              - generic [ref=e82]:
+                - img [ref=e83]
+                - generic [ref=e85]: UVP
+              - img [ref=e86]
+        - list [ref=e88]:
+          - listitem [ref=e89]:
+            - generic [ref=e91] [cursor=pointer]:
+              - generic [ref=e92]:
+                - img [ref=e93]
+                - generic [ref=e95]: Analytics
+              - img [ref=e96]
+        - list [ref=e98]:
+          - listitem:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - generic: Settings
+      - generic [ref=e99]:
+        - generic [ref=e102] [cursor=pointer]:
+          - img [ref=e104]
+          - generic [ref=e106]: Notification
+          - generic [ref=e108]: "+2"
+        - navigation "side-navigation" [ref=e110]:
+          - list [ref=e111]:
+            - listitem [ref=e112]:
+              - generic [ref=e115] [cursor=pointer]:
+                - img [ref=e116]
+                - generic [ref=e118]: Ask Impetus
+          - list [ref=e119]:
+            - listitem [ref=e120]:
+              - link "Support" [ref=e121] [cursor=pointer]:
+                - /url: https://instadesk.impetusz0.de/tickets
+                - generic [ref=e124]:
+                  - img [ref=e125]
+                  - generic [ref=e127]: Support
+        - generic [ref=e129] [cursor=pointer]:
+          - generic [ref=e130]: SS
+          - generic [ref=e131]:
+            - generic [ref=e132]:
+              - generic "Sanjeet Sharma" [ref=e133]
+              - paragraph [ref=e134]: odm-buyer
+            - img [ref=e135]
+    - main [ref=e137]:
+      - region "Notifications alt+T"
+      - generic [ref=e138]:
+        - heading "Purchase Orders" [level=2] [ref=e145]
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - generic [ref=e149]:
+              - tablist [ref=e151]:
+                - tab "All" [selected] [ref=e152] [cursor=pointer]
+                - tab "Received" [ref=e153] [cursor=pointer]
+                - tab "Accepted" [ref=e154] [cursor=pointer]
+                - tab "Fulfilled" [ref=e155] [cursor=pointer]
+              - generic [ref=e156]:
+                - generic [ref=e159]:
+                  - img [ref=e161]
+                  - textbox "Search by PO No and PR No" [ref=e163]
+                - button [ref=e165] [cursor=pointer]:
+                  - generic [ref=e167]:
+                    - img
+            - generic [ref=e170]:
+              - combobox "Supplier" [ref=e172] [cursor=pointer]:
+                - generic [ref=e173]: Supplier
+                - img [ref=e175]
+              - combobox "Priority" [ref=e178] [cursor=pointer]:
+                - generic [ref=e179]: Priority
+                - img [ref=e181]
+              - combobox "Style" [ref=e184] [cursor=pointer]:
+                - generic [ref=e185]: Style
+                - img [ref=e187]
+          - table [ref=e193]:
+            - rowgroup [ref=e194]:
+              - row "Select all PO Number Creation Date Supplier Site Delivery Date Amount Priority Status Action" [ref=e195]:
+                - cell "Select all" [ref=e196]:
+                  - checkbox "Select all" [ref=e199] [cursor=pointer]
+                - cell "PO Number" [ref=e200]:
+                  - generic [ref=e201] [cursor=pointer]:
+                    - text: PO Number
+                    - button [ref=e203]:
+                      - generic [ref=e206]:
+                        - img
+                - cell "Creation Date" [ref=e207]:
+                  - generic [ref=e208] [cursor=pointer]:
+                    - text: Creation Date
+                    - button [ref=e210]:
+                      - generic [ref=e213]:
+                        - img
+                - cell "Supplier" [ref=e214]:
+                  - generic [ref=e215] [cursor=pointer]: Supplier
+                - cell "Site" [ref=e216]:
+                  - generic [ref=e217] [cursor=pointer]:
+                    - text: Site
+                    - button [ref=e219]:
+                      - generic [ref=e222]:
+                        - img
+                - cell "Delivery Date" [ref=e223]:
+                  - generic [ref=e224] [cursor=pointer]:
+                    - text: Delivery Date
+                    - button [ref=e226]:
+                      - generic [ref=e229]:
+                        - img
+                - cell "Amount" [ref=e230]:
+                  - generic [ref=e231] [cursor=pointer]:
+                    - text: Amount
+                    - button [ref=e233]:
+                      - generic [ref=e236]:
+                        - img
+                - cell "Priority" [ref=e237]:
+                  - generic [ref=e238] [cursor=pointer]:
+                    - text: Priority
+                    - button [ref=e240]:
+                      - generic [ref=e243]:
+                        - img
+                - cell "Status" [ref=e244]:
+                  - generic [ref=e245] [cursor=pointer]:
+                    - text: Status
+                    - button [ref=e247]:
+                      - generic [ref=e250]:
+                        - img
+                - cell "Action" [ref=e251]:
+                  - generic [ref=e252] [cursor=pointer]: Action
+            - rowgroup [ref=e253]:
+              - row "Select row 2000115168 Mar 09, 2026 Apple & INDIA PVT LTD MSME F1CI May 21, 2026 ₹22,344,892.00 P1 SUBMITTED" [ref=e254]:
+                - cell "Select row" [ref=e255]:
+                  - checkbox "Select row" [ref=e258] [cursor=pointer]
+                - cell "2000115168" [ref=e259]:
+                  - paragraph [ref=e263]: "2000115168"
+                - cell "Mar 09, 2026" [ref=e264]:
+                  - paragraph [ref=e267]: Mar 09, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e268]:
+                  - generic [ref=e271] [cursor=pointer]:
+                    - paragraph [ref=e272]: Apple & INDIA PVT LTD
+                    - generic [ref=e275]: MSME
+                - cell "F1CI" [ref=e276]:
+                  - paragraph [ref=e279]: F1CI
+                - cell "May 21, 2026" [ref=e280]:
+                  - paragraph [ref=e283]: May 21, 2026
+                - cell "₹22,344,892.00" [ref=e284]:
+                  - paragraph [ref=e287]: ₹22,344,892.00
+                - cell "P1" [ref=e288]:
+                  - generic [ref=e292] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e293]:
+                  - generic [ref=e297] [cursor=pointer]: SUBMITTED
+                - cell [ref=e298]:
+                  - img [ref=e300] [cursor=pointer]
+              - row "Select row 2000115166 Mar 05, 2026 HOUSE OF PATHONA PVT LTD F1CI Jun 25, 2026 ₹22,344,892.00 P1 SUBMITTED" [ref=e302]:
+                - cell "Select row" [ref=e303]:
+                  - checkbox "Select row" [ref=e306] [cursor=pointer]
+                - cell "2000115166" [ref=e307]:
+                  - paragraph [ref=e311]: "2000115166"
+                - cell "Mar 05, 2026" [ref=e312]:
+                  - paragraph [ref=e315]: Mar 05, 2026
+                - cell "HOUSE OF PATHONA PVT LTD" [ref=e316]:
+                  - paragraph [ref=e320]: HOUSE OF PATHONA PVT LTD
+                - cell "F1CI" [ref=e321]:
+                  - paragraph [ref=e324]: F1CI
+                - cell "Jun 25, 2026" [ref=e325]:
+                  - paragraph [ref=e328]: Jun 25, 2026
+                - cell "₹22,344,892.00" [ref=e329]:
+                  - paragraph [ref=e332]: ₹22,344,892.00
+                - cell "P1" [ref=e333]:
+                  - generic [ref=e337] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e338]:
+                  - generic [ref=e342] [cursor=pointer]: SUBMITTED
+                - cell [ref=e343]:
+                  - img [ref=e345] [cursor=pointer]
+              - row "Select row 2000115164 Mar 04, 2026 Test Sup Rak 5 MSME F1CI May 21, 2026 ₹22,344,892.00 P1 SUBMITTED" [ref=e347]:
+                - cell "Select row" [ref=e348]:
+                  - checkbox "Select row" [ref=e351] [cursor=pointer]
+                - cell "2000115164" [ref=e352]:
+                  - paragraph [ref=e356]: "2000115164"
+                - cell "Mar 04, 2026" [ref=e357]:
+                  - paragraph [ref=e360]: Mar 04, 2026
+                - cell "Test Sup Rak 5 MSME" [ref=e361]:
+                  - generic [ref=e364] [cursor=pointer]:
+                    - paragraph [ref=e365]: Test Sup Rak 5
+                    - generic [ref=e368]: MSME
+                - cell "F1CI" [ref=e369]:
+                  - paragraph [ref=e372]: F1CI
+                - cell "May 21, 2026" [ref=e373]:
+                  - paragraph [ref=e376]: May 21, 2026
+                - cell "₹22,344,892.00" [ref=e377]:
+                  - paragraph [ref=e380]: ₹22,344,892.00
+                - cell "P1" [ref=e381]:
+                  - generic [ref=e385] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e386]:
+                  - generic [ref=e390] [cursor=pointer]: SUBMITTED
+                - cell [ref=e391]:
+                  - img [ref=e393] [cursor=pointer]
+              - row "Select row 2000115157 Mar 04, 2026 Apple & INDIA PVT LTD MSME F1CI Apr 21, 2026 ₹51,345,744.00 P1 SUBMITTED" [ref=e395]:
+                - cell "Select row" [ref=e396]:
+                  - checkbox "Select row" [ref=e399] [cursor=pointer]
+                - cell "2000115157" [ref=e400]:
+                  - paragraph [ref=e404]: "2000115157"
+                - cell "Mar 04, 2026" [ref=e405]:
+                  - paragraph [ref=e408]: Mar 04, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e409]:
+                  - generic [ref=e412] [cursor=pointer]:
+                    - paragraph [ref=e413]: Apple & INDIA PVT LTD
+                    - generic [ref=e416]: MSME
+                - cell "F1CI" [ref=e417]:
+                  - paragraph [ref=e420]: F1CI
+                - cell "Apr 21, 2026" [ref=e421]:
+                  - paragraph [ref=e424]: Apr 21, 2026
+                - cell "₹51,345,744.00" [ref=e425]:
+                  - paragraph [ref=e428]: ₹51,345,744.00
+                - cell "P1" [ref=e429]:
+                  - generic [ref=e433] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e434]:
+                  - generic [ref=e438] [cursor=pointer]: SUBMITTED
+                - cell [ref=e439]:
+                  - img [ref=e441] [cursor=pointer]
+              - row "Select row 2000115155 Mar 04, 2026 Apple & INDIA PVT LTD MSME SLCO Apr 27, 2026 ₹2,090,593.50 P3 SUBMITTED" [ref=e443]:
+                - cell "Select row" [ref=e444]:
+                  - checkbox "Select row" [ref=e447] [cursor=pointer]
+                - cell "2000115155" [ref=e448]:
+                  - paragraph [ref=e452]: "2000115155"
+                - cell "Mar 04, 2026" [ref=e453]:
+                  - paragraph [ref=e456]: Mar 04, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e457]:
+                  - generic [ref=e460] [cursor=pointer]:
+                    - paragraph [ref=e461]: Apple & INDIA PVT LTD
+                    - generic [ref=e464]: MSME
+                - cell "SLCO" [ref=e465]:
+                  - paragraph [ref=e468]: SLCO
+                - cell "Apr 27, 2026" [ref=e469]:
+                  - paragraph [ref=e472]: Apr 27, 2026
+                - cell "₹2,090,593.50" [ref=e473]:
+                  - paragraph [ref=e476]: ₹2,090,593.50
+                - cell "P3" [ref=e477]:
+                  - generic [ref=e481] [cursor=pointer]: P3
+                - cell "SUBMITTED" [ref=e482]:
+                  - generic [ref=e486] [cursor=pointer]: SUBMITTED
+                - cell [ref=e487]:
+                  - img [ref=e489] [cursor=pointer]
+              - row "Select row 2000115154 Mar 04, 2026 Apple & INDIA PVT LTD MSME W55B Apr 27, 2026 ₹3,045,885.25 P1 SUBMITTED" [ref=e491]:
+                - cell "Select row" [ref=e492]:
+                  - checkbox "Select row" [ref=e495] [cursor=pointer]
+                - cell "2000115154" [ref=e496]:
+                  - paragraph [ref=e500]: "2000115154"
+                - cell "Mar 04, 2026" [ref=e501]:
+                  - paragraph [ref=e504]: Mar 04, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e505]:
+                  - generic [ref=e508] [cursor=pointer]:
+                    - paragraph [ref=e509]: Apple & INDIA PVT LTD
+                    - generic [ref=e512]: MSME
+                - cell "W55B" [ref=e513]:
+                  - paragraph [ref=e516]: W55B
+                - cell "Apr 27, 2026" [ref=e517]:
+                  - paragraph [ref=e520]: Apr 27, 2026
+                - cell "₹3,045,885.25" [ref=e521]:
+                  - paragraph [ref=e524]: ₹3,045,885.25
+                - cell "P1" [ref=e525]:
+                  - generic [ref=e529] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e530]:
+                  - generic [ref=e534] [cursor=pointer]: SUBMITTED
+                - cell [ref=e535]:
+                  - img [ref=e537] [cursor=pointer]
+              - row "Select row 2000115156 Mar 04, 2026 Apple & INDIA PVT LTD MSME R690 Apr 27, 2026 ₹2,061,097.75 P1 SUBMITTED" [ref=e539]:
+                - cell "Select row" [ref=e540]:
+                  - checkbox "Select row" [ref=e543] [cursor=pointer]
+                - cell "2000115156" [ref=e544]:
+                  - paragraph [ref=e548]: "2000115156"
+                - cell "Mar 04, 2026" [ref=e549]:
+                  - paragraph [ref=e552]: Mar 04, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e553]:
+                  - generic [ref=e556] [cursor=pointer]:
+                    - paragraph [ref=e557]: Apple & INDIA PVT LTD
+                    - generic [ref=e560]: MSME
+                - cell "R690" [ref=e561]:
+                  - paragraph [ref=e564]: R690
+                - cell "Apr 27, 2026" [ref=e565]:
+                  - paragraph [ref=e568]: Apr 27, 2026
+                - cell "₹2,061,097.75" [ref=e569]:
+                  - paragraph [ref=e572]: ₹2,061,097.75
+                - cell "P1" [ref=e573]:
+                  - generic [ref=e577] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e578]:
+                  - generic [ref=e582] [cursor=pointer]: SUBMITTED
+                - cell [ref=e583]:
+                  - img [ref=e585] [cursor=pointer]
+              - row "Select row 2000115153 Mar 04, 2026 Apple & INDIA PVT LTD MSME SL7O Apr 27, 2026 ₹44,148,164.00 P3 SUBMITTED" [ref=e587]:
+                - cell "Select row" [ref=e588]:
+                  - checkbox "Select row" [ref=e591] [cursor=pointer]
+                - cell "2000115153" [ref=e592]:
+                  - paragraph [ref=e596]: "2000115153"
+                - cell "Mar 04, 2026" [ref=e597]:
+                  - paragraph [ref=e600]: Mar 04, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e601]:
+                  - generic [ref=e604] [cursor=pointer]:
+                    - paragraph [ref=e605]: Apple & INDIA PVT LTD
+                    - generic [ref=e608]: MSME
+                - cell "SL7O" [ref=e609]:
+                  - paragraph [ref=e612]: SL7O
+                - cell "Apr 27, 2026" [ref=e613]:
+                  - paragraph [ref=e616]: Apr 27, 2026
+                - cell "₹44,148,164.00" [ref=e617]:
+                  - paragraph [ref=e620]: ₹44,148,164.00
+                - cell "P3" [ref=e621]:
+                  - generic [ref=e625] [cursor=pointer]: P3
+                - cell "SUBMITTED" [ref=e626]:
+                  - generic [ref=e630] [cursor=pointer]: SUBMITTED
+                - cell [ref=e631]:
+                  - img [ref=e633] [cursor=pointer]
+              - row "Select row 2000115152 Feb 28, 2026 Apple & INDIA PVT LTD MSME R690 Apr 27, 2026 ₹3,930,979.25 P1 SUBMITTED" [ref=e635]:
+                - cell "Select row" [ref=e636]:
+                  - checkbox "Select row" [ref=e639] [cursor=pointer]
+                - cell "2000115152" [ref=e640]:
+                  - paragraph [ref=e644]: "2000115152"
+                - cell "Feb 28, 2026" [ref=e645]:
+                  - paragraph [ref=e648]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e649]:
+                  - generic [ref=e652] [cursor=pointer]:
+                    - paragraph [ref=e653]: Apple & INDIA PVT LTD
+                    - generic [ref=e656]: MSME
+                - cell "R690" [ref=e657]:
+                  - paragraph [ref=e660]: R690
+                - cell "Apr 27, 2026" [ref=e661]:
+                  - paragraph [ref=e664]: Apr 27, 2026
+                - cell "₹3,930,979.25" [ref=e665]:
+                  - paragraph [ref=e668]: ₹3,930,979.25
+                - cell "P1" [ref=e669]:
+                  - generic [ref=e673] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e674]:
+                  - generic [ref=e678] [cursor=pointer]: SUBMITTED
+                - cell [ref=e679]:
+                  - img [ref=e681] [cursor=pointer]
+              - row "Select row 2000115151 Feb 28, 2026 Apple & INDIA PVT LTD MSME SL7O Apr 27, 2026 ₹5,323,596.50 P3 SUBMITTED" [ref=e683]:
+                - cell "Select row" [ref=e684]:
+                  - checkbox "Select row" [ref=e687] [cursor=pointer]
+                - cell "2000115151" [ref=e688]:
+                  - paragraph [ref=e692]: "2000115151"
+                - cell "Feb 28, 2026" [ref=e693]:
+                  - paragraph [ref=e696]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e697]:
+                  - generic [ref=e700] [cursor=pointer]:
+                    - paragraph [ref=e701]: Apple & INDIA PVT LTD
+                    - generic [ref=e704]: MSME
+                - cell "SL7O" [ref=e705]:
+                  - paragraph [ref=e708]: SL7O
+                - cell "Apr 27, 2026" [ref=e709]:
+                  - paragraph [ref=e712]: Apr 27, 2026
+                - cell "₹5,323,596.50" [ref=e713]:
+                  - paragraph [ref=e716]: ₹5,323,596.50
+                - cell "P3" [ref=e717]:
+                  - generic [ref=e721] [cursor=pointer]: P3
+                - cell "SUBMITTED" [ref=e722]:
+                  - generic [ref=e726] [cursor=pointer]: SUBMITTED
+                - cell [ref=e727]:
+                  - img [ref=e729] [cursor=pointer]
+              - row "Select row 2000115150 Feb 28, 2026 Apple & INDIA PVT LTD MSME W55B Apr 27, 2026 ₹5,500,839.00 P1 SUBMITTED" [ref=e731]:
+                - cell "Select row" [ref=e732]:
+                  - checkbox "Select row" [ref=e735] [cursor=pointer]
+                - cell "2000115150" [ref=e736]:
+                  - paragraph [ref=e740]: "2000115150"
+                - cell "Feb 28, 2026" [ref=e741]:
+                  - paragraph [ref=e744]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e745]:
+                  - generic [ref=e748] [cursor=pointer]:
+                    - paragraph [ref=e749]: Apple & INDIA PVT LTD
+                    - generic [ref=e752]: MSME
+                - cell "W55B" [ref=e753]:
+                  - paragraph [ref=e756]: W55B
+                - cell "Apr 27, 2026" [ref=e757]:
+                  - paragraph [ref=e760]: Apr 27, 2026
+                - cell "₹5,500,839.00" [ref=e761]:
+                  - paragraph [ref=e764]: ₹5,500,839.00
+                - cell "P1" [ref=e765]:
+                  - generic [ref=e769] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e770]:
+                  - generic [ref=e774] [cursor=pointer]: SUBMITTED
+                - cell [ref=e775]:
+                  - img [ref=e777] [cursor=pointer]
+              - row "Select row 2000115149 Feb 28, 2026 Apple & INDIA PVT LTD MSME SLCO Apr 27, 2026 ₹3,671,446.00 P3 SUBMITTED" [ref=e779]:
+                - cell "Select row" [ref=e780]:
+                  - checkbox "Select row" [ref=e783] [cursor=pointer]
+                - cell "2000115149" [ref=e784]:
+                  - paragraph [ref=e788]: "2000115149"
+                - cell "Feb 28, 2026" [ref=e789]:
+                  - paragraph [ref=e792]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e793]:
+                  - generic [ref=e796] [cursor=pointer]:
+                    - paragraph [ref=e797]: Apple & INDIA PVT LTD
+                    - generic [ref=e800]: MSME
+                - cell "SLCO" [ref=e801]:
+                  - paragraph [ref=e804]: SLCO
+                - cell "Apr 27, 2026" [ref=e805]:
+                  - paragraph [ref=e808]: Apr 27, 2026
+                - cell "₹3,671,446.00" [ref=e809]:
+                  - paragraph [ref=e812]: ₹3,671,446.00
+                - cell "P3" [ref=e813]:
+                  - generic [ref=e817] [cursor=pointer]: P3
+                - cell "SUBMITTED" [ref=e818]:
+                  - generic [ref=e822] [cursor=pointer]: SUBMITTED
+                - cell [ref=e823]:
+                  - img [ref=e825] [cursor=pointer]
+              - row "Select row 2000115147 Feb 28, 2026 Apple & INDIA PVT LTD MSME W55B May 31, 2026 ₹4,791,870.00 P1 SUBMITTED" [ref=e827]:
+                - cell "Select row" [ref=e828]:
+                  - checkbox "Select row" [ref=e831] [cursor=pointer]
+                - cell "2000115147" [ref=e832]:
+                  - paragraph [ref=e836]: "2000115147"
+                - cell "Feb 28, 2026" [ref=e837]:
+                  - paragraph [ref=e840]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e841]:
+                  - generic [ref=e844] [cursor=pointer]:
+                    - paragraph [ref=e845]: Apple & INDIA PVT LTD
+                    - generic [ref=e848]: MSME
+                - cell "W55B" [ref=e849]:
+                  - paragraph [ref=e852]: W55B
+                - cell "May 31, 2026" [ref=e853]:
+                  - paragraph [ref=e856]: May 31, 2026
+                - cell "₹4,791,870.00" [ref=e857]:
+                  - paragraph [ref=e860]: ₹4,791,870.00
+                - cell "P1" [ref=e861]:
+                  - generic [ref=e865] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e866]:
+                  - generic [ref=e870] [cursor=pointer]: SUBMITTED
+                - cell [ref=e871]:
+                  - img [ref=e873] [cursor=pointer]
+              - row "Select row 2000115145 Feb 28, 2026 Apple & INDIA PVT LTD MSME R690 May 31, 2026 ₹5,013,423.00 P1 SUBMITTED" [ref=e875]:
+                - cell "Select row" [ref=e876]:
+                  - checkbox "Select row" [ref=e879] [cursor=pointer]
+                - cell "2000115145" [ref=e880]:
+                  - paragraph [ref=e884]: "2000115145"
+                - cell "Feb 28, 2026" [ref=e885]:
+                  - paragraph [ref=e888]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e889]:
+                  - generic [ref=e892] [cursor=pointer]:
+                    - paragraph [ref=e893]: Apple & INDIA PVT LTD
+                    - generic [ref=e896]: MSME
+                - cell "R690" [ref=e897]:
+                  - paragraph [ref=e900]: R690
+                - cell "May 31, 2026" [ref=e901]:
+                  - paragraph [ref=e904]: May 31, 2026
+                - cell "₹5,013,423.00" [ref=e905]:
+                  - paragraph [ref=e908]: ₹5,013,423.00
+                - cell "P1" [ref=e909]:
+                  - generic [ref=e913] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e914]:
+                  - generic [ref=e918] [cursor=pointer]: SUBMITTED
+                - cell [ref=e919]:
+                  - img [ref=e921] [cursor=pointer]
+              - row "Select row 2000115148 Feb 28, 2026 Apple & INDIA PVT LTD MSME SL7O May 31, 2026 ₹3,728,416.75 P3 SUBMITTED" [ref=e923]:
+                - cell "Select row" [ref=e924]:
+                  - checkbox "Select row" [ref=e927] [cursor=pointer]
+                - cell "2000115148" [ref=e928]:
+                  - paragraph [ref=e932]: "2000115148"
+                - cell "Feb 28, 2026" [ref=e933]:
+                  - paragraph [ref=e936]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e937]:
+                  - generic [ref=e940] [cursor=pointer]:
+                    - paragraph [ref=e941]: Apple & INDIA PVT LTD
+                    - generic [ref=e944]: MSME
+                - cell "SL7O" [ref=e945]:
+                  - paragraph [ref=e948]: SL7O
+                - cell "May 31, 2026" [ref=e949]:
+                  - paragraph [ref=e952]: May 31, 2026
+                - cell "₹3,728,416.75" [ref=e953]:
+                  - paragraph [ref=e956]: ₹3,728,416.75
+                - cell "P3" [ref=e957]:
+                  - generic [ref=e961] [cursor=pointer]: P3
+                - cell "SUBMITTED" [ref=e962]:
+                  - generic [ref=e966] [cursor=pointer]: SUBMITTED
+                - cell [ref=e967]:
+                  - img [ref=e969] [cursor=pointer]
+              - row "Select row 2000115146 Feb 28, 2026 Apple & INDIA PVT LTD MSME SLCO May 31, 2026 ₹4,310,784.00 P3 SUBMITTED" [ref=e971]:
+                - cell "Select row" [ref=e972]:
+                  - checkbox "Select row" [ref=e975] [cursor=pointer]
+                - cell "2000115146" [ref=e976]:
+                  - paragraph [ref=e980]: "2000115146"
+                - cell "Feb 28, 2026" [ref=e981]:
+                  - paragraph [ref=e984]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e985]:
+                  - generic [ref=e988] [cursor=pointer]:
+                    - paragraph [ref=e989]: Apple & INDIA PVT LTD
+                    - generic [ref=e992]: MSME
+                - cell "SLCO" [ref=e993]:
+                  - paragraph [ref=e996]: SLCO
+                - cell "May 31, 2026" [ref=e997]:
+                  - paragraph [ref=e1000]: May 31, 2026
+                - cell "₹4,310,784.00" [ref=e1001]:
+                  - paragraph [ref=e1004]: ₹4,310,784.00
+                - cell "P3" [ref=e1005]:
+                  - generic [ref=e1009] [cursor=pointer]: P3
+                - cell "SUBMITTED" [ref=e1010]:
+                  - generic [ref=e1014] [cursor=pointer]: SUBMITTED
+                - cell [ref=e1015]:
+                  - img [ref=e1017] [cursor=pointer]
+              - row "Select row 2000115142 Feb 28, 2026 Apple & INDIA PVT LTD MSME SLCO Mar 31, 2026 ₹6,083,206.50 P3 SUBMITTED" [ref=e1019]:
+                - cell "Select row" [ref=e1020]:
+                  - checkbox "Select row" [ref=e1023] [cursor=pointer]
+                - cell "2000115142" [ref=e1024]:
+                  - paragraph [ref=e1028]: "2000115142"
+                - cell "Feb 28, 2026" [ref=e1029]:
+                  - paragraph [ref=e1032]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e1033]:
+                  - generic [ref=e1036] [cursor=pointer]:
+                    - paragraph [ref=e1037]: Apple & INDIA PVT LTD
+                    - generic [ref=e1040]: MSME
+                - cell "SLCO" [ref=e1041]:
+                  - paragraph [ref=e1044]: SLCO
+                - cell "Mar 31, 2026" [ref=e1045]:
+                  - paragraph [ref=e1048]: Mar 31, 2026
+                - cell "₹6,083,206.50" [ref=e1049]:
+                  - paragraph [ref=e1052]: ₹6,083,206.50
+                - cell "P3" [ref=e1053]:
+                  - generic [ref=e1057] [cursor=pointer]: P3
+                - cell "SUBMITTED" [ref=e1058]:
+                  - generic [ref=e1062] [cursor=pointer]: SUBMITTED
+                - cell [ref=e1063]:
+                  - img [ref=e1065] [cursor=pointer]
+              - row "Select row 2000115141 Feb 28, 2026 Apple & INDIA PVT LTD MSME SL7O Mar 31, 2026 ₹4,981,772.50 P3 SUBMITTED" [ref=e1067]:
+                - cell "Select row" [ref=e1068]:
+                  - checkbox "Select row" [ref=e1071] [cursor=pointer]
+                - cell "2000115141" [ref=e1072]:
+                  - paragraph [ref=e1076]: "2000115141"
+                - cell "Feb 28, 2026" [ref=e1077]:
+                  - paragraph [ref=e1080]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e1081]:
+                  - generic [ref=e1084] [cursor=pointer]:
+                    - paragraph [ref=e1085]: Apple & INDIA PVT LTD
+                    - generic [ref=e1088]: MSME
+                - cell "SL7O" [ref=e1089]:
+                  - paragraph [ref=e1092]: SL7O
+                - cell "Mar 31, 2026" [ref=e1093]:
+                  - paragraph [ref=e1096]: Mar 31, 2026
+                - cell "₹4,981,772.50" [ref=e1097]:
+                  - paragraph [ref=e1100]: ₹4,981,772.50
+                - cell "P3" [ref=e1101]:
+                  - generic [ref=e1105] [cursor=pointer]: P3
+                - cell "SUBMITTED" [ref=e1106]:
+                  - generic [ref=e1110] [cursor=pointer]: SUBMITTED
+                - cell [ref=e1111]:
+                  - img [ref=e1113] [cursor=pointer]
+              - row "Select row 2000115144 Feb 28, 2026 Apple & INDIA PVT LTD MSME R690 Mar 31, 2026 ₹4,582,977.50 P1 SUBMITTED" [ref=e1115]:
+                - cell "Select row" [ref=e1116]:
+                  - checkbox "Select row" [ref=e1119] [cursor=pointer]
+                - cell "2000115144" [ref=e1120]:
+                  - paragraph [ref=e1124]: "2000115144"
+                - cell "Feb 28, 2026" [ref=e1125]:
+                  - paragraph [ref=e1128]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e1129]:
+                  - generic [ref=e1132] [cursor=pointer]:
+                    - paragraph [ref=e1133]: Apple & INDIA PVT LTD
+                    - generic [ref=e1136]: MSME
+                - cell "R690" [ref=e1137]:
+                  - paragraph [ref=e1140]: R690
+                - cell "Mar 31, 2026" [ref=e1141]:
+                  - paragraph [ref=e1144]: Mar 31, 2026
+                - cell "₹4,582,977.50" [ref=e1145]:
+                  - paragraph [ref=e1148]: ₹4,582,977.50
+                - cell "P1" [ref=e1149]:
+                  - generic [ref=e1153] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e1154]:
+                  - generic [ref=e1158] [cursor=pointer]: SUBMITTED
+                - cell [ref=e1159]:
+                  - img [ref=e1161] [cursor=pointer]
+              - row "Select row 2000115143 Feb 28, 2026 Apple & INDIA PVT LTD MSME W55B Mar 31, 2026 ₹5,456,528.50 P1 SUBMITTED" [ref=e1163]:
+                - cell "Select row" [ref=e1164]:
+                  - checkbox "Select row" [ref=e1167] [cursor=pointer]
+                - cell "2000115143" [ref=e1168]:
+                  - paragraph [ref=e1172]: "2000115143"
+                - cell "Feb 28, 2026" [ref=e1173]:
+                  - paragraph [ref=e1176]: Feb 28, 2026
+                - cell "Apple & INDIA PVT LTD MSME" [ref=e1177]:
+                  - generic [ref=e1180] [cursor=pointer]:
+                    - paragraph [ref=e1181]: Apple & INDIA PVT LTD
+                    - generic [ref=e1184]: MSME
+                - cell "W55B" [ref=e1185]:
+                  - paragraph [ref=e1188]: W55B
+                - cell "Mar 31, 2026" [ref=e1189]:
+                  - paragraph [ref=e1192]: Mar 31, 2026
+                - cell "₹5,456,528.50" [ref=e1193]:
+                  - paragraph [ref=e1196]: ₹5,456,528.50
+                - cell "P1" [ref=e1197]:
+                  - generic [ref=e1201] [cursor=pointer]: P1
+                - cell "SUBMITTED" [ref=e1202]:
+                  - generic [ref=e1206] [cursor=pointer]: SUBMITTED
+                - cell [ref=e1207]:
+                  - img [ref=e1209] [cursor=pointer]
+          - generic [ref=e1219]:
+            - generic [ref=e1220]:
+              - generic [ref=e1221]: Rows per page
+              - button "20" [ref=e1223] [cursor=pointer]:
+                - textbox "Search options" [ref=e1226]:
+                  - /placeholder: "20"
+                  - text: "20"
+                - img [ref=e1228]
+            - generic [ref=e1230]:
+              - generic [ref=e1231]:
+                - generic [ref=e1232]: Page
+                - textbox [ref=e1235]: "1"
+                - generic [ref=e1236]: of 4671
+              - generic [ref=e1237]:
+                - generic [ref=e1238]:
+                  - button [disabled]:
+                    - generic:
+                      - generic:
+                        - img
+                - button [ref=e1240] [cursor=pointer]:
+                  - generic [ref=e1242]:
+                    - img
+```

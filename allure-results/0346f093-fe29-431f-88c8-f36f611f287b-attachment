@@ -1,0 +1,373 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Impetus" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: Impetus
+      - navigation "side-navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]:
+                - img [ref=e19]
+                - generic [ref=e21]: Purchasing
+              - img [ref=e22]
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e27] [cursor=pointer]:
+              - generic [ref=e28]:
+                - img [ref=e29]
+                - generic [ref=e31]: Intell INR
+              - img [ref=e32]
+        - list [ref=e34]:
+          - listitem [ref=e35]:
+            - link "Store Utility" [ref=e36] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/invoice
+              - generic [ref=e39]:
+                - img [ref=e40]
+                - generic [ref=e42]: Store Utility
+        - list [ref=e43]:
+          - listitem [ref=e44]:
+            - link "IntelliStore" [ref=e45] [cursor=pointer]:
+              - /url: https://scan-recv.impetusz0.de/
+              - generic [ref=e48]:
+                - img [ref=e49]
+                - generic [ref=e51]: IntelliStore
+        - list [ref=e52]:
+          - listitem [ref=e53]:
+            - link "IntelliMake" [ref=e54] [cursor=pointer]:
+              - /url: https://scan-make.impetusz0.de/
+              - generic [ref=e57]:
+                - img [ref=e58]
+                - generic [ref=e61]: IntelliMake
+        - list [ref=e62]:
+          - listitem [ref=e63]:
+            - generic [ref=e65] [cursor=pointer]:
+              - generic [ref=e66]:
+                - img [ref=e67]
+                - generic [ref=e69]: UVP
+              - img [ref=e70]
+          - list [ref=e72]:
+            - listitem [ref=e73]:
+              - link "Range Architecture" [ref=e74] [cursor=pointer]:
+                - /url: /uvp/range-architecture
+                - generic [ref=e77]: Range Architecture
+            - listitem [ref=e78]:
+              - link "ODM" [ref=e79] [cursor=pointer]:
+                - /url: /uvp/odm
+                - generic [ref=e82]: ODM
+            - listitem [ref=e83]:
+              - link "Size Set & Ratios" [ref=e84] [cursor=pointer]:
+                - /url: /uvp/sizeRatioFile
+                - generic [ref=e87]: Size Set & Ratios
+        - list [ref=e88]:
+          - listitem [ref=e89]:
+            - generic [ref=e91] [cursor=pointer]:
+              - generic [ref=e92]:
+                - img [ref=e93]
+                - generic [ref=e95]: Analytics
+              - img [ref=e96]
+        - list [ref=e98]:
+          - listitem:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - generic: Settings
+      - generic [ref=e99]:
+        - generic [ref=e102] [cursor=pointer]:
+          - img [ref=e104]
+          - generic [ref=e106]: Notification
+          - generic [ref=e108]: "+2"
+        - navigation "side-navigation" [ref=e110]:
+          - list [ref=e111]:
+            - listitem [ref=e112]:
+              - generic [ref=e115] [cursor=pointer]:
+                - img [ref=e116]
+                - generic [ref=e118]: Ask Impetus
+          - list [ref=e119]:
+            - listitem [ref=e120]:
+              - link "Support" [ref=e121] [cursor=pointer]:
+                - /url: https://instadesk.impetusz0.de/tickets
+                - generic [ref=e124]:
+                  - img [ref=e125]
+                  - generic [ref=e127]: Support
+        - generic [ref=e129] [cursor=pointer]:
+          - generic [ref=e130]: SS
+          - generic [ref=e131]:
+            - generic [ref=e132]:
+              - generic "Sanjeet Sharma" [ref=e133]
+              - paragraph [ref=e134]: odm-buyer
+            - img [ref=e135]
+    - main [ref=e137]:
+      - generic [ref=e138]:
+        - paragraph [ref=e141]: Range Architecture
+        - generic [ref=e144]:
+          - generic "Scrollable Tab Container" [ref=e147]:
+            - list [ref=e148]:
+              - listitem [ref=e149]:
+                - tab "Current Global RA" [ref=e150] [cursor=pointer]:
+                  - generic [ref=e151]: Current Global RA
+              - listitem [ref=e152]:
+                - tab "Old Global RA" [ref=e153] [cursor=pointer]:
+                  - generic [ref=e154]: Old Global RA
+          - generic [ref=e156]:
+            - generic [ref=e158]:
+              - generic [ref=e161]:
+                - img [ref=e163]
+                - textbox "Search" [ref=e166]
+              - button [ref=e168] [cursor=pointer]:
+                - img [ref=e170]
+            - generic [ref=e177]:
+              - generic [ref=e183] [cursor=pointer]:
+                - generic [ref=e184]: "25"
+                - img [ref=e186]
+              - generic [ref=e188]: 1-25 of 25
+              - generic:
+                - img
+              - generic [ref=e190]: "1"
+              - generic:
+                - img
+          - generic [ref=e193]:
+            - generic [ref=e194] [cursor=pointer]:
+              - text: Brand
+              - img [ref=e195]
+            - generic [ref=e197] [cursor=pointer]:
+              - text: Season
+              - img [ref=e198]
+            - generic [ref=e200] [cursor=pointer]:
+              - text: Hit
+              - img [ref=e201]
+            - generic [ref=e203] [cursor=pointer]:
+              - text: Format
+              - img [ref=e204]
+            - paragraph [ref=e206]: Clear All
+          - table [ref=e213]:
+            - rowgroup [ref=e214]:
+              - row "RA Id Format Brand Season Hit" [ref=e215]:
+                - columnheader "RA Id" [ref=e216] [cursor=pointer]:
+                  - generic [ref=e217]:
+                    - generic [ref=e218]: RA Id
+                    - img [ref=e220]
+                - columnheader "Format" [ref=e222] [cursor=pointer]:
+                  - generic [ref=e223]:
+                    - generic [ref=e224]: Format
+                    - img [ref=e226]
+                - columnheader "Brand" [ref=e228] [cursor=pointer]:
+                  - generic [ref=e229]:
+                    - generic [ref=e230]: Brand
+                    - img [ref=e232]
+                - columnheader "Season" [ref=e234] [cursor=pointer]:
+                  - generic [ref=e235]:
+                    - generic [ref=e236]: Season
+                    - img [ref=e238]
+                - columnheader "Hit" [ref=e240] [cursor=pointer]:
+                  - generic [ref=e241]:
+                    - generic [ref=e242]: Hit
+                    - img [ref=e244]
+            - rowgroup [ref=e246]:
+              - row "RA-260205-0001 TRENDS ALTHEORY BY AZORTE SS-25 H1" [ref=e247]:
+                - cell "RA-260205-0001" [ref=e248]:
+                  - generic [ref=e249] [cursor=pointer]: RA-260205-0001
+                - cell "TRENDS" [ref=e250]:
+                  - generic [ref=e251]: TRENDS
+                - cell "ALTHEORY BY AZORTE" [ref=e252]
+                - cell "SS-25" [ref=e253]
+                - cell "H1" [ref=e254]
+              - row "RA-260205-0002 TRENDS ALTHEORY BY AZORTE SS-25 H2" [ref=e255]:
+                - cell "RA-260205-0002" [ref=e256]:
+                  - generic [ref=e257] [cursor=pointer]: RA-260205-0002
+                - cell "TRENDS" [ref=e258]:
+                  - generic [ref=e259]: TRENDS
+                - cell "ALTHEORY BY AZORTE" [ref=e260]
+                - cell "SS-25" [ref=e261]
+                - cell "H2" [ref=e262]
+              - row "RA-260205-0007 TRENDS ALTHEORY BY AZORTE SS-25 H3" [ref=e263]:
+                - cell "RA-260205-0007" [ref=e264]:
+                  - generic [ref=e265] [cursor=pointer]: RA-260205-0007
+                - cell "TRENDS" [ref=e266]:
+                  - generic [ref=e267]: TRENDS
+                - cell "ALTHEORY BY AZORTE" [ref=e268]
+                - cell "SS-25" [ref=e269]
+                - cell "H3" [ref=e270]
+              - row "RA-260205-0008 TRENDS ALTHEORY BY AZORTE SS-25 H4" [ref=e271]:
+                - cell "RA-260205-0008" [ref=e272]:
+                  - generic [ref=e273] [cursor=pointer]: RA-260205-0008
+                - cell "TRENDS" [ref=e274]:
+                  - generic [ref=e275]: TRENDS
+                - cell "ALTHEORY BY AZORTE" [ref=e276]
+                - cell "SS-25" [ref=e277]
+                - cell "H4" [ref=e278]
+              - row "RA-260205-0009 TRENDS ALTHEORY BY AZORTE SS-25 H5" [ref=e279]:
+                - cell "RA-260205-0009" [ref=e280]:
+                  - generic [ref=e281] [cursor=pointer]: RA-260205-0009
+                - cell "TRENDS" [ref=e282]:
+                  - generic [ref=e283]: TRENDS
+                - cell "ALTHEORY BY AZORTE" [ref=e284]
+                - cell "SS-25" [ref=e285]
+                - cell "H5" [ref=e286]
+              - row "RA-260205-0011 TRENDS ALTHEORY BY AZORTE SS-25 H6" [ref=e287]:
+                - cell "RA-260205-0011" [ref=e288]:
+                  - generic [ref=e289] [cursor=pointer]: RA-260205-0011
+                - cell "TRENDS" [ref=e290]:
+                  - generic [ref=e291]: TRENDS
+                - cell "ALTHEORY BY AZORTE" [ref=e292]
+                - cell "SS-25" [ref=e293]
+                - cell "H6" [ref=e294]
+              - row "RA-260205-0010 TRENDS ALTHEORY BY AZORTE SS-25 H7" [ref=e295]:
+                - cell "RA-260205-0010" [ref=e296]:
+                  - generic [ref=e297] [cursor=pointer]: RA-260205-0010
+                - cell "TRENDS" [ref=e298]:
+                  - generic [ref=e299]: TRENDS
+                - cell "ALTHEORY BY AZORTE" [ref=e300]
+                - cell "SS-25" [ref=e301]
+                - cell "H7" [ref=e302]
+              - row "RA-260211-0002 TRENDS AVAASA MIX N' MATCH AWSS-26 H1" [ref=e303]:
+                - cell "RA-260211-0002" [ref=e304]:
+                  - generic [ref=e305] [cursor=pointer]: RA-260211-0002
+                - cell "TRENDS" [ref=e306]:
+                  - generic [ref=e307]: TRENDS
+                - cell "AVAASA MIX N' MATCH" [ref=e308]
+                - cell "AWSS-26" [ref=e309]
+                - cell "H1" [ref=e310]
+              - row "RA-260211-0007 TRENDS AVAASA MIX N' MATCH AWSS-26 H2" [ref=e311]:
+                - cell "RA-260211-0007" [ref=e312]:
+                  - generic [ref=e313] [cursor=pointer]: RA-260211-0007
+                - cell "TRENDS" [ref=e314]:
+                  - generic [ref=e315]: TRENDS
+                - cell "AVAASA MIX N' MATCH" [ref=e316]
+                - cell "AWSS-26" [ref=e317]
+                - cell "H2" [ref=e318]
+              - row "RA-260212-0005 TRENDS AVAASA MIX N' MATCH AWSS-26 H3" [ref=e319]:
+                - cell "RA-260212-0005" [ref=e320]:
+                  - generic [ref=e321] [cursor=pointer]: RA-260212-0005
+                - cell "TRENDS" [ref=e322]:
+                  - generic [ref=e323]: TRENDS
+                - cell "AVAASA MIX N' MATCH" [ref=e324]
+                - cell "AWSS-26" [ref=e325]
+                - cell "H3" [ref=e326]
+              - row "RA-260209-0003 YOUSTA DNMX AWSS-26 H1" [ref=e327]:
+                - cell "RA-260209-0003" [ref=e328]:
+                  - generic [ref=e329] [cursor=pointer]: RA-260209-0003
+                - cell "YOUSTA" [ref=e330]:
+                  - generic [ref=e331]: YOUSTA
+                - cell "DNMX" [ref=e332]
+                - cell "AWSS-26" [ref=e333]
+                - cell "H1" [ref=e334]
+              - row "RA-260224-0002 TRENDS FIG AWSS-26 H3" [ref=e335]:
+                - cell "RA-260224-0002" [ref=e336]:
+                  - generic [ref=e337] [cursor=pointer]: RA-260224-0002
+                - cell "TRENDS" [ref=e338]:
+                  - generic [ref=e339]: TRENDS
+                - cell "FIG" [ref=e340]
+                - cell "AWSS-26" [ref=e341]
+                - cell "H3" [ref=e342]
+              - row "RA-260209-0002 YOUSTA KB TEAM SPIRIT AWSS-26 H1" [ref=e343]:
+                - cell "RA-260209-0002" [ref=e344]:
+                  - generic [ref=e345] [cursor=pointer]: RA-260209-0002
+                - cell "YOUSTA" [ref=e346]:
+                  - generic [ref=e347]: YOUSTA
+                - cell "KB TEAM SPIRIT" [ref=e348]
+                - cell "AWSS-26" [ref=e349]
+                - cell "H1" [ref=e350]
+              - row "RA-260205-0003 YOUSTA YOUSTA AWSS-26 H1" [ref=e351]:
+                - cell "RA-260205-0003" [ref=e352]:
+                  - generic [ref=e353] [cursor=pointer]: RA-260205-0003
+                - cell "YOUSTA" [ref=e354]:
+                  - generic [ref=e355]: YOUSTA
+                - cell "YOUSTA" [ref=e356]
+                - cell "AWSS-26" [ref=e357]
+                - cell "H1" [ref=e358]
+              - row "RA-260212-0003 YOUSTA YOUSTA AWSS-26 H10" [ref=e359]:
+                - cell "RA-260212-0003" [ref=e360]:
+                  - generic [ref=e361] [cursor=pointer]: RA-260212-0003
+                - cell "YOUSTA" [ref=e362]:
+                  - generic [ref=e363]: YOUSTA
+                - cell "YOUSTA" [ref=e364]
+                - cell "AWSS-26" [ref=e365]
+                - cell "H10" [ref=e366]
+              - row "RA-260212-0004 YOUSTA YOUSTA AWSS-26 H11" [ref=e367]:
+                - cell "RA-260212-0004" [ref=e368]:
+                  - generic [ref=e369] [cursor=pointer]: RA-260212-0004
+                - cell "YOUSTA" [ref=e370]:
+                  - generic [ref=e371]: YOUSTA
+                - cell "YOUSTA" [ref=e372]
+                - cell "AWSS-26" [ref=e373]
+                - cell "H11" [ref=e374]
+              - row "RA-260302-0001 YOUSTA YOUSTA AWSS-26 H12" [ref=e375]:
+                - cell "RA-260302-0001" [ref=e376]:
+                  - generic [ref=e377] [cursor=pointer]: RA-260302-0001
+                - cell "YOUSTA" [ref=e378]:
+                  - generic [ref=e379]: YOUSTA
+                - cell "YOUSTA" [ref=e380]
+                - cell "AWSS-26" [ref=e381]
+                - cell "H12" [ref=e382]
+              - row "RA-260209-0001 YOUSTA YOUSTA AWSS-26 H2" [ref=e383]:
+                - cell "RA-260209-0001" [ref=e384]:
+                  - generic [ref=e385] [cursor=pointer]: RA-260209-0001
+                - cell "YOUSTA" [ref=e386]:
+                  - generic [ref=e387]: YOUSTA
+                - cell "YOUSTA" [ref=e388]
+                - cell "AWSS-26" [ref=e389]
+                - cell "H2" [ref=e390]
+              - row "RA-260205-0004 YOUSTA YOUSTA AWSS-26 H3" [ref=e391]:
+                - cell "RA-260205-0004" [ref=e392]:
+                  - generic [ref=e393] [cursor=pointer]: RA-260205-0004
+                - cell "YOUSTA" [ref=e394]:
+                  - generic [ref=e395]: YOUSTA
+                - cell "YOUSTA" [ref=e396]
+                - cell "AWSS-26" [ref=e397]
+                - cell "H3" [ref=e398]
+              - row "RA-260209-0004 YOUSTA YOUSTA AWSS-26 H4" [ref=e399]:
+                - cell "RA-260209-0004" [ref=e400]:
+                  - generic [ref=e401] [cursor=pointer]: RA-260209-0004
+                - cell "YOUSTA" [ref=e402]:
+                  - generic [ref=e403]: YOUSTA
+                - cell "YOUSTA" [ref=e404]
+                - cell "AWSS-26" [ref=e405]
+                - cell "H4" [ref=e406]
+              - row "RA-260210-0001 YOUSTA YOUSTA AWSS-26 H5" [ref=e407]:
+                - cell "RA-260210-0001" [ref=e408]:
+                  - generic [ref=e409] [cursor=pointer]: RA-260210-0001
+                - cell "YOUSTA" [ref=e410]:
+                  - generic [ref=e411]: YOUSTA
+                - cell "YOUSTA" [ref=e412]
+                - cell "AWSS-26" [ref=e413]
+                - cell "H5" [ref=e414]
+              - row "RA-260211-0001 YOUSTA YOUSTA AWSS-26 H6" [ref=e415]:
+                - cell "RA-260211-0001" [ref=e416]:
+                  - generic [ref=e417] [cursor=pointer]: RA-260211-0001
+                - cell "YOUSTA" [ref=e418]:
+                  - generic [ref=e419]: YOUSTA
+                - cell "YOUSTA" [ref=e420]
+                - cell "AWSS-26" [ref=e421]
+                - cell "H6" [ref=e422]
+              - row "RA-260211-0003 YOUSTA YOUSTA AWSS-26 H7" [ref=e423]:
+                - cell "RA-260211-0003" [ref=e424]:
+                  - generic [ref=e425] [cursor=pointer]: RA-260211-0003
+                - cell "YOUSTA" [ref=e426]:
+                  - generic [ref=e427]: YOUSTA
+                - cell "YOUSTA" [ref=e428]
+                - cell "AWSS-26" [ref=e429]
+                - cell "H7" [ref=e430]
+              - row "RA-260211-0006 YOUSTA YOUSTA AWSS-26 H8" [ref=e431]:
+                - cell "RA-260211-0006" [ref=e432]:
+                  - generic [ref=e433] [cursor=pointer]: RA-260211-0006
+                - cell "YOUSTA" [ref=e434]:
+                  - generic [ref=e435]: YOUSTA
+                - cell "YOUSTA" [ref=e436]
+                - cell "AWSS-26" [ref=e437]
+                - cell "H8" [ref=e438]
+              - row "RA-260211-0008 YOUSTA YOUSTA AWSS-26 H9" [ref=e439]:
+                - cell "RA-260211-0008" [ref=e440]:
+                  - generic [ref=e441] [cursor=pointer]: RA-260211-0008
+                - cell "YOUSTA" [ref=e442]:
+                  - generic [ref=e443]: YOUSTA
+                - cell "YOUSTA" [ref=e444]
+                - cell "AWSS-26" [ref=e445]
+                - cell "H9" [ref=e446]
+```

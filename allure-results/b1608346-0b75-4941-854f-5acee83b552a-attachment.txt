@@ -1,0 +1,88 @@
+
+📊 Testing RA ID column sorting...
+RA ID Ascending: [
+  'RA-260205-0001', 'RA-260205-0002',
+  'RA-260205-0003', 'RA-260205-0004',
+  'RA-260205-0007', 'RA-260205-0008',
+  'RA-260205-0009', 'RA-260205-0010',
+  'RA-260205-0011', 'RA-260209-0001',
+  'RA-260209-0002', 'RA-260209-0003',
+  'RA-260209-0004', 'RA-260210-0001',
+  'RA-260211-0001', 'RA-260211-0002',
+  'RA-260211-0003', 'RA-260211-0006',
+  'RA-260211-0007', 'RA-260211-0008',
+  'RA-260212-0003', 'RA-260212-0004',
+  'RA-260212-0005', 'RA-260224-0002',
+  'RA-260302-0001'
+]
+✅ RA ID ascending sort verified
+RA ID Descending: [
+  'RA-260302-0001', 'RA-260224-0002',
+  'RA-260212-0005', 'RA-260212-0004',
+  'RA-260212-0003', 'RA-260211-0008',
+  'RA-260211-0007', 'RA-260211-0006',
+  'RA-260211-0003', 'RA-260211-0002',
+  'RA-260211-0001', 'RA-260210-0001',
+  'RA-260209-0004', 'RA-260209-0003',
+  'RA-260209-0002', 'RA-260209-0001',
+  'RA-260205-0011', 'RA-260205-0010',
+  'RA-260205-0009', 'RA-260205-0008',
+  'RA-260205-0007', 'RA-260205-0004',
+  'RA-260205-0003', 'RA-260205-0002',
+  'RA-260205-0001'
+]
+✅ RA ID descending sort verified
+
+📊 Testing Brand column sorting...
+Brand Ascending: [
+  'ALTHEORY BY AZORTE',  'ALTHEORY BY AZORTE',
+  'ALTHEORY BY AZORTE',  'ALTHEORY BY AZORTE',
+  'ALTHEORY BY AZORTE',  'ALTHEORY BY AZORTE',
+  'ALTHEORY BY AZORTE',  "AVAASA MIX N' MATCH",
+  "AVAASA MIX N' MATCH", "AVAASA MIX N' MATCH",
+  'DNMX',                'FIG',
+  'KB TEAM SPIRIT',      'YOUSTA',
+  'YOUSTA',              'YOUSTA',
+  'YOUSTA',              'YOUSTA',
+  'YOUSTA',              'YOUSTA',
+  'YOUSTA',              'YOUSTA',
+  'YOUSTA',              'YOUSTA',
+  'YOUSTA'
+]
+✅ Brand ascending sort verified
+Brand Descending: [
+  'YOUSTA',              'YOUSTA',
+  'YOUSTA',              'YOUSTA',
+  'YOUSTA',              'YOUSTA',
+  'YOUSTA',              'YOUSTA',
+  'YOUSTA',              'YOUSTA',
+  'YOUSTA',              'YOUSTA',
+  'KB TEAM SPIRIT',      'FIG',
+  'DNMX',                "AVAASA MIX N' MATCH",
+  "AVAASA MIX N' MATCH", "AVAASA MIX N' MATCH",
+  'ALTHEORY BY AZORTE',  'ALTHEORY BY AZORTE',
+  'ALTHEORY BY AZORTE',  'ALTHEORY BY AZORTE',
+  'ALTHEORY BY AZORTE',  'ALTHEORY BY AZORTE',
+  'ALTHEORY BY AZORTE'
+]
+✅ Brand descending sort verified
+
+📊 Testing Hit column sorting...
+Hit Ascending: [
+  'H1',  'H1',  'H1',  'H1', 'H1',
+  'H10', 'H11', 'H12', 'H2', 'H2',
+  'H2',  'H3',  'H3',  'H3', 'H3',
+  'H4',  'H4',  'H5',  'H5', 'H6',
+  'H6',  'H7',  'H7',  'H8', 'H9'
+]
+✅ Hit ascending sort verified
+Hit Descending: [
+  'H9', 'H8', 'H7',  'H7',  'H6',
+  'H6', 'H5', 'H5',  'H4',  'H4',
+  'H3', 'H3', 'H3',  'H3',  'H2',
+  'H2', 'H2', 'H12', 'H11', 'H10',
+  'H1', 'H1', 'H1',  'H1',  'H1'
+]
+✅ Hit descending sort verified
+
+✅ All sorting validations passed!

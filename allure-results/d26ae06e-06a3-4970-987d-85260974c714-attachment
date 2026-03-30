@@ -1,0 +1,217 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Impetus" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: Impetus
+      - navigation "side-navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]:
+                - img [ref=e19]
+                - generic [ref=e21]: Manage RFQs
+              - img [ref=e22]
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e27] [cursor=pointer]:
+              - generic [ref=e28]:
+                - img [ref=e29]
+                - generic [ref=e31]: Intell INR
+              - img [ref=e32]
+        - list [ref=e34]:
+          - listitem [ref=e35]:
+            - link "IntelliPack" [ref=e36] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/
+              - generic [ref=e39]:
+                - img [ref=e40]
+                - generic [ref=e42]: IntelliPack
+        - list [ref=e43]:
+          - listitem [ref=e44]:
+            - link "Store Utility" [ref=e45] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/invoice
+              - generic [ref=e48]:
+                - img [ref=e49]
+                - generic [ref=e51]: Store Utility
+        - list [ref=e52]:
+          - listitem [ref=e53]:
+            - link "IntelliStore" [ref=e54] [cursor=pointer]:
+              - /url: https://scan-recv.impetusz0.de/
+              - generic [ref=e57]:
+                - img [ref=e58]
+                - generic [ref=e60]: IntelliStore
+        - list [ref=e61]:
+          - listitem [ref=e62]:
+            - link "IntelliMake" [ref=e63] [cursor=pointer]:
+              - /url: https://scan-make.impetusz0.de/
+              - generic [ref=e66]:
+                - img [ref=e67]
+                - generic [ref=e70]: IntelliMake
+        - list [ref=e71]:
+          - listitem [ref=e72]:
+            - generic [ref=e74] [cursor=pointer]:
+              - generic [ref=e75]:
+                - img [ref=e76]
+                - generic [ref=e78]: UVP
+              - img [ref=e79]
+          - list [ref=e81]:
+            - listitem [ref=e82]:
+              - link "Range Architecture" [ref=e83] [cursor=pointer]:
+                - /url: /uvp/range-architecture
+                - generic [ref=e86]: Range Architecture
+            - listitem [ref=e87]:
+              - link "ODM" [ref=e88] [cursor=pointer]:
+                - /url: /uvp/odm
+                - generic [ref=e91]: ODM
+        - list [ref=e92]:
+          - listitem [ref=e93]:
+            - generic [ref=e95] [cursor=pointer]:
+              - generic [ref=e96]:
+                - img [ref=e97]
+                - generic [ref=e99]: IntelliLoom
+              - img [ref=e100]
+        - list [ref=e102]:
+          - listitem [ref=e103]:
+            - generic [ref=e105] [cursor=pointer]:
+              - generic [ref=e106]:
+                - img [ref=e107]
+                - generic [ref=e109]: IntelliMasters
+              - img [ref=e110]
+        - list [ref=e112]:
+          - listitem [ref=e113]:
+            - generic [ref=e115] [cursor=pointer]:
+              - generic [ref=e116]:
+                - img [ref=e117]
+                - generic [ref=e119]: Analytics
+              - img [ref=e120]
+        - list [ref=e122]:
+          - listitem:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - generic: Settings
+      - generic [ref=e123]:
+        - generic [ref=e126] [cursor=pointer]:
+          - img [ref=e128]
+          - generic [ref=e130]: Notification
+        - navigation "side-navigation" [ref=e132]:
+          - list [ref=e133]:
+            - listitem [ref=e134]:
+              - generic [ref=e137] [cursor=pointer]:
+                - img [ref=e138]
+                - generic [ref=e140]: Ask Impetus
+          - list [ref=e141]:
+            - listitem [ref=e142]:
+              - link "Support" [ref=e143] [cursor=pointer]:
+                - /url: https://instadesk.impetusz0.de/tickets
+                - generic [ref=e146]:
+                  - img [ref=e147]
+                  - generic [ref=e149]: Support
+        - generic [ref=e151] [cursor=pointer]:
+          - generic [ref=e152]: SS
+          - generic [ref=e153]:
+            - generic [ref=e154]:
+              - generic "Sanjeet Sharma" [ref=e155]
+              - paragraph [ref=e156]: vendor
+            - img [ref=e157]
+    - main [ref=e159]:
+      - generic [ref=e160]:
+        - generic [ref=e162]: ODM
+        - generic [ref=e163]:
+          - generic "Scrollable Tab Container" [ref=e166]:
+            - list [ref=e167]:
+              - listitem [ref=e168]:
+                - tab "Active Inspiration" [ref=e169] [cursor=pointer]:
+                  - generic [ref=e170]: Active Inspiration
+              - listitem [ref=e171]:
+                - tab "Submitted Design" [ref=e172] [cursor=pointer]:
+                  - generic [ref=e173]: Submitted Design
+              - listitem [ref=e174]:
+                - tab "Inspiration Archive" [ref=e175] [cursor=pointer]:
+                  - generic [ref=e176]: Inspiration Archive
+          - generic [ref=e178]:
+            - generic [ref=e180]:
+              - generic [ref=e183]:
+                - img [ref=e185]
+                - textbox "Search" [ref=e188]: CASUALWEAR-H1-SHORTS
+              - button [ref=e190] [cursor=pointer]:
+                - img [ref=e192]
+              - button [ref=e196] [cursor=pointer]:
+                - generic [ref=e198]:
+                  - img
+            - generic [ref=e203]:
+              - generic [ref=e209] [cursor=pointer]:
+                - generic [ref=e210]: "25"
+                - img [ref=e212]
+              - generic [ref=e214]: 1-1 of 1
+              - generic:
+                - img
+              - generic [ref=e216]: "1"
+              - generic:
+                - img
+          - table [ref=e225]:
+            - rowgroup [ref=e226]:
+              - row "Inspiration ID Theme Name Brand Expiry Date Creation Date Status Submission Count View" [ref=e227]:
+                - cell "Inspiration ID" [ref=e228]:
+                  - generic [ref=e229] [cursor=pointer]:
+                    - text: Inspiration ID
+                    - button [ref=e231]:
+                      - generic [ref=e234]:
+                        - img
+                - cell "Theme Name" [ref=e235]:
+                  - generic [ref=e236] [cursor=pointer]: Theme Name
+                - cell "Brand" [ref=e237]:
+                  - generic [ref=e238] [cursor=pointer]:
+                    - text: Brand
+                    - button [ref=e240]:
+                      - generic [ref=e243]:
+                        - img
+                - cell "Expiry Date" [ref=e244]:
+                  - generic [ref=e245] [cursor=pointer]:
+                    - text: Expiry Date
+                    - button [ref=e247]:
+                      - generic [ref=e250]:
+                        - img
+                - cell "Creation Date" [ref=e251]:
+                  - generic [ref=e252] [cursor=pointer]:
+                    - text: Creation Date
+                    - button [ref=e254]:
+                      - generic [ref=e257]:
+                        - img
+                - cell "Status" [ref=e258]:
+                  - generic [ref=e259] [cursor=pointer]:
+                    - text: Status
+                    - button [ref=e261]:
+                      - generic [ref=e264]:
+                        - img
+                - cell "Submission Count" [ref=e265]:
+                  - generic [ref=e266] [cursor=pointer]: Submission Count
+                - cell "View" [ref=e267]:
+                  - generic [ref=e268] [cursor=pointer]: View
+            - rowgroup [ref=e269]:
+              - row "MB/260226/0009 CASUALWEAR-H1-SHORTS ALTHEORY BY AZORTE Feb 24, 2036 Feb 26, 2026 ACTIVE 12 View" [ref=e270]:
+                - cell "MB/260226/0009" [ref=e271]:
+                  - generic [ref=e274] [cursor=pointer]:
+                    - img [ref=e275]
+                    - paragraph [ref=e276]: MB/260226/0009
+                - cell "CASUALWEAR-H1-SHORTS" [ref=e277]:
+                  - paragraph [ref=e280]: CASUALWEAR-H1-SHORTS
+                - cell "ALTHEORY BY AZORTE" [ref=e281]:
+                  - paragraph [ref=e283]: ALTHEORY BY AZORTE
+                - cell "Feb 24, 2036" [ref=e284]:
+                  - paragraph [ref=e286]: Feb 24, 2036
+                - cell "Feb 26, 2026" [ref=e287]:
+                  - paragraph [ref=e289]: Feb 26, 2026
+                - cell "ACTIVE" [ref=e290]:
+                  - paragraph [ref=e293] [cursor=pointer]: ACTIVE
+                - cell "12" [ref=e294]:
+                  - paragraph [ref=e296]: "12"
+                - cell "View" [ref=e297]:
+                  - button "View" [ref=e299] [cursor=pointer]:
+                    - generic [ref=e300]: View
+```

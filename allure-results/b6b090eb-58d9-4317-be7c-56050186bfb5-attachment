@@ -1,0 +1,34 @@
+# Page snapshot
+
+```yaml
+- main [ref=e5]:
+  - generic [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - img "Impetus logo" [ref=e10]
+        - generic [ref=e11]: Impetus
+      - generic [ref=e12]:
+        - paragraph [ref=e13]:
+          - text: Streamlining Your Costing Operations
+          - text: with Precision and Agility
+        - img "Costing operations illustration" [ref=e15]
+    - generic [ref=e16]:
+      - paragraph [ref=e17]: Login
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - generic [ref=e21]:
+            - generic [ref=e23]: Email ID / Mobile Number
+            - textbox "abc@example.com/9045637465" [ref=e26]
+          - generic [ref=e27]:
+            - generic [ref=e29]:
+              - generic [ref=e31]: Password
+              - textbox "Enter password" [ref=e34]
+            - paragraph [ref=e35] [cursor=pointer]: Forgot password?
+          - button "Login" [ref=e36] [cursor=pointer]:
+            - generic [ref=e37]: Login
+        - generic [ref=e38]:
+          - generic [ref=e39]: OR
+          - generic [ref=e40]:
+            - paragraph [ref=e41]: Are you a Fynd or Reliance employee?
+            - button "Login here" [ref=e42] [cursor=pointer]
+```

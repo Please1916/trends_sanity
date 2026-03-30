@@ -1,0 +1,24 @@
+✅ Read 1 rows from ODM sheet
+📊 First row: {
+  Theme: 'CASUALWEAR-H1-SHORTS',
+  Segment: 'MENS CASUAL',
+  Family: 'CASUAL WEAR',
+  Brick: 'SHORTS',
+  Brand: 'ALTHEORY BY AZORTE'
+}
+
+🔍 Validating: Theme=CASUALWEAR-H1-SHORTS | Brand=ALTHEORY BY AZORTE
+📋 Total rows found in UI: 25
+  Row 0: Theme=[CASUALWEAR-H3-SWEATERS] | Brand=[ALTHEORY BY AZORTE]
+  Row 1: Theme=[CASUALWEAR-H3-SHORTS] | Brand=[ALTHEORY BY AZORTE]
+  Row 2: Theme=[CASUALWEAR-H3-T-SHIRTS] | Brand=[ALTHEORY BY AZORTE]
+  Row 3: Theme=[CASUALWEAR-H2-T-SHIRTS] | Brand=[ALTHEORY BY AZORTE]
+  Row 4: Theme=[CASUALWEAR-H2-SWEATSHIRTS] | Brand=[ALTHEORY BY AZORTE]
+  Row 5: Theme=[CASUALWEAR-H2-SWEATERS] | Brand=[ALTHEORY BY AZORTE]
+  Row 6: Theme=[CASUALWEAR-H2-SHORTS] | Brand=[ALTHEORY BY AZORTE]
+  Row 7: Theme=[CASUALWEAR-H2-SHIRTS] | Brand=[ALTHEORY BY AZORTE]
+  Row 8: Theme=[CASUALWEAR-H2-KNITBOTTOMS] | Brand=[ALTHEORY BY AZORTE]
+  Row 9: Theme=[CASUALWEAR-H1-SHORTS] | Brand=[ALTHEORY BY AZORTE]
+✅ Match found: Theme=CASUALWEAR-H1-SHORTS | Brand=ALTHEORY BY AZORTE
+
+✅ All Excel ODM rows validated successfully against UI!

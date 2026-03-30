@@ -1,0 +1,1236 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Impetus" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: Impetus
+      - navigation "side-navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]:
+                - img [ref=e19]
+                - generic [ref=e21]: Intell INR
+              - img [ref=e22]
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - link "Store Utility" [ref=e26] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/invoice
+              - generic [ref=e29]:
+                - img [ref=e30]
+                - generic [ref=e32]: Store Utility
+        - list [ref=e33]:
+          - listitem [ref=e34]:
+            - link "IntelliStore" [ref=e35] [cursor=pointer]:
+              - /url: https://scan-recv.impetusz0.de/
+              - generic [ref=e38]:
+                - img [ref=e39]
+                - generic [ref=e41]: IntelliStore
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - link "IntelliMake" [ref=e44] [cursor=pointer]:
+              - /url: https://scan-make.impetusz0.de/
+              - generic [ref=e47]:
+                - img [ref=e48]
+                - generic [ref=e51]: IntelliMake
+        - list [ref=e52]:
+          - listitem [ref=e53]:
+            - generic [ref=e55] [cursor=pointer]:
+              - generic [ref=e56]:
+                - img [ref=e57]
+                - generic [ref=e59]: UVP
+              - img [ref=e60]
+          - list [ref=e62]:
+            - listitem [ref=e63]:
+              - link "Range Architecture" [ref=e64] [cursor=pointer]:
+                - /url: /uvp/range-architecture
+                - generic [ref=e67]: Range Architecture
+            - listitem [ref=e68]:
+              - link "ODM" [ref=e69] [cursor=pointer]:
+                - /url: /uvp/odm
+                - generic [ref=e72]: ODM
+        - list [ref=e73]:
+          - listitem [ref=e74]:
+            - generic [ref=e76] [cursor=pointer]:
+              - generic [ref=e77]:
+                - img [ref=e78]
+                - generic [ref=e80]: Analytics
+              - img [ref=e81]
+        - list [ref=e83]:
+          - listitem [ref=e84]:
+            - link "PLM" [ref=e85] [cursor=pointer]:
+              - /url: https://xplm.impetusz0.de/styles
+              - generic [ref=e88]:
+                - img [ref=e89]
+                - generic [ref=e91]: PLM
+        - list [ref=e92]:
+          - listitem:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - generic: Settings
+      - generic [ref=e93]:
+        - generic [ref=e96] [cursor=pointer]:
+          - img [ref=e98]
+          - generic [ref=e100]: Notification
+          - generic [ref=e102]: "+1"
+        - navigation "side-navigation" [ref=e104]:
+          - list [ref=e105]:
+            - listitem [ref=e106]:
+              - generic [ref=e109] [cursor=pointer]:
+                - img [ref=e110]
+                - generic [ref=e112]: Ask Impetus
+          - list [ref=e113]:
+            - listitem [ref=e114]:
+              - link "Support" [ref=e115] [cursor=pointer]:
+                - /url: https://instadesk.impetusz0.de/tickets
+                - generic [ref=e118]:
+                  - img [ref=e119]
+                  - generic [ref=e121]: Support
+        - generic [ref=e123] [cursor=pointer]:
+          - generic [ref=e124]: SS
+          - generic [ref=e125]:
+            - generic [ref=e126]:
+              - generic "Sanjeet Sharma" [ref=e127]
+              - paragraph [ref=e128]: odm-cluster
+            - img [ref=e129]
+    - main [ref=e131]:
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - generic [ref=e134]: ODM
+          - button "Email Submitted Design Data" [ref=e136] [cursor=pointer]:
+            - generic [ref=e137]: Email Submitted Design Data
+        - generic [ref=e138]:
+          - generic "Scrollable Tab Container" [ref=e141]:
+            - list [ref=e142]:
+              - listitem [ref=e143]:
+                - tab "Active Inspiration" [ref=e144] [cursor=pointer]:
+                  - generic [ref=e145]: Active Inspiration
+              - listitem [ref=e146]:
+                - tab "Submitted Design" [ref=e147] [cursor=pointer]:
+                  - generic [ref=e148]: Submitted Design
+              - listitem [ref=e149]:
+                - tab "Inspiration Archive" [ref=e150] [cursor=pointer]:
+                  - generic [ref=e151]: Inspiration Archive
+          - generic [ref=e153]:
+            - generic [ref=e155]:
+              - generic [ref=e158]:
+                - img [ref=e160]
+                - textbox "Search" [ref=e163]
+              - button [ref=e165] [cursor=pointer]:
+                - img [ref=e167]
+              - button [ref=e171] [cursor=pointer]:
+                - generic [ref=e173]:
+                  - img
+            - generic [ref=e178]:
+              - generic [ref=e184] [cursor=pointer]:
+                - generic [ref=e185]: "25"
+                - img [ref=e187]
+              - generic [ref=e189]: 1-25 of 156
+              - generic:
+                - img
+              - generic [ref=e191]: "1"
+              - img [ref=e193] [cursor=pointer]
+          - table [ref=e203]:
+            - rowgroup [ref=e204]:
+              - row "UVP Style ID Vendor Style Code Status Inspiration ID Design Name Brand PLM Style ID Vendor Name Vendor ID Submission Date Cluster Approval Date Buyer Approval Date Colorways Submitted Colorways Selected Vendor Cost ex GST MRP" [ref=e205]:
+                - cell "UVP Style ID" [ref=e206]:
+                  - generic [ref=e207] [cursor=pointer]:
+                    - text: UVP Style ID
+                    - button [ref=e209]:
+                      - generic [ref=e212]:
+                        - img
+                - cell "Vendor Style Code" [ref=e213]:
+                  - generic [ref=e214] [cursor=pointer]: Vendor Style Code
+                - cell "Status" [ref=e215]:
+                  - generic [ref=e216] [cursor=pointer]: Status
+                - cell "Inspiration ID" [ref=e217]:
+                  - generic [ref=e218] [cursor=pointer]:
+                    - text: Inspiration ID
+                    - button [ref=e220]:
+                      - generic [ref=e223]:
+                        - img
+                - cell "Design Name" [ref=e224]:
+                  - generic [ref=e225] [cursor=pointer]:
+                    - text: Design Name
+                    - button [ref=e227]:
+                      - generic [ref=e230]:
+                        - img
+                - cell "Brand" [ref=e231]:
+                  - generic [ref=e232] [cursor=pointer]:
+                    - text: Brand
+                    - button [ref=e234]:
+                      - generic [ref=e237]:
+                        - img
+                - cell "PLM Style ID" [ref=e238]:
+                  - generic [ref=e239] [cursor=pointer]: PLM Style ID
+                - cell "Vendor Name" [ref=e240]:
+                  - generic [ref=e241] [cursor=pointer]:
+                    - text: Vendor Name
+                    - button [ref=e243]:
+                      - generic [ref=e246]:
+                        - img
+                - cell "Vendor ID" [ref=e247]:
+                  - generic [ref=e248] [cursor=pointer]:
+                    - text: Vendor ID
+                    - button [ref=e250]:
+                      - generic [ref=e253]:
+                        - img
+                - cell "Submission Date" [ref=e254]:
+                  - generic [ref=e255] [cursor=pointer]:
+                    - text: Submission Date
+                    - button [ref=e257]:
+                      - generic [ref=e260]:
+                        - img
+                - cell "Cluster Approval Date" [ref=e261]:
+                  - generic [ref=e262] [cursor=pointer]:
+                    - text: Cluster Approval Date
+                    - button [ref=e264]:
+                      - generic [ref=e267]:
+                        - img
+                - cell "Buyer Approval Date" [ref=e268]:
+                  - generic [ref=e269] [cursor=pointer]:
+                    - text: Buyer Approval Date
+                    - button [ref=e271]:
+                      - generic [ref=e274]:
+                        - img
+                - cell "Colorways Submitted" [ref=e275]:
+                  - generic [ref=e276] [cursor=pointer]: Colorways Submitted
+                - cell "Colorways Selected" [ref=e277]:
+                  - generic [ref=e278] [cursor=pointer]: Colorways Selected
+                - cell "Vendor Cost ex GST" [ref=e279]:
+                  - generic [ref=e280] [cursor=pointer]: Vendor Cost ex GST
+                - cell "MRP" [ref=e281]:
+                  - generic [ref=e282] [cursor=pointer]: MRP
+            - rowgroup [ref=e283]:
+              - row "ODM/260324/0006 VSC-1774342840317 PENDING MB/260226/0009 CASUALWEAR-H1-SHORTS ALTHEORY BY AZORTE N/A Sanjeet Sharma SUP1012 Mar 24, 2026 -- -- 3 0 -- 1999" [ref=e284]:
+                - cell "ODM/260324/0006" [ref=e285]:
+                  - generic [ref=e288] [cursor=pointer]:
+                    - img [ref=e289]
+                    - generic [ref=e290]: ODM/260324/0006
+                - cell "VSC-1774342840317" [ref=e291]:
+                  - paragraph [ref=e294]: VSC-1774342840317
+                - cell "PENDING" [ref=e295]:
+                  - paragraph [ref=e298] [cursor=pointer]: PENDING
+                - cell "MB/260226/0009" [ref=e299]:
+                  - generic [ref=e301] [cursor=pointer]:
+                    - img [ref=e302]
+                    - generic [ref=e303]: MB/260226/0009
+                - cell "CASUALWEAR-H1-SHORTS" [ref=e304]:
+                  - paragraph [ref=e306] [cursor=pointer]: CASUALWEAR-H1-SHORTS
+                - cell "ALTHEORY BY AZORTE" [ref=e307]:
+                  - paragraph [ref=e309]: ALTHEORY BY AZORTE
+                - cell "N/A" [ref=e310]:
+                  - paragraph [ref=e312]: N/A
+                - cell "Sanjeet Sharma" [ref=e313]:
+                  - paragraph [ref=e315]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e316]:
+                  - generic [ref=e318] [cursor=pointer]: SUP1012
+                - cell "Mar 24, 2026" [ref=e319]:
+                  - paragraph [ref=e321]: Mar 24, 2026
+                - cell "--" [ref=e322]:
+                  - paragraph [ref=e324]: "--"
+                - cell "--" [ref=e325]:
+                  - paragraph [ref=e327]: "--"
+                - cell "3" [ref=e328]:
+                  - generic [ref=e330] [cursor=pointer]:
+                    - paragraph [ref=e331]: "3"
+                    - img [ref=e333]
+                - cell "0" [ref=e335]:
+                  - generic [ref=e337] [cursor=pointer]:
+                    - paragraph [ref=e338]: "0"
+                    - img [ref=e339]
+                - cell "--" [ref=e341]:
+                  - paragraph [ref=e343]: "--"
+                - cell "1999" [ref=e344]:
+                  - paragraph [ref=e346]: "1999"
+              - row "ODM/260324/0005 VSC-1774340229861 PENDING MB/260226/0009 CASUALWEAR-H1-SHORTS ALTHEORY BY AZORTE N/A Sanjeet Sharma SUP1012 Mar 24, 2026 -- -- 3 0 -- 1999" [ref=e347]:
+                - cell "ODM/260324/0005" [ref=e348]:
+                  - generic [ref=e351] [cursor=pointer]:
+                    - img [ref=e352]
+                    - generic [ref=e353]: ODM/260324/0005
+                - cell "VSC-1774340229861" [ref=e354]:
+                  - paragraph [ref=e357]: VSC-1774340229861
+                - cell "PENDING" [ref=e358]:
+                  - paragraph [ref=e361] [cursor=pointer]: PENDING
+                - cell "MB/260226/0009" [ref=e362]:
+                  - generic [ref=e364] [cursor=pointer]:
+                    - img [ref=e365]
+                    - generic [ref=e366]: MB/260226/0009
+                - cell "CASUALWEAR-H1-SHORTS" [ref=e367]:
+                  - paragraph [ref=e369] [cursor=pointer]: CASUALWEAR-H1-SHORTS
+                - cell "ALTHEORY BY AZORTE" [ref=e370]:
+                  - paragraph [ref=e372]: ALTHEORY BY AZORTE
+                - cell "N/A" [ref=e373]:
+                  - paragraph [ref=e375]: N/A
+                - cell "Sanjeet Sharma" [ref=e376]:
+                  - paragraph [ref=e378]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e379]:
+                  - generic [ref=e381] [cursor=pointer]: SUP1012
+                - cell "Mar 24, 2026" [ref=e382]:
+                  - paragraph [ref=e384]: Mar 24, 2026
+                - cell "--" [ref=e385]:
+                  - paragraph [ref=e387]: "--"
+                - cell "--" [ref=e388]:
+                  - paragraph [ref=e390]: "--"
+                - cell "3" [ref=e391]:
+                  - generic [ref=e393] [cursor=pointer]:
+                    - paragraph [ref=e394]: "3"
+                    - img [ref=e396]
+                - cell "0" [ref=e398]:
+                  - generic [ref=e400] [cursor=pointer]:
+                    - paragraph [ref=e401]: "0"
+                    - img [ref=e402]
+                - cell "--" [ref=e404]:
+                  - paragraph [ref=e406]: "--"
+                - cell "1999" [ref=e407]:
+                  - paragraph [ref=e409]: "1999"
+              - row "ODM/260324/0004 gbjn PENDING MB/260226/0009 CASUALWEAR-H1-SHORTS ALTHEORY BY AZORTE N/A Sanjeet Sharma SUP1012 Mar 24, 2026 -- -- 1 0 -- 1999" [ref=e410]:
+                - cell "ODM/260324/0004" [ref=e411]:
+                  - generic [ref=e414] [cursor=pointer]:
+                    - img [ref=e415]
+                    - generic [ref=e416]: ODM/260324/0004
+                - cell "gbjn" [ref=e417]:
+                  - paragraph [ref=e420]: gbjn
+                - cell "PENDING" [ref=e421]:
+                  - paragraph [ref=e424] [cursor=pointer]: PENDING
+                - cell "MB/260226/0009" [ref=e425]:
+                  - generic [ref=e427] [cursor=pointer]:
+                    - img [ref=e428]
+                    - generic [ref=e429]: MB/260226/0009
+                - cell "CASUALWEAR-H1-SHORTS" [ref=e430]:
+                  - paragraph [ref=e432] [cursor=pointer]: CASUALWEAR-H1-SHORTS
+                - cell "ALTHEORY BY AZORTE" [ref=e433]:
+                  - paragraph [ref=e435]: ALTHEORY BY AZORTE
+                - cell "N/A" [ref=e436]:
+                  - paragraph [ref=e438]: N/A
+                - cell "Sanjeet Sharma" [ref=e439]:
+                  - paragraph [ref=e441]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e442]:
+                  - generic [ref=e444] [cursor=pointer]: SUP1012
+                - cell "Mar 24, 2026" [ref=e445]:
+                  - paragraph [ref=e447]: Mar 24, 2026
+                - cell "--" [ref=e448]:
+                  - paragraph [ref=e450]: "--"
+                - cell "--" [ref=e451]:
+                  - paragraph [ref=e453]: "--"
+                - cell "1" [ref=e454]:
+                  - generic [ref=e456] [cursor=pointer]:
+                    - paragraph [ref=e457]: "1"
+                    - img [ref=e459]
+                - cell "0" [ref=e461]:
+                  - generic [ref=e463] [cursor=pointer]:
+                    - paragraph [ref=e464]: "0"
+                    - img [ref=e465]
+                - cell "--" [ref=e467]:
+                  - paragraph [ref=e469]: "--"
+                - cell "1999" [ref=e470]:
+                  - paragraph [ref=e472]: "1999"
+              - row "ODM/260324/0003 VSC-1774339805718 PENDING MB/260226/0009 CASUALWEAR-H1-SHORTS ALTHEORY BY AZORTE N/A Sanjeet Sharma SUP1012 Mar 24, 2026 -- -- 3 0 -- 1999" [ref=e473]:
+                - cell "ODM/260324/0003" [ref=e474]:
+                  - generic [ref=e477] [cursor=pointer]:
+                    - img [ref=e478]
+                    - generic [ref=e479]: ODM/260324/0003
+                - cell "VSC-1774339805718" [ref=e480]:
+                  - paragraph [ref=e483]: VSC-1774339805718
+                - cell "PENDING" [ref=e484]:
+                  - paragraph [ref=e487] [cursor=pointer]: PENDING
+                - cell "MB/260226/0009" [ref=e488]:
+                  - generic [ref=e490] [cursor=pointer]:
+                    - img [ref=e491]
+                    - generic [ref=e492]: MB/260226/0009
+                - cell "CASUALWEAR-H1-SHORTS" [ref=e493]:
+                  - paragraph [ref=e495] [cursor=pointer]: CASUALWEAR-H1-SHORTS
+                - cell "ALTHEORY BY AZORTE" [ref=e496]:
+                  - paragraph [ref=e498]: ALTHEORY BY AZORTE
+                - cell "N/A" [ref=e499]:
+                  - paragraph [ref=e501]: N/A
+                - cell "Sanjeet Sharma" [ref=e502]:
+                  - paragraph [ref=e504]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e505]:
+                  - generic [ref=e507] [cursor=pointer]: SUP1012
+                - cell "Mar 24, 2026" [ref=e508]:
+                  - paragraph [ref=e510]: Mar 24, 2026
+                - cell "--" [ref=e511]:
+                  - paragraph [ref=e513]: "--"
+                - cell "--" [ref=e514]:
+                  - paragraph [ref=e516]: "--"
+                - cell "3" [ref=e517]:
+                  - generic [ref=e519] [cursor=pointer]:
+                    - paragraph [ref=e520]: "3"
+                    - img [ref=e522]
+                - cell "0" [ref=e524]:
+                  - generic [ref=e526] [cursor=pointer]:
+                    - paragraph [ref=e527]: "0"
+                    - img [ref=e528]
+                - cell "--" [ref=e530]:
+                  - paragraph [ref=e532]: "--"
+                - cell "1999" [ref=e533]:
+                  - paragraph [ref=e535]: "1999"
+              - row "ODM/260323/0013 VSC-1774339524493 PENDING MB/260226/0009 CASUALWEAR-H1-SHORTS ALTHEORY BY AZORTE N/A Sanjeet Sharma SUP1012 Mar 24, 2026 -- -- 3 0 -- 1999" [ref=e536]:
+                - cell "ODM/260323/0013" [ref=e537]:
+                  - generic [ref=e540] [cursor=pointer]:
+                    - img [ref=e541]
+                    - generic [ref=e542]: ODM/260323/0013
+                - cell "VSC-1774339524493" [ref=e543]:
+                  - paragraph [ref=e546]: VSC-1774339524493
+                - cell "PENDING" [ref=e547]:
+                  - paragraph [ref=e550] [cursor=pointer]: PENDING
+                - cell "MB/260226/0009" [ref=e551]:
+                  - generic [ref=e553] [cursor=pointer]:
+                    - img [ref=e554]
+                    - generic [ref=e555]: MB/260226/0009
+                - cell "CASUALWEAR-H1-SHORTS" [ref=e556]:
+                  - paragraph [ref=e558] [cursor=pointer]: CASUALWEAR-H1-SHORTS
+                - cell "ALTHEORY BY AZORTE" [ref=e559]:
+                  - paragraph [ref=e561]: ALTHEORY BY AZORTE
+                - cell "N/A" [ref=e562]:
+                  - paragraph [ref=e564]: N/A
+                - cell "Sanjeet Sharma" [ref=e565]:
+                  - paragraph [ref=e567]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e568]:
+                  - generic [ref=e570] [cursor=pointer]: SUP1012
+                - cell "Mar 24, 2026" [ref=e571]:
+                  - paragraph [ref=e573]: Mar 24, 2026
+                - cell "--" [ref=e574]:
+                  - paragraph [ref=e576]: "--"
+                - cell "--" [ref=e577]:
+                  - paragraph [ref=e579]: "--"
+                - cell "3" [ref=e580]:
+                  - generic [ref=e582] [cursor=pointer]:
+                    - paragraph [ref=e583]: "3"
+                    - img [ref=e585]
+                - cell "0" [ref=e587]:
+                  - generic [ref=e589] [cursor=pointer]:
+                    - paragraph [ref=e590]: "0"
+                    - img [ref=e591]
+                - cell "--" [ref=e593]:
+                  - paragraph [ref=e595]: "--"
+                - cell "1999" [ref=e596]:
+                  - paragraph [ref=e598]: "1999"
+              - row "ODM/260323/0012 STYLE_POM CLUSTER APPROVED MB/260303/0005 CASUALWEAR-H2-JACKETS YOUSTA N/A Sanjeet Sharma SUP1012 Mar 23, 2026 Mar 23, 2026 -- 3 0 -- 999" [ref=e599]:
+                - cell "ODM/260323/0012" [ref=e600]:
+                  - generic [ref=e603] [cursor=pointer]:
+                    - img [ref=e604]
+                    - generic [ref=e605]: ODM/260323/0012
+                - cell "STYLE_POM" [ref=e606]:
+                  - paragraph [ref=e609]: STYLE_POM
+                - cell "CLUSTER APPROVED" [ref=e610]:
+                  - paragraph [ref=e613] [cursor=pointer]: CLUSTER APPROVED
+                - cell "MB/260303/0005" [ref=e614]:
+                  - generic [ref=e616] [cursor=pointer]:
+                    - img [ref=e617]
+                    - generic [ref=e618]: MB/260303/0005
+                - cell "CASUALWEAR-H2-JACKETS" [ref=e619]:
+                  - paragraph [ref=e621] [cursor=pointer]: CASUALWEAR-H2-JACKETS
+                - cell "YOUSTA" [ref=e622]:
+                  - paragraph [ref=e624]: YOUSTA
+                - cell "N/A" [ref=e625]:
+                  - paragraph [ref=e627]: N/A
+                - cell "Sanjeet Sharma" [ref=e628]:
+                  - paragraph [ref=e630]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e631]:
+                  - generic [ref=e633] [cursor=pointer]: SUP1012
+                - cell "Mar 23, 2026" [ref=e634]:
+                  - paragraph [ref=e636]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e637]:
+                  - paragraph [ref=e639]: Mar 23, 2026
+                - cell "--" [ref=e640]:
+                  - paragraph [ref=e642]: "--"
+                - cell "3" [ref=e643]:
+                  - generic [ref=e645] [cursor=pointer]:
+                    - paragraph [ref=e646]: "3"
+                    - img [ref=e648]
+                - cell "0" [ref=e650]:
+                  - generic [ref=e652] [cursor=pointer]:
+                    - paragraph [ref=e653]: "0"
+                    - img [ref=e654]
+                - cell "--" [ref=e656]:
+                  - paragraph [ref=e658]: "--"
+                - cell "999" [ref=e659]:
+                  - paragraph [ref=e661]: "999"
+              - row "ODM/260323/0010 tee1 BUYER APPROVED MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA YSS25ZKYGYF4718 Mahesh Hegde 32140590 Mar 23, 2026 Mar 23, 2026 Mar 23, 2026 5 2 -- 800" [ref=e662]:
+                - cell "ODM/260323/0010" [ref=e663]:
+                  - generic [ref=e666] [cursor=pointer]:
+                    - img [ref=e667]
+                    - generic [ref=e668]: ODM/260323/0010
+                - cell "tee1" [ref=e669]:
+                  - paragraph [ref=e672]: tee1
+                - cell "BUYER APPROVED" [ref=e673]:
+                  - paragraph [ref=e676] [cursor=pointer]: BUYER APPROVED
+                - cell "MB/260303/0004" [ref=e677]:
+                  - generic [ref=e679] [cursor=pointer]:
+                    - img [ref=e680]
+                    - generic [ref=e681]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e682]:
+                  - paragraph [ref=e684] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e685]:
+                  - paragraph [ref=e687]: YOUSTA
+                - cell "YSS25ZKYGYF4718" [ref=e688]:
+                  - generic [ref=e690] [cursor=pointer]: YSS25ZKYGYF4718
+                - cell "Mahesh Hegde" [ref=e691]:
+                  - paragraph [ref=e693]: Mahesh Hegde
+                - cell "32140590" [ref=e694]:
+                  - generic [ref=e696] [cursor=pointer]: "32140590"
+                - cell "Mar 23, 2026" [ref=e697]:
+                  - paragraph [ref=e699]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e700]:
+                  - paragraph [ref=e702]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e703]:
+                  - paragraph [ref=e705]: Mar 23, 2026
+                - cell "5" [ref=e706]:
+                  - generic [ref=e708] [cursor=pointer]:
+                    - paragraph [ref=e709]: "5"
+                    - img [ref=e711]
+                - cell "2" [ref=e713]:
+                  - generic [ref=e715] [cursor=pointer]:
+                    - paragraph [ref=e716]: "2"
+                    - img [ref=e718]
+                - cell "--" [ref=e720]:
+                  - paragraph [ref=e722]: "--"
+                - cell "800" [ref=e723]:
+                  - paragraph [ref=e725]: "800"
+              - row "ODM/260323/0008 testttt BUYER APPROVED MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA YSS25ZKYGYF4717 Mahesh Hegde 32140590 Mar 23, 2026 Mar 23, 2026 Mar 23, 2026 2 1 -- 890" [ref=e726]:
+                - cell "ODM/260323/0008" [ref=e727]:
+                  - generic [ref=e730] [cursor=pointer]:
+                    - img [ref=e731]
+                    - generic [ref=e732]: ODM/260323/0008
+                - cell "testttt" [ref=e733]:
+                  - paragraph [ref=e736]: testttt
+                - cell "BUYER APPROVED" [ref=e737]:
+                  - paragraph [ref=e740] [cursor=pointer]: BUYER APPROVED
+                - cell "MB/260303/0004" [ref=e741]:
+                  - generic [ref=e743] [cursor=pointer]:
+                    - img [ref=e744]
+                    - generic [ref=e745]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e746]:
+                  - paragraph [ref=e748] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e749]:
+                  - paragraph [ref=e751]: YOUSTA
+                - cell "YSS25ZKYGYF4717" [ref=e752]:
+                  - generic [ref=e754] [cursor=pointer]: YSS25ZKYGYF4717
+                - cell "Mahesh Hegde" [ref=e755]:
+                  - paragraph [ref=e757]: Mahesh Hegde
+                - cell "32140590" [ref=e758]:
+                  - generic [ref=e760] [cursor=pointer]: "32140590"
+                - cell "Mar 23, 2026" [ref=e761]:
+                  - paragraph [ref=e763]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e764]:
+                  - paragraph [ref=e766]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e767]:
+                  - paragraph [ref=e769]: Mar 23, 2026
+                - cell "2" [ref=e770]:
+                  - generic [ref=e772] [cursor=pointer]:
+                    - paragraph [ref=e773]: "2"
+                    - img [ref=e775]
+                - cell "1" [ref=e777]:
+                  - generic [ref=e779] [cursor=pointer]:
+                    - paragraph [ref=e780]: "1"
+                    - img [ref=e782]
+                - cell "--" [ref=e784]:
+                  - paragraph [ref=e786]: "--"
+                - cell "890" [ref=e787]:
+                  - paragraph [ref=e789]: "890"
+              - row "ODM/260323/0006 testvendor1 BUYER APPROVED MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA YSS25ZKYGYF4716 Mahesh Hegde 32140590 Mar 23, 2026 Mar 23, 2026 Mar 23, 2026 1 1 -- 800" [ref=e790]:
+                - cell "ODM/260323/0006" [ref=e791]:
+                  - generic [ref=e794] [cursor=pointer]:
+                    - img [ref=e795]
+                    - generic [ref=e796]: ODM/260323/0006
+                - cell "testvendor1" [ref=e797]:
+                  - paragraph [ref=e800]: testvendor1
+                - cell "BUYER APPROVED" [ref=e801]:
+                  - paragraph [ref=e804] [cursor=pointer]: BUYER APPROVED
+                - cell "MB/260303/0004" [ref=e805]:
+                  - generic [ref=e807] [cursor=pointer]:
+                    - img [ref=e808]
+                    - generic [ref=e809]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e810]:
+                  - paragraph [ref=e812] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e813]:
+                  - paragraph [ref=e815]: YOUSTA
+                - cell "YSS25ZKYGYF4716" [ref=e816]:
+                  - generic [ref=e818] [cursor=pointer]: YSS25ZKYGYF4716
+                - cell "Mahesh Hegde" [ref=e819]:
+                  - paragraph [ref=e821]: Mahesh Hegde
+                - cell "32140590" [ref=e822]:
+                  - generic [ref=e824] [cursor=pointer]: "32140590"
+                - cell "Mar 23, 2026" [ref=e825]:
+                  - paragraph [ref=e827]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e828]:
+                  - paragraph [ref=e830]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e831]:
+                  - paragraph [ref=e833]: Mar 23, 2026
+                - cell "1" [ref=e834]:
+                  - generic [ref=e836] [cursor=pointer]:
+                    - paragraph [ref=e837]: "1"
+                    - img [ref=e839]
+                - cell "1" [ref=e841]:
+                  - generic [ref=e843] [cursor=pointer]:
+                    - paragraph [ref=e844]: "1"
+                    - img [ref=e846]
+                - cell "--" [ref=e848]:
+                  - paragraph [ref=e850]: "--"
+                - cell "800" [ref=e851]:
+                  - paragraph [ref=e853]: "800"
+              - row "ODM/260323/0002 Tops12 CLUSTER APPROVED MB/260303/0005 CASUALWEAR-H2-JACKETS YOUSTA N/A Sanjeet Sharma SUP1012 Mar 23, 2026 Mar 23, 2026 -- 2 2 -- 999" [ref=e854]:
+                - cell "ODM/260323/0002" [ref=e855]:
+                  - generic [ref=e858] [cursor=pointer]:
+                    - img [ref=e859]
+                    - generic [ref=e860]: ODM/260323/0002
+                - cell "Tops12" [ref=e861]:
+                  - paragraph [ref=e864]: Tops12
+                - cell "CLUSTER APPROVED" [ref=e865]:
+                  - paragraph [ref=e868] [cursor=pointer]: CLUSTER APPROVED
+                - cell "MB/260303/0005" [ref=e869]:
+                  - generic [ref=e871] [cursor=pointer]:
+                    - img [ref=e872]
+                    - generic [ref=e873]: MB/260303/0005
+                - cell "CASUALWEAR-H2-JACKETS" [ref=e874]:
+                  - paragraph [ref=e876] [cursor=pointer]: CASUALWEAR-H2-JACKETS
+                - cell "YOUSTA" [ref=e877]:
+                  - paragraph [ref=e879]: YOUSTA
+                - cell "N/A" [ref=e880]:
+                  - paragraph [ref=e882]: N/A
+                - cell "Sanjeet Sharma" [ref=e883]:
+                  - paragraph [ref=e885]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e886]:
+                  - generic [ref=e888] [cursor=pointer]: SUP1012
+                - cell "Mar 23, 2026" [ref=e889]:
+                  - paragraph [ref=e891]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e892]:
+                  - paragraph [ref=e894]: Mar 23, 2026
+                - cell "--" [ref=e895]:
+                  - paragraph [ref=e897]: "--"
+                - cell "2" [ref=e898]:
+                  - generic [ref=e900] [cursor=pointer]:
+                    - paragraph [ref=e901]: "2"
+                    - img [ref=e903]
+                - cell "2" [ref=e905]:
+                  - generic [ref=e907] [cursor=pointer]:
+                    - paragraph [ref=e908]: "2"
+                    - img [ref=e910]
+                - cell "--" [ref=e912]:
+                  - paragraph [ref=e914]: "--"
+                - cell "999" [ref=e915]:
+                  - paragraph [ref=e917]: "999"
+              - row "ODM/260320/0010 test123 BUYER APPROVED MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA YSS25ZKYGYF4715 Mahesh Hegde 32140590 Mar 23, 2026 Mar 23, 2026 Mar 23, 2026 2 1 -- 900" [ref=e918]:
+                - cell "ODM/260320/0010" [ref=e919]:
+                  - generic [ref=e922] [cursor=pointer]:
+                    - img [ref=e923]
+                    - generic [ref=e924]: ODM/260320/0010
+                - cell "test123" [ref=e925]:
+                  - paragraph [ref=e928]: test123
+                - cell "BUYER APPROVED" [ref=e929]:
+                  - paragraph [ref=e932] [cursor=pointer]: BUYER APPROVED
+                - cell "MB/260303/0004" [ref=e933]:
+                  - generic [ref=e935] [cursor=pointer]:
+                    - img [ref=e936]
+                    - generic [ref=e937]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e938]:
+                  - paragraph [ref=e940] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e941]:
+                  - paragraph [ref=e943]: YOUSTA
+                - cell "YSS25ZKYGYF4715" [ref=e944]:
+                  - generic [ref=e946] [cursor=pointer]: YSS25ZKYGYF4715
+                - cell "Mahesh Hegde" [ref=e947]:
+                  - paragraph [ref=e949]: Mahesh Hegde
+                - cell "32140590" [ref=e950]:
+                  - generic [ref=e952] [cursor=pointer]: "32140590"
+                - cell "Mar 23, 2026" [ref=e953]:
+                  - paragraph [ref=e955]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e956]:
+                  - paragraph [ref=e958]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e959]:
+                  - paragraph [ref=e961]: Mar 23, 2026
+                - cell "2" [ref=e962]:
+                  - generic [ref=e964] [cursor=pointer]:
+                    - paragraph [ref=e965]: "2"
+                    - img [ref=e967]
+                - cell "1" [ref=e969]:
+                  - generic [ref=e971] [cursor=pointer]:
+                    - paragraph [ref=e972]: "1"
+                    - img [ref=e974]
+                - cell "--" [ref=e976]:
+                  - paragraph [ref=e978]: "--"
+                - cell "900" [ref=e979]:
+                  - paragraph [ref=e981]: "900"
+              - row "ODM/260320/0007 BottomShort1 BUYER APPROVED MB/260226/0009 CASUALWEAR-H1-SHORTS ALTHEORY BY AZORTE ASS25ZCCWAT4686 Sanjeet Sharma SUP1012 Mar 23, 2026 Mar 23, 2026 Mar 23, 2026 2 2 -- 1999" [ref=e982]:
+                - cell "ODM/260320/0007" [ref=e983]:
+                  - generic [ref=e986] [cursor=pointer]:
+                    - img [ref=e987]
+                    - generic [ref=e988]: ODM/260320/0007
+                - cell "BottomShort1" [ref=e989]:
+                  - paragraph [ref=e992]: BottomShort1
+                - cell "BUYER APPROVED" [ref=e993]:
+                  - paragraph [ref=e996] [cursor=pointer]: BUYER APPROVED
+                - cell "MB/260226/0009" [ref=e997]:
+                  - generic [ref=e999] [cursor=pointer]:
+                    - img [ref=e1000]
+                    - generic [ref=e1001]: MB/260226/0009
+                - cell "CASUALWEAR-H1-SHORTS" [ref=e1002]:
+                  - paragraph [ref=e1004] [cursor=pointer]: CASUALWEAR-H1-SHORTS
+                - cell "ALTHEORY BY AZORTE" [ref=e1005]:
+                  - paragraph [ref=e1007]: ALTHEORY BY AZORTE
+                - cell "ASS25ZCCWAT4686" [ref=e1008]:
+                  - generic [ref=e1010] [cursor=pointer]: ASS25ZCCWAT4686
+                - cell "Sanjeet Sharma" [ref=e1011]:
+                  - paragraph [ref=e1013]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e1014]:
+                  - generic [ref=e1016] [cursor=pointer]: SUP1012
+                - cell "Mar 23, 2026" [ref=e1017]:
+                  - paragraph [ref=e1019]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e1020]:
+                  - paragraph [ref=e1022]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e1023]:
+                  - paragraph [ref=e1025]: Mar 23, 2026
+                - cell "2" [ref=e1026]:
+                  - generic [ref=e1028] [cursor=pointer]:
+                    - paragraph [ref=e1029]: "2"
+                    - img [ref=e1031]
+                - cell "2" [ref=e1033]:
+                  - generic [ref=e1035] [cursor=pointer]:
+                    - paragraph [ref=e1036]: "2"
+                    - img [ref=e1038]
+                - cell "--" [ref=e1040]:
+                  - paragraph [ref=e1042]: "--"
+                - cell "1999" [ref=e1043]:
+                  - paragraph [ref=e1045]: "1999"
+              - row "ODM/260320/0001 sample-nonNumeric PENDING MB/260303/0003 CASUALWEAR-H2-TROUSERS YOUSTA N/A Akash Kumar 32140590 Mar 20, 2026 -- -- 2 0 -- 1799" [ref=e1046]:
+                - cell "ODM/260320/0001" [ref=e1047]:
+                  - generic [ref=e1050] [cursor=pointer]:
+                    - img [ref=e1051]
+                    - generic [ref=e1052]: ODM/260320/0001
+                - cell "sample-nonNumeric" [ref=e1053]:
+                  - paragraph [ref=e1056]: sample-nonNumeric
+                - cell "PENDING" [ref=e1057]:
+                  - paragraph [ref=e1060] [cursor=pointer]: PENDING
+                - cell "MB/260303/0003" [ref=e1061]:
+                  - generic [ref=e1063] [cursor=pointer]:
+                    - img [ref=e1064]
+                    - generic [ref=e1065]: MB/260303/0003
+                - cell "CASUALWEAR-H2-TROUSERS" [ref=e1066]:
+                  - paragraph [ref=e1068] [cursor=pointer]: CASUALWEAR-H2-TROUSERS
+                - cell "YOUSTA" [ref=e1069]:
+                  - paragraph [ref=e1071]: YOUSTA
+                - cell "N/A" [ref=e1072]:
+                  - paragraph [ref=e1074]: N/A
+                - cell "Akash Kumar" [ref=e1075]:
+                  - paragraph [ref=e1077]: Akash Kumar
+                - cell "32140590" [ref=e1078]:
+                  - generic [ref=e1080] [cursor=pointer]: "32140590"
+                - cell "Mar 20, 2026" [ref=e1081]:
+                  - paragraph [ref=e1083]: Mar 20, 2026
+                - cell "--" [ref=e1084]:
+                  - paragraph [ref=e1086]: "--"
+                - cell "--" [ref=e1087]:
+                  - paragraph [ref=e1089]: "--"
+                - cell "2" [ref=e1090]:
+                  - generic [ref=e1092] [cursor=pointer]:
+                    - paragraph [ref=e1093]: "2"
+                    - img [ref=e1095]
+                - cell "0" [ref=e1097]:
+                  - generic [ref=e1099] [cursor=pointer]:
+                    - paragraph [ref=e1100]: "0"
+                    - img [ref=e1101]
+                - cell "--" [ref=e1103]:
+                  - paragraph [ref=e1105]: "--"
+                - cell "1799" [ref=e1106]:
+                  - paragraph [ref=e1108]: "1799"
+              - row "ODM/260318/0012 test1 CLUSTER APPROVED MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA N/A Mahesh Hegde 32140590 Mar 20, 2026 Mar 20, 2026 -- 3 2 -- 899" [ref=e1109]:
+                - cell "ODM/260318/0012" [ref=e1110]:
+                  - generic [ref=e1113] [cursor=pointer]:
+                    - img [ref=e1114]
+                    - generic [ref=e1115]: ODM/260318/0012
+                - cell "test1" [ref=e1116]:
+                  - paragraph [ref=e1119]: test1
+                - cell "CLUSTER APPROVED" [ref=e1120]:
+                  - paragraph [ref=e1123] [cursor=pointer]: CLUSTER APPROVED
+                - cell "MB/260303/0004" [ref=e1124]:
+                  - generic [ref=e1126] [cursor=pointer]:
+                    - img [ref=e1127]
+                    - generic [ref=e1128]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e1129]:
+                  - paragraph [ref=e1131] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e1132]:
+                  - paragraph [ref=e1134]: YOUSTA
+                - cell "N/A" [ref=e1135]:
+                  - paragraph [ref=e1137]: N/A
+                - cell "Mahesh Hegde" [ref=e1138]:
+                  - paragraph [ref=e1140]: Mahesh Hegde
+                - cell "32140590" [ref=e1141]:
+                  - generic [ref=e1143] [cursor=pointer]: "32140590"
+                - cell "Mar 20, 2026" [ref=e1144]:
+                  - paragraph [ref=e1146]: Mar 20, 2026
+                - cell "Mar 20, 2026" [ref=e1147]:
+                  - paragraph [ref=e1149]: Mar 20, 2026
+                - cell "--" [ref=e1150]:
+                  - paragraph [ref=e1152]: "--"
+                - cell "3" [ref=e1153]:
+                  - generic [ref=e1155] [cursor=pointer]:
+                    - paragraph [ref=e1156]: "3"
+                    - img [ref=e1158]
+                - cell "2" [ref=e1160]:
+                  - generic [ref=e1162] [cursor=pointer]:
+                    - paragraph [ref=e1163]: "2"
+                    - img [ref=e1165]
+                - cell "--" [ref=e1167]:
+                  - paragraph [ref=e1169]: "--"
+                - cell "899" [ref=e1170]:
+                  - paragraph [ref=e1172]: "899"
+              - row "ODM/260318/0009 tests1 PENDING MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA N/A Mahesh Hegde 32140590 Mar 18, 2026 -- -- 1 0 -- 900" [ref=e1173]:
+                - cell "ODM/260318/0009" [ref=e1174]:
+                  - generic [ref=e1177] [cursor=pointer]:
+                    - img [ref=e1178]
+                    - generic [ref=e1179]: ODM/260318/0009
+                - cell "tests1" [ref=e1180]:
+                  - paragraph [ref=e1183]: tests1
+                - cell "PENDING" [ref=e1184]:
+                  - paragraph [ref=e1187] [cursor=pointer]: PENDING
+                - cell "MB/260303/0004" [ref=e1188]:
+                  - generic [ref=e1190] [cursor=pointer]:
+                    - img [ref=e1191]
+                    - generic [ref=e1192]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e1193]:
+                  - paragraph [ref=e1195] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e1196]:
+                  - paragraph [ref=e1198]: YOUSTA
+                - cell "N/A" [ref=e1199]:
+                  - paragraph [ref=e1201]: N/A
+                - cell "Mahesh Hegde" [ref=e1202]:
+                  - paragraph [ref=e1204]: Mahesh Hegde
+                - cell "32140590" [ref=e1205]:
+                  - generic [ref=e1207] [cursor=pointer]: "32140590"
+                - cell "Mar 18, 2026" [ref=e1208]:
+                  - paragraph [ref=e1210]: Mar 18, 2026
+                - cell "--" [ref=e1211]:
+                  - paragraph [ref=e1213]: "--"
+                - cell "--" [ref=e1214]:
+                  - paragraph [ref=e1216]: "--"
+                - cell "1" [ref=e1217]:
+                  - generic [ref=e1219] [cursor=pointer]:
+                    - paragraph [ref=e1220]: "1"
+                    - img [ref=e1222]
+                - cell "0" [ref=e1224]:
+                  - generic [ref=e1226] [cursor=pointer]:
+                    - paragraph [ref=e1227]: "0"
+                    - img [ref=e1228]
+                - cell "--" [ref=e1230]:
+                  - paragraph [ref=e1232]: "--"
+                - cell "900" [ref=e1233]:
+                  - paragraph [ref=e1235]: "900"
+              - row "ODM/260318/0008 testv1 REWORK MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA N/A Mahesh Hegde 32140590 Mar 18, 2026 Mar 18, 2026 -- 1 1 -- 900" [ref=e1236]:
+                - cell "ODM/260318/0008" [ref=e1237]:
+                  - generic [ref=e1240] [cursor=pointer]:
+                    - img [ref=e1241]
+                    - generic [ref=e1242]: ODM/260318/0008
+                - cell "testv1" [ref=e1243]:
+                  - paragraph [ref=e1246]: testv1
+                - cell "REWORK" [ref=e1247]:
+                  - paragraph [ref=e1250] [cursor=pointer]: REWORK
+                - cell "MB/260303/0004" [ref=e1251]:
+                  - generic [ref=e1253] [cursor=pointer]:
+                    - img [ref=e1254]
+                    - generic [ref=e1255]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e1256]:
+                  - paragraph [ref=e1258] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e1259]:
+                  - paragraph [ref=e1261]: YOUSTA
+                - cell "N/A" [ref=e1262]:
+                  - paragraph [ref=e1264]: N/A
+                - cell "Mahesh Hegde" [ref=e1265]:
+                  - paragraph [ref=e1267]: Mahesh Hegde
+                - cell "32140590" [ref=e1268]:
+                  - generic [ref=e1270] [cursor=pointer]: "32140590"
+                - cell "Mar 18, 2026" [ref=e1271]:
+                  - paragraph [ref=e1273]: Mar 18, 2026
+                - cell "Mar 18, 2026" [ref=e1274]:
+                  - paragraph [ref=e1276]: Mar 18, 2026
+                - cell "--" [ref=e1277]:
+                  - paragraph [ref=e1279]: "--"
+                - cell "1" [ref=e1280]:
+                  - generic [ref=e1282] [cursor=pointer]:
+                    - paragraph [ref=e1283]: "1"
+                    - img [ref=e1285]
+                - cell "1" [ref=e1287]:
+                  - generic [ref=e1289] [cursor=pointer]:
+                    - paragraph [ref=e1290]: "1"
+                    - img [ref=e1292]
+                - cell "--" [ref=e1294]:
+                  - paragraph [ref=e1296]: "--"
+                - cell "900" [ref=e1297]:
+                  - paragraph [ref=e1299]: "900"
+              - row "ODM/260318/0006 SAmple_thread PENDING MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA N/A Mahesh Hegde 32140590 Mar 18, 2026 -- -- 2 0 -- 900" [ref=e1300]:
+                - cell "ODM/260318/0006" [ref=e1301]:
+                  - generic [ref=e1304] [cursor=pointer]:
+                    - img [ref=e1305]
+                    - generic [ref=e1306]: ODM/260318/0006
+                - cell "SAmple_thread" [ref=e1307]:
+                  - paragraph [ref=e1310]: SAmple_thread
+                - cell "PENDING" [ref=e1311]:
+                  - paragraph [ref=e1314] [cursor=pointer]: PENDING
+                - cell "MB/260303/0004" [ref=e1315]:
+                  - generic [ref=e1317] [cursor=pointer]:
+                    - img [ref=e1318]
+                    - generic [ref=e1319]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e1320]:
+                  - paragraph [ref=e1322] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e1323]:
+                  - paragraph [ref=e1325]: YOUSTA
+                - cell "N/A" [ref=e1326]:
+                  - paragraph [ref=e1328]: N/A
+                - cell "Mahesh Hegde" [ref=e1329]:
+                  - paragraph [ref=e1331]: Mahesh Hegde
+                - cell "32140590" [ref=e1332]:
+                  - generic [ref=e1334] [cursor=pointer]: "32140590"
+                - cell "Mar 18, 2026" [ref=e1335]:
+                  - paragraph [ref=e1337]: Mar 18, 2026
+                - cell "--" [ref=e1338]:
+                  - paragraph [ref=e1340]: "--"
+                - cell "--" [ref=e1341]:
+                  - paragraph [ref=e1343]: "--"
+                - cell "2" [ref=e1344]:
+                  - generic [ref=e1346] [cursor=pointer]:
+                    - paragraph [ref=e1347]: "2"
+                    - img [ref=e1349]
+                - cell "0" [ref=e1351]:
+                  - generic [ref=e1353] [cursor=pointer]:
+                    - paragraph [ref=e1354]: "0"
+                    - img [ref=e1355]
+                - cell "--" [ref=e1357]:
+                  - paragraph [ref=e1359]: "--"
+                - cell "900" [ref=e1360]:
+                  - paragraph [ref=e1362]: "900"
+              - row "ODM/260318/0005 testvendor2 PENDING MB/260303/0003 CASUALWEAR-H2-TROUSERS YOUSTA N/A Mahesh Hegde 32140590 Mar 18, 2026 -- -- 1 0 -- 1799" [ref=e1363]:
+                - cell "ODM/260318/0005" [ref=e1364]:
+                  - generic [ref=e1367] [cursor=pointer]:
+                    - img [ref=e1368]
+                    - generic [ref=e1369]: ODM/260318/0005
+                - cell "testvendor2" [ref=e1370]:
+                  - paragraph [ref=e1373]: testvendor2
+                - cell "PENDING" [ref=e1374]:
+                  - paragraph [ref=e1377] [cursor=pointer]: PENDING
+                - cell "MB/260303/0003" [ref=e1378]:
+                  - generic [ref=e1380] [cursor=pointer]:
+                    - img [ref=e1381]
+                    - generic [ref=e1382]: MB/260303/0003
+                - cell "CASUALWEAR-H2-TROUSERS" [ref=e1383]:
+                  - paragraph [ref=e1385] [cursor=pointer]: CASUALWEAR-H2-TROUSERS
+                - cell "YOUSTA" [ref=e1386]:
+                  - paragraph [ref=e1388]: YOUSTA
+                - cell "N/A" [ref=e1389]:
+                  - paragraph [ref=e1391]: N/A
+                - cell "Mahesh Hegde" [ref=e1392]:
+                  - paragraph [ref=e1394]: Mahesh Hegde
+                - cell "32140590" [ref=e1395]:
+                  - generic [ref=e1397] [cursor=pointer]: "32140590"
+                - cell "Mar 18, 2026" [ref=e1398]:
+                  - paragraph [ref=e1400]: Mar 18, 2026
+                - cell "--" [ref=e1401]:
+                  - paragraph [ref=e1403]: "--"
+                - cell "--" [ref=e1404]:
+                  - paragraph [ref=e1406]: "--"
+                - cell "1" [ref=e1407]:
+                  - generic [ref=e1409] [cursor=pointer]:
+                    - paragraph [ref=e1410]: "1"
+                    - img [ref=e1412]
+                - cell "0" [ref=e1414]:
+                  - generic [ref=e1416] [cursor=pointer]:
+                    - paragraph [ref=e1417]: "0"
+                    - img [ref=e1418]
+                - cell "--" [ref=e1420]:
+                  - paragraph [ref=e1422]: "--"
+                - cell "1799" [ref=e1423]:
+                  - paragraph [ref=e1425]: "1799"
+              - row "ODM/260318/0004 testven2 BUYER APPROVED MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA YSS25ZKYGYF4714 Mahesh Hegde 32140590 Mar 18, 2026 Mar 18, 2026 Mar 18, 2026 1 1 -- 900" [ref=e1426]:
+                - cell "ODM/260318/0004" [ref=e1427]:
+                  - generic [ref=e1430] [cursor=pointer]:
+                    - img [ref=e1431]
+                    - generic [ref=e1432]: ODM/260318/0004
+                - cell "testven2" [ref=e1433]:
+                  - paragraph [ref=e1436]: testven2
+                - cell "BUYER APPROVED" [ref=e1437]:
+                  - paragraph [ref=e1440] [cursor=pointer]: BUYER APPROVED
+                - cell "MB/260303/0004" [ref=e1441]:
+                  - generic [ref=e1443] [cursor=pointer]:
+                    - img [ref=e1444]
+                    - generic [ref=e1445]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e1446]:
+                  - paragraph [ref=e1448] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e1449]:
+                  - paragraph [ref=e1451]: YOUSTA
+                - cell "YSS25ZKYGYF4714" [ref=e1452]:
+                  - generic [ref=e1454] [cursor=pointer]: YSS25ZKYGYF4714
+                - cell "Mahesh Hegde" [ref=e1455]:
+                  - paragraph [ref=e1457]: Mahesh Hegde
+                - cell "32140590" [ref=e1458]:
+                  - generic [ref=e1460] [cursor=pointer]: "32140590"
+                - cell "Mar 18, 2026" [ref=e1461]:
+                  - paragraph [ref=e1463]: Mar 18, 2026
+                - cell "Mar 18, 2026" [ref=e1464]:
+                  - paragraph [ref=e1466]: Mar 18, 2026
+                - cell "Mar 18, 2026" [ref=e1467]:
+                  - paragraph [ref=e1469]: Mar 18, 2026
+                - cell "1" [ref=e1470]:
+                  - generic [ref=e1472] [cursor=pointer]:
+                    - paragraph [ref=e1473]: "1"
+                    - img [ref=e1475]
+                - cell "1" [ref=e1477]:
+                  - generic [ref=e1479] [cursor=pointer]:
+                    - paragraph [ref=e1480]: "1"
+                    - img [ref=e1482]
+                - cell "--" [ref=e1484]:
+                  - paragraph [ref=e1486]: "--"
+                - cell "900" [ref=e1487]:
+                  - paragraph [ref=e1489]: "900"
+              - row "ODM/260318/0003 testve1 BUYER APPROVED MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA YSS25ZKYGYF4713 Mahesh Hegde 32140590 Mar 18, 2026 Mar 18, 2026 Mar 18, 2026 1 1 -- 900" [ref=e1490]:
+                - cell "ODM/260318/0003" [ref=e1491]:
+                  - generic [ref=e1494] [cursor=pointer]:
+                    - img [ref=e1495]
+                    - generic [ref=e1496]: ODM/260318/0003
+                - cell "testve1" [ref=e1497]:
+                  - paragraph [ref=e1500]: testve1
+                - cell "BUYER APPROVED" [ref=e1501]:
+                  - paragraph [ref=e1504] [cursor=pointer]: BUYER APPROVED
+                - cell "MB/260303/0004" [ref=e1505]:
+                  - generic [ref=e1507] [cursor=pointer]:
+                    - img [ref=e1508]
+                    - generic [ref=e1509]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e1510]:
+                  - paragraph [ref=e1512] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e1513]:
+                  - paragraph [ref=e1515]: YOUSTA
+                - cell "YSS25ZKYGYF4713" [ref=e1516]:
+                  - generic [ref=e1518] [cursor=pointer]: YSS25ZKYGYF4713
+                - cell "Mahesh Hegde" [ref=e1519]:
+                  - paragraph [ref=e1521]: Mahesh Hegde
+                - cell "32140590" [ref=e1522]:
+                  - generic [ref=e1524] [cursor=pointer]: "32140590"
+                - cell "Mar 18, 2026" [ref=e1525]:
+                  - paragraph [ref=e1527]: Mar 18, 2026
+                - cell "Mar 18, 2026" [ref=e1528]:
+                  - paragraph [ref=e1530]: Mar 18, 2026
+                - cell "Mar 18, 2026" [ref=e1531]:
+                  - paragraph [ref=e1533]: Mar 18, 2026
+                - cell "1" [ref=e1534]:
+                  - generic [ref=e1536] [cursor=pointer]:
+                    - paragraph [ref=e1537]: "1"
+                    - img [ref=e1539]
+                - cell "1" [ref=e1541]:
+                  - generic [ref=e1543] [cursor=pointer]:
+                    - paragraph [ref=e1544]: "1"
+                    - img [ref=e1546]
+                - cell "--" [ref=e1548]:
+                  - paragraph [ref=e1550]: "--"
+                - cell "900" [ref=e1551]:
+                  - paragraph [ref=e1553]: "900"
+              - row "ODM/260318/0002 testvendor2 BUYER REJECTED MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA N/A Mahesh Hegde 32140590 Mar 18, 2026 Mar 18, 2026 -- 1 0 -- 900" [ref=e1554]:
+                - cell "ODM/260318/0002" [ref=e1555]:
+                  - generic [ref=e1558] [cursor=pointer]:
+                    - img [ref=e1559]
+                    - generic [ref=e1560]: ODM/260318/0002
+                - cell "testvendor2" [ref=e1561]:
+                  - paragraph [ref=e1564]: testvendor2
+                - cell "BUYER REJECTED" [ref=e1565]:
+                  - paragraph [ref=e1568] [cursor=pointer]: BUYER REJECTED
+                - cell "MB/260303/0004" [ref=e1569]:
+                  - generic [ref=e1571] [cursor=pointer]:
+                    - img [ref=e1572]
+                    - generic [ref=e1573]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e1574]:
+                  - paragraph [ref=e1576] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e1577]:
+                  - paragraph [ref=e1579]: YOUSTA
+                - cell "N/A" [ref=e1580]:
+                  - paragraph [ref=e1582]: N/A
+                - cell "Mahesh Hegde" [ref=e1583]:
+                  - paragraph [ref=e1585]: Mahesh Hegde
+                - cell "32140590" [ref=e1586]:
+                  - generic [ref=e1588] [cursor=pointer]: "32140590"
+                - cell "Mar 18, 2026" [ref=e1589]:
+                  - paragraph [ref=e1591]: Mar 18, 2026
+                - cell "Mar 18, 2026" [ref=e1592]:
+                  - paragraph [ref=e1594]: Mar 18, 2026
+                - cell "--" [ref=e1595]:
+                  - paragraph [ref=e1597]: "--"
+                - cell "1" [ref=e1598]:
+                  - generic [ref=e1600] [cursor=pointer]:
+                    - paragraph [ref=e1601]: "1"
+                    - img [ref=e1603]
+                - cell "0" [ref=e1605]:
+                  - generic [ref=e1607] [cursor=pointer]:
+                    - paragraph [ref=e1608]: "0"
+                    - img [ref=e1609]
+                - cell "--" [ref=e1611]:
+                  - paragraph [ref=e1613]: "--"
+                - cell "900" [ref=e1614]:
+                  - paragraph [ref=e1616]: "900"
+              - row "ODM/260318/0001 testvendor1 BUYER APPROVED MB/260303/0004 YOUTHGIRLS-H2-WOVENTOPS YOUSTA YSS25ZKYGYF4712 Mahesh Hegde 32140590 Mar 18, 2026 Mar 18, 2026 Mar 18, 2026 1 1 -- 900" [ref=e1617]:
+                - cell "ODM/260318/0001" [ref=e1618]:
+                  - generic [ref=e1621] [cursor=pointer]:
+                    - img [ref=e1622]
+                    - generic [ref=e1623]: ODM/260318/0001
+                - cell "testvendor1" [ref=e1624]:
+                  - paragraph [ref=e1627]: testvendor1
+                - cell "BUYER APPROVED" [ref=e1628]:
+                  - paragraph [ref=e1631] [cursor=pointer]: BUYER APPROVED
+                - cell "MB/260303/0004" [ref=e1632]:
+                  - generic [ref=e1634] [cursor=pointer]:
+                    - img [ref=e1635]
+                    - generic [ref=e1636]: MB/260303/0004
+                - cell "YOUTHGIRLS-H2-WOVENTOPS" [ref=e1637]:
+                  - paragraph [ref=e1639] [cursor=pointer]: YOUTHGIRLS-H2-WOVENTOPS
+                - cell "YOUSTA" [ref=e1640]:
+                  - paragraph [ref=e1642]: YOUSTA
+                - cell "YSS25ZKYGYF4712" [ref=e1643]:
+                  - generic [ref=e1645] [cursor=pointer]: YSS25ZKYGYF4712
+                - cell "Mahesh Hegde" [ref=e1646]:
+                  - paragraph [ref=e1648]: Mahesh Hegde
+                - cell "32140590" [ref=e1649]:
+                  - generic [ref=e1651] [cursor=pointer]: "32140590"
+                - cell "Mar 18, 2026" [ref=e1652]:
+                  - paragraph [ref=e1654]: Mar 18, 2026
+                - cell "Mar 18, 2026" [ref=e1655]:
+                  - paragraph [ref=e1657]: Mar 18, 2026
+                - cell "Mar 18, 2026" [ref=e1658]:
+                  - paragraph [ref=e1660]: Mar 18, 2026
+                - cell "1" [ref=e1661]:
+                  - generic [ref=e1663] [cursor=pointer]:
+                    - paragraph [ref=e1664]: "1"
+                    - img [ref=e1666]
+                - cell "1" [ref=e1668]:
+                  - generic [ref=e1670] [cursor=pointer]:
+                    - paragraph [ref=e1671]: "1"
+                    - img [ref=e1673]
+                - cell "--" [ref=e1675]:
+                  - paragraph [ref=e1677]: "--"
+                - cell "900" [ref=e1678]:
+                  - paragraph [ref=e1680]: "900"
+              - row "ODM/260317/0005 BottomAzorte12 BUYER APPROVED MB/260226/0009 CASUALWEAR-H1-SHORTS ALTHEORY BY AZORTE ASS25ZCCWAT4685 Sanjeet Sharma SUP1012 Mar 17, 2026 Mar 17, 2026 Mar 17, 2026 2 1 -- 1999" [ref=e1681]:
+                - cell "ODM/260317/0005" [ref=e1682]:
+                  - generic [ref=e1685] [cursor=pointer]:
+                    - img [ref=e1686]
+                    - generic [ref=e1687]: ODM/260317/0005
+                - cell "BottomAzorte12" [ref=e1688]:
+                  - paragraph [ref=e1691]: BottomAzorte12
+                - cell "BUYER APPROVED" [ref=e1692]:
+                  - paragraph [ref=e1695] [cursor=pointer]: BUYER APPROVED
+                - cell "MB/260226/0009" [ref=e1696]:
+                  - generic [ref=e1698] [cursor=pointer]:
+                    - img [ref=e1699]
+                    - generic [ref=e1700]: MB/260226/0009
+                - cell "CASUALWEAR-H1-SHORTS" [ref=e1701]:
+                  - paragraph [ref=e1703] [cursor=pointer]: CASUALWEAR-H1-SHORTS
+                - cell "ALTHEORY BY AZORTE" [ref=e1704]:
+                  - paragraph [ref=e1706]: ALTHEORY BY AZORTE
+                - cell "ASS25ZCCWAT4685" [ref=e1707]:
+                  - generic [ref=e1709] [cursor=pointer]: ASS25ZCCWAT4685
+                - cell "Sanjeet Sharma" [ref=e1710]:
+                  - paragraph [ref=e1712]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e1713]:
+                  - generic [ref=e1715] [cursor=pointer]: SUP1012
+                - cell "Mar 17, 2026" [ref=e1716]:
+                  - paragraph [ref=e1718]: Mar 17, 2026
+                - cell "Mar 17, 2026" [ref=e1719]:
+                  - paragraph [ref=e1721]: Mar 17, 2026
+                - cell "Mar 17, 2026" [ref=e1722]:
+                  - paragraph [ref=e1724]: Mar 17, 2026
+                - cell "2" [ref=e1725]:
+                  - generic [ref=e1727] [cursor=pointer]:
+                    - paragraph [ref=e1728]: "2"
+                    - img [ref=e1730]
+                - cell "1" [ref=e1732]:
+                  - generic [ref=e1734] [cursor=pointer]:
+                    - paragraph [ref=e1735]: "1"
+                    - img [ref=e1737]
+                - cell "--" [ref=e1739]:
+                  - paragraph [ref=e1741]: "--"
+                - cell "1999" [ref=e1742]:
+                  - paragraph [ref=e1744]: "1999"
+              - row "ODM/260314/0001 CasualTops1 CLUSTER APPROVED MB/260314/0001 CASUALWEAR-H3-T-SHIRTS YOUSTA N/A Sanjeet Sharma SUP1012 Mar 23, 2026 Mar 23, 2026 -- 1 1 -- 999" [ref=e1745]:
+                - cell "ODM/260314/0001" [ref=e1746]:
+                  - generic [ref=e1749] [cursor=pointer]:
+                    - img [ref=e1750]
+                    - generic [ref=e1751]: ODM/260314/0001
+                - cell "CasualTops1" [ref=e1752]:
+                  - paragraph [ref=e1755]: CasualTops1
+                - cell "CLUSTER APPROVED" [ref=e1756]:
+                  - paragraph [ref=e1759] [cursor=pointer]: CLUSTER APPROVED
+                - cell "MB/260314/0001" [ref=e1760]:
+                  - generic [ref=e1762] [cursor=pointer]:
+                    - img [ref=e1763]
+                    - generic [ref=e1764]: MB/260314/0001
+                - cell "CASUALWEAR-H3-T-SHIRTS" [ref=e1765]:
+                  - paragraph [ref=e1767] [cursor=pointer]: CASUALWEAR-H3-T-SHIRTS
+                - cell "YOUSTA" [ref=e1768]:
+                  - paragraph [ref=e1770]: YOUSTA
+                - cell "N/A" [ref=e1771]:
+                  - paragraph [ref=e1773]: N/A
+                - cell "Sanjeet Sharma" [ref=e1774]:
+                  - paragraph [ref=e1776]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e1777]:
+                  - generic [ref=e1779] [cursor=pointer]: SUP1012
+                - cell "Mar 23, 2026" [ref=e1780]:
+                  - paragraph [ref=e1782]: Mar 23, 2026
+                - cell "Mar 23, 2026" [ref=e1783]:
+                  - paragraph [ref=e1785]: Mar 23, 2026
+                - cell "--" [ref=e1786]:
+                  - paragraph [ref=e1788]: "--"
+                - cell "1" [ref=e1789]:
+                  - generic [ref=e1791] [cursor=pointer]:
+                    - paragraph [ref=e1792]: "1"
+                    - img [ref=e1794]
+                - cell "1" [ref=e1796]:
+                  - generic [ref=e1798] [cursor=pointer]:
+                    - paragraph [ref=e1799]: "1"
+                    - img [ref=e1801]
+                - cell "--" [ref=e1803]:
+                  - paragraph [ref=e1805]: "--"
+                - cell "999" [ref=e1806]:
+                  - paragraph [ref=e1808]: "999"
+              - row "ODM/260313/0002 CasualWearBottom1 BUYER APPROVED MB/260313/0002 CASUALWEAR-H3-SHORTS ALTHEORY BY AZORTE N/A Sanjeet Sharma SUP1012 Mar 13, 2026 Mar 13, 2026 Mar 13, 2026 3 3 -- 1999" [ref=e1809]:
+                - cell "ODM/260313/0002" [ref=e1810]:
+                  - generic [ref=e1813] [cursor=pointer]:
+                    - img [ref=e1814]
+                    - generic [ref=e1815]: ODM/260313/0002
+                - cell "CasualWearBottom1" [ref=e1816]:
+                  - paragraph [ref=e1819]: CasualWearBottom1
+                - cell "BUYER APPROVED" [ref=e1820]:
+                  - paragraph [ref=e1823] [cursor=pointer]: BUYER APPROVED
+                - cell "MB/260313/0002" [ref=e1824]:
+                  - generic [ref=e1826] [cursor=pointer]:
+                    - img [ref=e1827]
+                    - generic [ref=e1828]: MB/260313/0002
+                - cell "CASUALWEAR-H3-SHORTS" [ref=e1829]:
+                  - paragraph [ref=e1831] [cursor=pointer]: CASUALWEAR-H3-SHORTS
+                - cell "ALTHEORY BY AZORTE" [ref=e1832]:
+                  - paragraph [ref=e1834]: ALTHEORY BY AZORTE
+                - cell "N/A" [ref=e1835]:
+                  - paragraph [ref=e1837]: N/A
+                - cell "Sanjeet Sharma" [ref=e1838]:
+                  - paragraph [ref=e1840]: Sanjeet Sharma
+                - cell "SUP1012" [ref=e1841]:
+                  - generic [ref=e1843] [cursor=pointer]: SUP1012
+                - cell "Mar 13, 2026" [ref=e1844]:
+                  - paragraph [ref=e1846]: Mar 13, 2026
+                - cell "Mar 13, 2026" [ref=e1847]:
+                  - paragraph [ref=e1849]: Mar 13, 2026
+                - cell "Mar 13, 2026" [ref=e1850]:
+                  - paragraph [ref=e1852]: Mar 13, 2026
+                - cell "3" [ref=e1853]:
+                  - generic [ref=e1855] [cursor=pointer]:
+                    - paragraph [ref=e1856]: "3"
+                    - img [ref=e1858]
+                - cell "3" [ref=e1860]:
+                  - generic [ref=e1862] [cursor=pointer]:
+                    - paragraph [ref=e1863]: "3"
+                    - img [ref=e1865]
+                - cell "--" [ref=e1867]:
+                  - paragraph [ref=e1869]: "--"
+                - cell "1999" [ref=e1870]:
+                  - paragraph [ref=e1872]: "1999"
+```
