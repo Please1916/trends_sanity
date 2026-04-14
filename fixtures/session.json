@@ -2,30 +2,30 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.476840060.1774520772",
+      "value": "GA1.1.1341646758.1776185841",
       "domain": ".impetusz0.de",
       "path": "/",
-      "expires": 1809080775.366531,
+      "expires": 1810745843.733392,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "bg.session",
-      "value": "s%3A_bnB1lcl9dp1Za3WnbtruUAP8SVM50-6.orJI2JSh8ciaTQjgcR6qy0lSO5yY328U%2FO4UeCMJ984",
+      "value": "s%3AuA-qv6SnfTtdgrty6Yjw5O0n5L9avOh4.RIp%2FPB%2FbadCOlDqNEcz1ueL7JZaZtSj%2BKw9FYH%2BlhaE",
       "domain": ".impetusz0.de",
       "path": "/",
-      "expires": 1775125574.049026,
+      "expires": 1776790642.736987,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "_ga_F745KEEGW3",
-      "value": "GS2.1.s1774520772$o1$g1$t1774520775$j57$l0$h1834917183",
+      "value": "GS2.1.s1776185841$o1$g1$t1776185843$j58$l0$h1876815310",
       "domain": ".impetusz0.de",
       "path": "/",
-      "expires": 1809080775.465389,
+      "expires": 1810745843.758188,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"

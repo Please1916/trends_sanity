@@ -1,0 +1,704 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Impetus" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: Impetus
+      - navigation "side-navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]:
+                - img [ref=e19]
+                - generic [ref=e21]: Manage RFQs
+              - img [ref=e22]
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e27] [cursor=pointer]:
+              - generic [ref=e28]:
+                - img [ref=e29]
+                - generic [ref=e31]: Intell INR
+              - img [ref=e32]
+        - list [ref=e34]:
+          - listitem [ref=e35]:
+            - link "IntelliPack" [ref=e36] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/
+              - generic [ref=e39]:
+                - img [ref=e40]
+                - generic [ref=e42]: IntelliPack
+        - list [ref=e43]:
+          - listitem [ref=e44]:
+            - link "Store Utility" [ref=e45] [cursor=pointer]:
+              - /url: https://scan-pack.impetusz0.de/invoice
+              - generic [ref=e48]:
+                - img [ref=e49]
+                - generic [ref=e51]: Store Utility
+        - list [ref=e52]:
+          - listitem [ref=e53]:
+            - link "IntelliStore" [ref=e54] [cursor=pointer]:
+              - /url: https://scan-recv.impetusz0.de/
+              - generic [ref=e57]:
+                - img [ref=e58]
+                - generic [ref=e60]: IntelliStore
+        - list [ref=e61]:
+          - listitem [ref=e62]:
+            - link "IntelliMake" [ref=e63] [cursor=pointer]:
+              - /url: https://scan-make.impetusz0.de/
+              - generic [ref=e66]:
+                - img [ref=e67]
+                - generic [ref=e70]: IntelliMake
+        - list [ref=e71]:
+          - listitem [ref=e72]:
+            - generic [ref=e74] [cursor=pointer]:
+              - generic [ref=e75]:
+                - img [ref=e76]
+                - generic [ref=e78]: UVP
+              - img [ref=e79]
+          - list [ref=e81]:
+            - listitem [ref=e82]:
+              - link "Range Architecture" [ref=e83] [cursor=pointer]:
+                - /url: /uvp/range-architecture
+                - generic [ref=e86]: Range Architecture
+            - listitem [ref=e87]:
+              - link "ODM" [active] [ref=e88] [cursor=pointer]:
+                - /url: /uvp/odm
+                - generic [ref=e91]: ODM
+        - list [ref=e92]:
+          - listitem [ref=e93]:
+            - generic [ref=e95] [cursor=pointer]:
+              - generic [ref=e96]:
+                - img [ref=e97]
+                - generic [ref=e99]: IntelliLoom
+              - img [ref=e100]
+        - list [ref=e102]:
+          - listitem [ref=e103]:
+            - generic [ref=e105] [cursor=pointer]:
+              - generic [ref=e106]:
+                - img [ref=e107]
+                - generic [ref=e109]: IntelliMasters
+              - img [ref=e110]
+        - list [ref=e112]:
+          - listitem [ref=e113]:
+            - generic [ref=e115] [cursor=pointer]:
+              - generic [ref=e116]:
+                - img [ref=e117]
+                - generic [ref=e119]: Analytics
+              - img [ref=e120]
+        - list [ref=e122]:
+          - listitem [ref=e123]:
+            - link "Impetus PLM" [ref=e124] [cursor=pointer]:
+              - /url: https://xplm.impetusz0.de/styles
+              - generic [ref=e127]:
+                - img [ref=e128]
+                - generic [ref=e130]: Impetus PLM
+        - list [ref=e131]:
+          - listitem:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - generic: Settings
+      - generic [ref=e132]:
+        - generic [ref=e135] [cursor=pointer]:
+          - img [ref=e137]
+          - generic [ref=e139]: Notification
+          - generic [ref=e141]: "+1"
+        - navigation "side-navigation" [ref=e143]:
+          - list [ref=e144]:
+            - listitem [ref=e145]:
+              - generic [ref=e148] [cursor=pointer]:
+                - img [ref=e149]
+                - generic [ref=e151]: Ask Impetus
+          - list [ref=e152]:
+            - listitem [ref=e153]:
+              - link "Support" [ref=e154] [cursor=pointer]:
+                - /url: https://instadesk.impetusz0.de/tickets
+                - generic [ref=e157]:
+                  - img [ref=e158]
+                  - generic [ref=e160]: Support
+        - generic [ref=e162] [cursor=pointer]:
+          - generic [ref=e163]: SS
+          - generic [ref=e164]:
+            - generic [ref=e165]:
+              - generic "Sanjeet Sharma" [ref=e166]
+              - paragraph [ref=e167]: vendor
+            - img [ref=e168]
+    - main [ref=e170]:
+      - generic [ref=e171]:
+        - generic [ref=e173]: ODM
+        - generic [ref=e174]:
+          - generic "Scrollable Tab Container" [ref=e177]:
+            - list [ref=e178]:
+              - listitem [ref=e179]:
+                - tab "Active Inspiration" [ref=e180] [cursor=pointer]:
+                  - generic [ref=e181]: Active Inspiration
+              - listitem [ref=e182]:
+                - tab "Submitted Design" [ref=e183] [cursor=pointer]:
+                  - generic [ref=e184]: Submitted Design
+              - listitem [ref=e185]:
+                - tab "Inspiration Archive" [ref=e186] [cursor=pointer]:
+                  - generic [ref=e187]: Inspiration Archive
+          - generic [ref=e189]:
+            - generic [ref=e191]:
+              - generic [ref=e194]:
+                - img [ref=e196]
+                - textbox "Search" [ref=e199]
+              - button [ref=e201] [cursor=pointer]:
+                - img [ref=e203]
+              - button [ref=e207] [cursor=pointer]:
+                - generic [ref=e209]:
+                  - img
+            - generic [ref=e214]:
+              - generic [ref=e220] [cursor=pointer]:
+                - generic [ref=e221]: "25"
+                - img [ref=e223]
+              - generic [ref=e225]: 1-25 of 39
+              - generic:
+                - img
+              - generic [ref=e227]: "1"
+              - img [ref=e229] [cursor=pointer]
+          - table [ref=e239]:
+            - rowgroup [ref=e240]:
+              - row "Inspiration ID Theme Name Brand Expiry Date Creation Date Status Submission Count View" [ref=e241]:
+                - cell "Inspiration ID" [ref=e242]:
+                  - generic [ref=e243] [cursor=pointer]:
+                    - text: Inspiration ID
+                    - button [ref=e245]:
+                      - generic [ref=e248]:
+                        - img
+                - cell "Theme Name" [ref=e249]:
+                  - generic [ref=e250] [cursor=pointer]: Theme Name
+                - cell "Brand" [ref=e251]:
+                  - generic [ref=e252] [cursor=pointer]:
+                    - text: Brand
+                    - button [ref=e254]:
+                      - generic [ref=e257]:
+                        - img
+                - cell "Expiry Date" [ref=e258]:
+                  - generic [ref=e259] [cursor=pointer]:
+                    - text: Expiry Date
+                    - button [ref=e261]:
+                      - generic [ref=e264]:
+                        - img
+                - cell "Creation Date" [ref=e265]:
+                  - generic [ref=e266] [cursor=pointer]:
+                    - text: Creation Date
+                    - button [ref=e268]:
+                      - generic [ref=e271]:
+                        - img
+                - cell "Status" [ref=e272]:
+                  - generic [ref=e273] [cursor=pointer]:
+                    - text: Status
+                    - button [ref=e275]:
+                      - generic [ref=e278]:
+                        - img
+                - cell "Submission Count" [ref=e279]:
+                  - generic [ref=e280] [cursor=pointer]: Submission Count
+                - cell "View" [ref=e281]:
+                  - generic [ref=e282] [cursor=pointer]: View
+            - rowgroup [ref=e283]:
+              - row "MB/260414/0003 ETHNICWEAR-H5-KURTAS AVAASA MIX N' MATCH Apr 11, 2036 Apr 14, 2026 ACTIVE 4 View" [ref=e284]:
+                - cell "MB/260414/0003" [ref=e285]:
+                  - generic [ref=e288] [cursor=pointer]:
+                    - img [ref=e289]
+                    - paragraph [ref=e290]: MB/260414/0003
+                - cell "ETHNICWEAR-H5-KURTAS" [ref=e291]:
+                  - paragraph [ref=e294]: ETHNICWEAR-H5-KURTAS
+                - cell "AVAASA MIX N' MATCH" [ref=e295]:
+                  - paragraph [ref=e297]: AVAASA MIX N' MATCH
+                - cell "Apr 11, 2036" [ref=e298]:
+                  - paragraph [ref=e300]: Apr 11, 2036
+                - cell "Apr 14, 2026" [ref=e301]:
+                  - paragraph [ref=e303]: Apr 14, 2026
+                - cell "ACTIVE" [ref=e304]:
+                  - paragraph [ref=e307] [cursor=pointer]: ACTIVE
+                - cell "4" [ref=e308]:
+                  - paragraph [ref=e310]: "4"
+                - cell "View" [ref=e311]:
+                  - button "View" [ref=e313] [cursor=pointer]:
+                    - generic [ref=e314]: View
+              - row "MB/260413/0005 WESTERNWEAR-H7-DRESS FIG Apr 10, 2036 Apr 13, 2026 ACTIVE 2 View" [ref=e315]:
+                - cell "MB/260413/0005" [ref=e316]:
+                  - generic [ref=e319] [cursor=pointer]:
+                    - img [ref=e320]
+                    - paragraph [ref=e321]: MB/260413/0005
+                - cell "WESTERNWEAR-H7-DRESS" [ref=e322]:
+                  - paragraph [ref=e325]: WESTERNWEAR-H7-DRESS
+                - cell "FIG" [ref=e326]:
+                  - paragraph [ref=e328]: FIG
+                - cell "Apr 10, 2036" [ref=e329]:
+                  - paragraph [ref=e331]: Apr 10, 2036
+                - cell "Apr 13, 2026" [ref=e332]:
+                  - paragraph [ref=e334]: Apr 13, 2026
+                - cell "ACTIVE" [ref=e335]:
+                  - paragraph [ref=e338] [cursor=pointer]: ACTIVE
+                - cell "2" [ref=e339]:
+                  - paragraph [ref=e341]: "2"
+                - cell "View" [ref=e342]:
+                  - button "View" [ref=e344] [cursor=pointer]:
+                    - generic [ref=e345]: View
+              - row "MB/260413/0004 WESTERNWEAR-H7-TOPS FIG Apr 10, 2036 Apr 13, 2026 ACTIVE 1 View" [ref=e346]:
+                - cell "MB/260413/0004" [ref=e347]:
+                  - generic [ref=e350] [cursor=pointer]:
+                    - img [ref=e351]
+                    - paragraph [ref=e352]: MB/260413/0004
+                - cell "WESTERNWEAR-H7-TOPS" [ref=e353]:
+                  - paragraph [ref=e356]: WESTERNWEAR-H7-TOPS
+                - cell "FIG" [ref=e357]:
+                  - paragraph [ref=e359]: FIG
+                - cell "Apr 10, 2036" [ref=e360]:
+                  - paragraph [ref=e362]: Apr 10, 2036
+                - cell "Apr 13, 2026" [ref=e363]:
+                  - paragraph [ref=e365]: Apr 13, 2026
+                - cell "ACTIVE" [ref=e366]:
+                  - paragraph [ref=e369] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e370]:
+                  - paragraph [ref=e372]: "1"
+                - cell "View" [ref=e373]:
+                  - button "View" [ref=e375] [cursor=pointer]:
+                    - generic [ref=e376]: View
+              - row "MB/260410/0013 ETHNICWEAR-H6-JACKETS AVAASA MIX N' MATCH Apr 07, 2036 Apr 10, 2026 ACTIVE 5 View" [ref=e377]:
+                - cell "MB/260410/0013" [ref=e378]:
+                  - generic [ref=e381] [cursor=pointer]:
+                    - img [ref=e382]
+                    - paragraph [ref=e383]: MB/260410/0013
+                - cell "ETHNICWEAR-H6-JACKETS" [ref=e384]:
+                  - paragraph [ref=e387]: ETHNICWEAR-H6-JACKETS
+                - cell "AVAASA MIX N' MATCH" [ref=e388]:
+                  - paragraph [ref=e390]: AVAASA MIX N' MATCH
+                - cell "Apr 07, 2036" [ref=e391]:
+                  - paragraph [ref=e393]: Apr 07, 2036
+                - cell "Apr 10, 2026" [ref=e394]:
+                  - paragraph [ref=e396]: Apr 10, 2026
+                - cell "ACTIVE" [ref=e397]:
+                  - paragraph [ref=e400] [cursor=pointer]: ACTIVE
+                - cell "5" [ref=e401]:
+                  - paragraph [ref=e403]: "5"
+                - cell "View" [ref=e404]:
+                  - button "View" [ref=e406] [cursor=pointer]:
+                    - generic [ref=e407]: View
+              - row "MB/260410/0012 ETHNICWEAR-H6-SKIRTS AVAASA MIX N' MATCH Apr 07, 2036 Apr 10, 2026 ACTIVE 1 View" [ref=e408]:
+                - cell "MB/260410/0012" [ref=e409]:
+                  - generic [ref=e412] [cursor=pointer]:
+                    - img [ref=e413]
+                    - paragraph [ref=e414]: MB/260410/0012
+                - cell "ETHNICWEAR-H6-SKIRTS" [ref=e415]:
+                  - paragraph [ref=e418]: ETHNICWEAR-H6-SKIRTS
+                - cell "AVAASA MIX N' MATCH" [ref=e419]:
+                  - paragraph [ref=e421]: AVAASA MIX N' MATCH
+                - cell "Apr 07, 2036" [ref=e422]:
+                  - paragraph [ref=e424]: Apr 07, 2036
+                - cell "Apr 10, 2026" [ref=e425]:
+                  - paragraph [ref=e427]: Apr 10, 2026
+                - cell "ACTIVE" [ref=e428]:
+                  - paragraph [ref=e431] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e432]:
+                  - paragraph [ref=e434]: "1"
+                - cell "View" [ref=e435]:
+                  - button "View" [ref=e437] [cursor=pointer]:
+                    - generic [ref=e438]: View
+              - row "MB/260410/0011 ETHNICWEAR-H6-KURTAS AVAASA MIX N' MATCH Apr 07, 2036 Apr 10, 2026 ACTIVE 1 View" [ref=e439]:
+                - cell "MB/260410/0011" [ref=e440]:
+                  - generic [ref=e443] [cursor=pointer]:
+                    - img [ref=e444]
+                    - paragraph [ref=e445]: MB/260410/0011
+                - cell "ETHNICWEAR-H6-KURTAS" [ref=e446]:
+                  - paragraph [ref=e449]: ETHNICWEAR-H6-KURTAS
+                - cell "AVAASA MIX N' MATCH" [ref=e450]:
+                  - paragraph [ref=e452]: AVAASA MIX N' MATCH
+                - cell "Apr 07, 2036" [ref=e453]:
+                  - paragraph [ref=e455]: Apr 07, 2036
+                - cell "Apr 10, 2026" [ref=e456]:
+                  - paragraph [ref=e458]: Apr 10, 2026
+                - cell "ACTIVE" [ref=e459]:
+                  - paragraph [ref=e462] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e463]:
+                  - paragraph [ref=e465]: "1"
+                - cell "View" [ref=e466]:
+                  - button "View" [ref=e468] [cursor=pointer]:
+                    - generic [ref=e469]: View
+              - row "MB/260410/0005 ETHNICWEAR-H5-JACKETS AVAASA MIX N' MATCH Apr 06, 2036 Apr 09, 2026 ACTIVE 1 View" [ref=e470]:
+                - cell "MB/260410/0005" [ref=e471]:
+                  - generic [ref=e474] [cursor=pointer]:
+                    - img [ref=e475]
+                    - paragraph [ref=e476]: MB/260410/0005
+                - cell "ETHNICWEAR-H5-JACKETS" [ref=e477]:
+                  - paragraph [ref=e480]: ETHNICWEAR-H5-JACKETS
+                - cell "AVAASA MIX N' MATCH" [ref=e481]:
+                  - paragraph [ref=e483]: AVAASA MIX N' MATCH
+                - cell "Apr 06, 2036" [ref=e484]:
+                  - paragraph [ref=e486]: Apr 06, 2036
+                - cell "Apr 09, 2026" [ref=e487]:
+                  - paragraph [ref=e489]: Apr 09, 2026
+                - cell "ACTIVE" [ref=e490]:
+                  - paragraph [ref=e493] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e494]:
+                  - paragraph [ref=e496]: "1"
+                - cell "View" [ref=e497]:
+                  - button "View" [ref=e499] [cursor=pointer]:
+                    - generic [ref=e500]: View
+              - row "MB/260410/0004 ETHNICWEAR-H6-SKIRTS AVAASA MIX N' MATCH Apr 06, 2036 Apr 09, 2026 ACTIVE 2 View" [ref=e501]:
+                - cell "MB/260410/0004" [ref=e502]:
+                  - generic [ref=e505] [cursor=pointer]:
+                    - img [ref=e506]
+                    - paragraph [ref=e507]: MB/260410/0004
+                - cell "ETHNICWEAR-H6-SKIRTS" [ref=e508]:
+                  - paragraph [ref=e511]: ETHNICWEAR-H6-SKIRTS
+                - cell "AVAASA MIX N' MATCH" [ref=e512]:
+                  - paragraph [ref=e514]: AVAASA MIX N' MATCH
+                - cell "Apr 06, 2036" [ref=e515]:
+                  - paragraph [ref=e517]: Apr 06, 2036
+                - cell "Apr 09, 2026" [ref=e518]:
+                  - paragraph [ref=e520]: Apr 09, 2026
+                - cell "ACTIVE" [ref=e521]:
+                  - paragraph [ref=e524] [cursor=pointer]: ACTIVE
+                - cell "2" [ref=e525]:
+                  - paragraph [ref=e527]: "2"
+                - cell "View" [ref=e528]:
+                  - button "View" [ref=e530] [cursor=pointer]:
+                    - generic [ref=e531]: View
+              - row "MB/260410/0003 ETHNICWEAR-H6-KURTAS AVAASA MIX N' MATCH Apr 06, 2036 Apr 09, 2026 ACTIVE 1 View" [ref=e532]:
+                - cell "MB/260410/0003" [ref=e533]:
+                  - generic [ref=e536] [cursor=pointer]:
+                    - img [ref=e537]
+                    - paragraph [ref=e538]: MB/260410/0003
+                - cell "ETHNICWEAR-H6-KURTAS" [ref=e539]:
+                  - paragraph [ref=e542]: ETHNICWEAR-H6-KURTAS
+                - cell "AVAASA MIX N' MATCH" [ref=e543]:
+                  - paragraph [ref=e545]: AVAASA MIX N' MATCH
+                - cell "Apr 06, 2036" [ref=e546]:
+                  - paragraph [ref=e548]: Apr 06, 2036
+                - cell "Apr 09, 2026" [ref=e549]:
+                  - paragraph [ref=e551]: Apr 09, 2026
+                - cell "ACTIVE" [ref=e552]:
+                  - paragraph [ref=e555] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e556]:
+                  - paragraph [ref=e558]: "1"
+                - cell "View" [ref=e559]:
+                  - button "View" [ref=e561] [cursor=pointer]:
+                    - generic [ref=e562]: View
+              - row "MB/260410/0002 ETHNICWEAR-H5-SKIRTS AVAASA MIX N' MATCH Apr 06, 2036 Apr 09, 2026 ACTIVE 1 View" [ref=e563]:
+                - cell "MB/260410/0002" [ref=e564]:
+                  - generic [ref=e567] [cursor=pointer]:
+                    - img [ref=e568]
+                    - paragraph [ref=e569]: MB/260410/0002
+                - cell "ETHNICWEAR-H5-SKIRTS" [ref=e570]:
+                  - paragraph [ref=e573]: ETHNICWEAR-H5-SKIRTS
+                - cell "AVAASA MIX N' MATCH" [ref=e574]:
+                  - paragraph [ref=e576]: AVAASA MIX N' MATCH
+                - cell "Apr 06, 2036" [ref=e577]:
+                  - paragraph [ref=e579]: Apr 06, 2036
+                - cell "Apr 09, 2026" [ref=e580]:
+                  - paragraph [ref=e582]: Apr 09, 2026
+                - cell "ACTIVE" [ref=e583]:
+                  - paragraph [ref=e586] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e587]:
+                  - paragraph [ref=e589]: "1"
+                - cell "View" [ref=e590]:
+                  - button "View" [ref=e592] [cursor=pointer]:
+                    - generic [ref=e593]: View
+              - row "MB/260410/0001 ETHNICWEAR-H5-KURTAS AVAASA MIX N' MATCH Apr 06, 2036 Apr 09, 2026 ACTIVE 1 View" [ref=e594]:
+                - cell "MB/260410/0001" [ref=e595]:
+                  - generic [ref=e598] [cursor=pointer]:
+                    - img [ref=e599]
+                    - paragraph [ref=e600]: MB/260410/0001
+                - cell "ETHNICWEAR-H5-KURTAS" [ref=e601]:
+                  - paragraph [ref=e604]: ETHNICWEAR-H5-KURTAS
+                - cell "AVAASA MIX N' MATCH" [ref=e605]:
+                  - paragraph [ref=e607]: AVAASA MIX N' MATCH
+                - cell "Apr 06, 2036" [ref=e608]:
+                  - paragraph [ref=e610]: Apr 06, 2036
+                - cell "Apr 09, 2026" [ref=e611]:
+                  - paragraph [ref=e613]: Apr 09, 2026
+                - cell "ACTIVE" [ref=e614]:
+                  - paragraph [ref=e617] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e618]:
+                  - paragraph [ref=e620]: "1"
+                - cell "View" [ref=e621]:
+                  - button "View" [ref=e623] [cursor=pointer]:
+                    - generic [ref=e624]: View
+              - row "MB/260409/0007 ETHNICWEAR-H4-KURTAS AVAASA MIX N' MATCH Apr 06, 2036 Apr 09, 2026 ACTIVE 1 View" [ref=e625]:
+                - cell "MB/260409/0007" [ref=e626]:
+                  - generic [ref=e629] [cursor=pointer]:
+                    - img [ref=e630]
+                    - paragraph [ref=e631]: MB/260409/0007
+                - cell "ETHNICWEAR-H4-KURTAS" [ref=e632]:
+                  - paragraph [ref=e635]: ETHNICWEAR-H4-KURTAS
+                - cell "AVAASA MIX N' MATCH" [ref=e636]:
+                  - paragraph [ref=e638]: AVAASA MIX N' MATCH
+                - cell "Apr 06, 2036" [ref=e639]:
+                  - paragraph [ref=e641]: Apr 06, 2036
+                - cell "Apr 09, 2026" [ref=e642]:
+                  - paragraph [ref=e644]: Apr 09, 2026
+                - cell "ACTIVE" [ref=e645]:
+                  - paragraph [ref=e648] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e649]:
+                  - paragraph [ref=e651]: "1"
+                - cell "View" [ref=e652]:
+                  - button "View" [ref=e654] [cursor=pointer]:
+                    - generic [ref=e655]: View
+              - row "MB/260409/0006 ETHNICWEAR-H4-SKIRTS AVAASA MIX N' MATCH Apr 06, 2036 Apr 09, 2026 ACTIVE -- View" [ref=e656]:
+                - cell "MB/260409/0006" [ref=e657]:
+                  - generic [ref=e660] [cursor=pointer]:
+                    - img [ref=e661]
+                    - paragraph [ref=e662]: MB/260409/0006
+                - cell "ETHNICWEAR-H4-SKIRTS" [ref=e663]:
+                  - paragraph [ref=e666]: ETHNICWEAR-H4-SKIRTS
+                - cell "AVAASA MIX N' MATCH" [ref=e667]:
+                  - paragraph [ref=e669]: AVAASA MIX N' MATCH
+                - cell "Apr 06, 2036" [ref=e670]:
+                  - paragraph [ref=e672]: Apr 06, 2036
+                - cell "Apr 09, 2026" [ref=e673]:
+                  - paragraph [ref=e675]: Apr 09, 2026
+                - cell "ACTIVE" [ref=e676]:
+                  - paragraph [ref=e679] [cursor=pointer]: ACTIVE
+                - cell "--" [ref=e680]:
+                  - paragraph [ref=e682]: "--"
+                - cell "View" [ref=e683]:
+                  - button "View" [ref=e685] [cursor=pointer]:
+                    - generic [ref=e686]: View
+              - row "MB/260409/0004 ACTIVEWEAR-H4-TRACKPANTS TEAMSPIRIT Apr 06, 2036 Apr 09, 2026 ACTIVE 1 View" [ref=e687]:
+                - cell "MB/260409/0004" [ref=e688]:
+                  - generic [ref=e691] [cursor=pointer]:
+                    - img [ref=e692]
+                    - paragraph [ref=e693]: MB/260409/0004
+                - cell "ACTIVEWEAR-H4-TRACKPANTS" [ref=e694]:
+                  - paragraph [ref=e697]: ACTIVEWEAR-H4-TRACKPANTS
+                - cell "TEAMSPIRIT" [ref=e698]:
+                  - paragraph [ref=e700]: TEAMSPIRIT
+                - cell "Apr 06, 2036" [ref=e701]:
+                  - paragraph [ref=e703]: Apr 06, 2036
+                - cell "Apr 09, 2026" [ref=e704]:
+                  - paragraph [ref=e706]: Apr 09, 2026
+                - cell "ACTIVE" [ref=e707]:
+                  - paragraph [ref=e710] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e711]:
+                  - paragraph [ref=e713]: "1"
+                - cell "View" [ref=e714]:
+                  - button "View" [ref=e716] [cursor=pointer]:
+                    - generic [ref=e717]: View
+              - row "MB/260403/0006 WESTERNWEAR-H6-TROUSERS FIG Mar 30, 2036 Apr 02, 2026 ACTIVE 7 View" [ref=e718]:
+                - cell "MB/260403/0006" [ref=e719]:
+                  - generic [ref=e722] [cursor=pointer]:
+                    - img [ref=e723]
+                    - paragraph [ref=e724]: MB/260403/0006
+                - cell "WESTERNWEAR-H6-TROUSERS" [ref=e725]:
+                  - paragraph [ref=e728]: WESTERNWEAR-H6-TROUSERS
+                - cell "FIG" [ref=e729]:
+                  - paragraph [ref=e731]: FIG
+                - cell "Mar 30, 2036" [ref=e732]:
+                  - paragraph [ref=e734]: Mar 30, 2036
+                - cell "Apr 02, 2026" [ref=e735]:
+                  - paragraph [ref=e737]: Apr 02, 2026
+                - cell "ACTIVE" [ref=e738]:
+                  - paragraph [ref=e741] [cursor=pointer]: ACTIVE
+                - cell "7" [ref=e742]:
+                  - paragraph [ref=e744]: "7"
+                - cell "View" [ref=e745]:
+                  - button "View" [ref=e747] [cursor=pointer]:
+                    - generic [ref=e748]: View
+              - row "MB/260403/0005 WESTERNWEAR-H6-TROUSERS FIG Mar 30, 2036 Apr 02, 2026 ACTIVE 3 View" [ref=e749]:
+                - cell "MB/260403/0005" [ref=e750]:
+                  - generic [ref=e753] [cursor=pointer]:
+                    - img [ref=e754]
+                    - paragraph [ref=e755]: MB/260403/0005
+                - cell "WESTERNWEAR-H6-TROUSERS" [ref=e756]:
+                  - paragraph [ref=e759]: WESTERNWEAR-H6-TROUSERS
+                - cell "FIG" [ref=e760]:
+                  - paragraph [ref=e762]: FIG
+                - cell "Mar 30, 2036" [ref=e763]:
+                  - paragraph [ref=e765]: Mar 30, 2036
+                - cell "Apr 02, 2026" [ref=e766]:
+                  - paragraph [ref=e768]: Apr 02, 2026
+                - cell "ACTIVE" [ref=e769]:
+                  - paragraph [ref=e772] [cursor=pointer]: ACTIVE
+                - cell "3" [ref=e773]:
+                  - paragraph [ref=e775]: "3"
+                - cell "View" [ref=e776]:
+                  - button "View" [ref=e778] [cursor=pointer]:
+                    - generic [ref=e779]: View
+              - row "MB/260403/0004 WESTERNWEAR-H6-TROUSERS FIG Mar 30, 2036 Apr 02, 2026 ACTIVE 1 View" [ref=e780]:
+                - cell "MB/260403/0004" [ref=e781]:
+                  - generic [ref=e784] [cursor=pointer]:
+                    - img [ref=e785]
+                    - paragraph [ref=e786]: MB/260403/0004
+                - cell "WESTERNWEAR-H6-TROUSERS" [ref=e787]:
+                  - paragraph [ref=e790]: WESTERNWEAR-H6-TROUSERS
+                - cell "FIG" [ref=e791]:
+                  - paragraph [ref=e793]: FIG
+                - cell "Mar 30, 2036" [ref=e794]:
+                  - paragraph [ref=e796]: Mar 30, 2036
+                - cell "Apr 02, 2026" [ref=e797]:
+                  - paragraph [ref=e799]: Apr 02, 2026
+                - cell "ACTIVE" [ref=e800]:
+                  - paragraph [ref=e803] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e804]:
+                  - paragraph [ref=e806]: "1"
+                - cell "View" [ref=e807]:
+                  - button "View" [ref=e809] [cursor=pointer]:
+                    - generic [ref=e810]: View
+              - row "MB/260402/0004 WESTERNWEAR-H5-TROUSERS FIG Mar 30, 2036 Apr 02, 2026 ACTIVE 1 View" [ref=e811]:
+                - cell "MB/260402/0004" [ref=e812]:
+                  - generic [ref=e815] [cursor=pointer]:
+                    - img [ref=e816]
+                    - paragraph [ref=e817]: MB/260402/0004
+                - cell "WESTERNWEAR-H5-TROUSERS" [ref=e818]:
+                  - paragraph [ref=e821]: WESTERNWEAR-H5-TROUSERS
+                - cell "FIG" [ref=e822]:
+                  - paragraph [ref=e824]: FIG
+                - cell "Mar 30, 2036" [ref=e825]:
+                  - paragraph [ref=e827]: Mar 30, 2036
+                - cell "Apr 02, 2026" [ref=e828]:
+                  - paragraph [ref=e830]: Apr 02, 2026
+                - cell "ACTIVE" [ref=e831]:
+                  - paragraph [ref=e834] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e835]:
+                  - paragraph [ref=e837]: "1"
+                - cell "View" [ref=e838]:
+                  - button "View" [ref=e840] [cursor=pointer]:
+                    - generic [ref=e841]: View
+              - row "MB/260401/0004 WESTERNWEAR-H1-TROUSERS FIG Mar 29, 2036 Apr 01, 2026 ACTIVE 3 View" [ref=e842]:
+                - cell "MB/260401/0004" [ref=e843]:
+                  - generic [ref=e846] [cursor=pointer]:
+                    - img [ref=e847]
+                    - paragraph [ref=e848]: MB/260401/0004
+                - cell "WESTERNWEAR-H1-TROUSERS" [ref=e849]:
+                  - paragraph [ref=e852]: WESTERNWEAR-H1-TROUSERS
+                - cell "FIG" [ref=e853]:
+                  - paragraph [ref=e855]: FIG
+                - cell "Mar 29, 2036" [ref=e856]:
+                  - paragraph [ref=e858]: Mar 29, 2036
+                - cell "Apr 01, 2026" [ref=e859]:
+                  - paragraph [ref=e861]: Apr 01, 2026
+                - cell "ACTIVE" [ref=e862]:
+                  - paragraph [ref=e865] [cursor=pointer]: ACTIVE
+                - cell "3" [ref=e866]:
+                  - paragraph [ref=e868]: "3"
+                - cell "View" [ref=e869]:
+                  - button "View" [ref=e871] [cursor=pointer]:
+                    - generic [ref=e872]: View
+              - row "MB/260401/0003 WESTERNWEAR-H1-TROUSERS FIG Mar 29, 2036 Apr 01, 2026 ACTIVE 1 View" [ref=e873]:
+                - cell "MB/260401/0003" [ref=e874]:
+                  - generic [ref=e877] [cursor=pointer]:
+                    - img [ref=e878]
+                    - paragraph [ref=e879]: MB/260401/0003
+                - cell "WESTERNWEAR-H1-TROUSERS" [ref=e880]:
+                  - paragraph [ref=e883]: WESTERNWEAR-H1-TROUSERS
+                - cell "FIG" [ref=e884]:
+                  - paragraph [ref=e886]: FIG
+                - cell "Mar 29, 2036" [ref=e887]:
+                  - paragraph [ref=e889]: Mar 29, 2036
+                - cell "Apr 01, 2026" [ref=e890]:
+                  - paragraph [ref=e892]: Apr 01, 2026
+                - cell "ACTIVE" [ref=e893]:
+                  - paragraph [ref=e896] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e897]:
+                  - paragraph [ref=e899]: "1"
+                - cell "View" [ref=e900]:
+                  - button "View" [ref=e902] [cursor=pointer]:
+                    - generic [ref=e903]: View
+              - row "MB/260325/0015 KIDSBOYS-H3-JEANS KB TEAM SPIRIT Mar 22, 2036 Mar 25, 2026 ACTIVE 9 View" [ref=e904]:
+                - cell "MB/260325/0015" [ref=e905]:
+                  - generic [ref=e908] [cursor=pointer]:
+                    - img [ref=e909]
+                    - paragraph [ref=e910]: MB/260325/0015
+                - cell "KIDSBOYS-H3-JEANS" [ref=e911]:
+                  - paragraph [ref=e914]: KIDSBOYS-H3-JEANS
+                - cell "KB TEAM SPIRIT" [ref=e915]:
+                  - paragraph [ref=e917]: KB TEAM SPIRIT
+                - cell "Mar 22, 2036" [ref=e918]:
+                  - paragraph [ref=e920]: Mar 22, 2036
+                - cell "Mar 25, 2026" [ref=e921]:
+                  - paragraph [ref=e923]: Mar 25, 2026
+                - cell "ACTIVE" [ref=e924]:
+                  - paragraph [ref=e927] [cursor=pointer]: ACTIVE
+                - cell "9" [ref=e928]:
+                  - paragraph [ref=e930]: "9"
+                - cell "View" [ref=e931]:
+                  - button "View" [ref=e933] [cursor=pointer]:
+                    - generic [ref=e934]: View
+              - row "MB/260325/0012 WESTERNWEAR-H4-DRESS FIG Mar 22, 2036 Mar 25, 2026 ACTIVE 1 View" [ref=e935]:
+                - cell "MB/260325/0012" [ref=e936]:
+                  - generic [ref=e939] [cursor=pointer]:
+                    - img [ref=e940]
+                    - paragraph [ref=e941]: MB/260325/0012
+                - cell "WESTERNWEAR-H4-DRESS" [ref=e942]:
+                  - paragraph [ref=e945]: WESTERNWEAR-H4-DRESS
+                - cell "FIG" [ref=e946]:
+                  - paragraph [ref=e948]: FIG
+                - cell "Mar 22, 2036" [ref=e949]:
+                  - paragraph [ref=e951]: Mar 22, 2036
+                - cell "Mar 25, 2026" [ref=e952]:
+                  - paragraph [ref=e954]: Mar 25, 2026
+                - cell "ACTIVE" [ref=e955]:
+                  - paragraph [ref=e958] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e959]:
+                  - paragraph [ref=e961]: "1"
+                - cell "View" [ref=e962]:
+                  - button "View" [ref=e964] [cursor=pointer]:
+                    - generic [ref=e965]: View
+              - row "MB/260325/0002 ACTIVEWEAR-H3-TRACKPANTS TEAMSPIRIT Mar 22, 2036 Mar 25, 2026 ACTIVE 3 View" [ref=e966]:
+                - cell "MB/260325/0002" [ref=e967]:
+                  - generic [ref=e970] [cursor=pointer]:
+                    - img [ref=e971]
+                    - paragraph [ref=e972]: MB/260325/0002
+                - cell "ACTIVEWEAR-H3-TRACKPANTS" [ref=e973]:
+                  - paragraph [ref=e976]: ACTIVEWEAR-H3-TRACKPANTS
+                - cell "TEAMSPIRIT" [ref=e977]:
+                  - paragraph [ref=e979]: TEAMSPIRIT
+                - cell "Mar 22, 2036" [ref=e980]:
+                  - paragraph [ref=e982]: Mar 22, 2036
+                - cell "Mar 25, 2026" [ref=e983]:
+                  - paragraph [ref=e985]: Mar 25, 2026
+                - cell "ACTIVE" [ref=e986]:
+                  - paragraph [ref=e989] [cursor=pointer]: ACTIVE
+                - cell "3" [ref=e990]:
+                  - paragraph [ref=e992]: "3"
+                - cell "View" [ref=e993]:
+                  - button "View" [ref=e995] [cursor=pointer]:
+                    - generic [ref=e996]: View
+              - row "MB/260314/0002 CASUALWEAR-H3-SHIRTS YOUSTA Mar 11, 2036 Mar 14, 2026 ACTIVE -- View" [ref=e997]:
+                - cell "MB/260314/0002" [ref=e998]:
+                  - generic [ref=e1001] [cursor=pointer]:
+                    - img [ref=e1002]
+                    - paragraph [ref=e1003]: MB/260314/0002
+                - cell "CASUALWEAR-H3-SHIRTS" [ref=e1004]:
+                  - paragraph [ref=e1007]: CASUALWEAR-H3-SHIRTS
+                - cell "YOUSTA" [ref=e1008]:
+                  - paragraph [ref=e1010]: YOUSTA
+                - cell "Mar 11, 2036" [ref=e1011]:
+                  - paragraph [ref=e1013]: Mar 11, 2036
+                - cell "Mar 14, 2026" [ref=e1014]:
+                  - paragraph [ref=e1016]: Mar 14, 2026
+                - cell "ACTIVE" [ref=e1017]:
+                  - paragraph [ref=e1020] [cursor=pointer]: ACTIVE
+                - cell "--" [ref=e1021]:
+                  - paragraph [ref=e1023]: "--"
+                - cell "View" [ref=e1024]:
+                  - button "View" [ref=e1026] [cursor=pointer]:
+                    - generic [ref=e1027]: View
+              - row "MB/260314/0001 CASUALWEAR-H3-T-SHIRTS YOUSTA Mar 11, 2036 Mar 14, 2026 ACTIVE 1 View" [ref=e1028]:
+                - cell "MB/260314/0001" [ref=e1029]:
+                  - generic [ref=e1032] [cursor=pointer]:
+                    - img [ref=e1033]
+                    - paragraph [ref=e1034]: MB/260314/0001
+                - cell "CASUALWEAR-H3-T-SHIRTS" [ref=e1035]:
+                  - paragraph [ref=e1038]: CASUALWEAR-H3-T-SHIRTS
+                - cell "YOUSTA" [ref=e1039]:
+                  - paragraph [ref=e1041]: YOUSTA
+                - cell "Mar 11, 2036" [ref=e1042]:
+                  - paragraph [ref=e1044]: Mar 11, 2036
+                - cell "Mar 14, 2026" [ref=e1045]:
+                  - paragraph [ref=e1047]: Mar 14, 2026
+                - cell "ACTIVE" [ref=e1048]:
+                  - paragraph [ref=e1051] [cursor=pointer]: ACTIVE
+                - cell "1" [ref=e1052]:
+                  - paragraph [ref=e1054]: "1"
+                - cell "View" [ref=e1055]:
+                  - button "View" [ref=e1057] [cursor=pointer]:
+                    - generic [ref=e1058]: View
+```

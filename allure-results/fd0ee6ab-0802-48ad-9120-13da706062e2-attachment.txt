@@ -1,8 +1,0 @@
-📍 After IMPETUS vendor click: https://platform.impetusz0.de/workspace
-📍 After SUP1012 click: https://platform.impetusz0.de/workspace?view=suppliers
-📍 Navigated to ODM: https://platform.impetusz0.de/uvp/odm
-✅ Clicked Submitted Design tab
-🔍 Looking for first REWORK design...
-✅ Opened first REWORK design at row 2
-📍 Design detail URL: https://platform.impetusz0.de/uvp/odm/view-odm-design?moodboardId=MB/260226/0009&tab=1&designId=ODM/260324/0006&techPackFile=
-✅ Clicked Edit button

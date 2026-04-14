@@ -1,7 +1,0 @@
-📍 After cluster click: https://platform.impetusz0.de/workspace
-📍 Navigated to ODM: https://platform.impetusz0.de/uvp/odm
-✅ Clicked Submitted Design tab
-🔍 Looking for first PENDING design...
-✅ Opened first PENDING design at row 3
-📍 Design detail URL: https://platform.impetusz0.de/uvp/odm/view-odm-design?moodboardId=MB/260226/0009&tab=1&designId=ODM/260324/0005&techPackFile=
-✅ Clicked Approve button

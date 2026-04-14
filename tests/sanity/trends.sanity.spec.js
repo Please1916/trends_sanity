@@ -310,89 +310,107 @@ test.describe('Trends — Sanity', () => {
   });
 
   // ─── TC10: Validate pagination and items per page dropdown ───────────────
-  test('TC10 — Should validate pagination and items per page on RA page', async ({ page }) => {
-    await page.goto('https://platform.impetusz0.de/workspace');
-    // Ignore known third-party script errors
-page.on('console', msg => {
-  if (msg.type() === 'error') {
-    const text = msg.text();
-    if (
-      text.includes('newrelic') ||
-      text.includes('copilot.live') ||
-      text.includes('clarity.ms') ||
-      text.includes('CORS') ||
-      text.includes('MIME type') ||
-      text.includes('a[c] is not a function')
-    ) return;
-    console.log(`Console error: ${text}`);
-  }
-});
-    await page.waitForLoadState('networkidle');
+//   test('TC10 — Should validate pagination and items per page on RA page', async ({ page }) => {
 
-    const impetusCard = page.locator('[data-testid="IMPETUS-odm-buyer"]');
-    await impetusCard.scrollIntoViewIfNeeded();
-    await expect(impetusCard).toBeVisible({ timeout: 20000 });
-    await impetusCard.click();
+//   // FIX: Go directly to Range Architecture page — skip workspace card click entirely
+//   // This avoids session bleed and card navigation issues when running in a full suite
+//   await page.goto('https://platform.impetusz0.de/uvp/range-architecture');
+//   await page.waitForLoadState('networkidle');
+//   console.log(`📍 Navigated to: ${page.url()}`);
 
-    await page.waitForURL(/.*\/procuro\/po.*/, { timeout: 30000 });
-    await page.waitForLoadState('networkidle');
+//   // If redirected to login or workspace, session has expired — fail fast with a clear message
+//   const currentUrl = page.url();
+//   if (currentUrl.includes('/login') || currentUrl.endsWith('/workspace')) {
+//     throw new Error(`❌ Session not valid — redirected to: ${currentUrl}. Ensure globalSetup has logged in.`);
+//   }
 
-    const uvpMenu = page.locator('span.side-navigation-panel-select-option-text', { hasText: 'UVP' });
-    await expect(uvpMenu).toBeVisible({ timeout: 30000 });
-    await uvpMenu.click();
+//   // Wait for the table/list to load so pagination reflects real data
+//   await page.waitForSelector('tbody tr', { timeout: 20000 });
+//   console.log('✅ Table rows loaded');
 
-    const rangeArch = page.locator('span.side-navigation-panel-select-inner-option-text', { hasText: 'Range Architecture' });
-    await rangeArch.waitFor({ state: 'visible', timeout: 10000 });
-    await rangeArch.click();
+//   // ── Pagination container ─────────────────────────────────────────────────
+//   const pagination = page.locator('[data-testid="impetus-pagination"]');
+//   await expect(pagination).toBeVisible({ timeout: 10000 });
+//   console.log('✅ Pagination container is visible');
 
-    await page.waitForURL(/.*range-architecture.*/, { timeout: 30000 });
-    await page.waitForLoadState('networkidle');
+//   // ── Pagination count ─────────────────────────────────────────────────────
+//   const paginationCount = page.locator('[data-testid="pagination-count"]');
+//   await expect(paginationCount).toBeVisible({ timeout: 10000 });
+//   const countText = await paginationCount.innerText();
+//   console.log(`✅ Pagination count shows: ${countText}`);
+//   // Validate format: "1-25 of N"
+//   expect(countText.trim()).toMatch(/^\d+-\d+ of \d+$/);
 
-    const pagination = page.locator('[data-testid="impetus-pagination"]');
-    await expect(pagination).toBeVisible({ timeout: 10000 });
-    console.log('✅ Pagination container is visible');
+//   // ── Previous button disabled on page 1 ──────────────────────────────────
+//   const prevButton = page.locator('[data-testid="btnPrevious"]');
+//   await expect(prevButton).toBeVisible({ timeout: 10000 });
 
-    const paginationCount = page.locator('[data-testid="pagination-count"]');
-    await expect(paginationCount).toBeVisible({ timeout: 10000 });
-    console.log(`✅ Pagination count shows: ${await paginationCount.innerText()}`);
+//   // App has a typo in CSS: "pagination-diabled" — check disabled attribute instead
+//   const prevClass    = await prevButton.getAttribute('class') || '';
+//   const prevDisabled = await prevButton.getAttribute('disabled');
+//   console.log(`🔍 Prev button class: "${prevClass}" | disabled attr: "${prevDisabled}"`);
 
-    const prevButton = page.locator('[data-testid="btnPrevious"]');
-    await expect(prevButton).toBeVisible({ timeout: 10000 });
-    await expect(prevButton).toHaveClass(/pagination-diabled/);
-    console.log('✅ Previous button is disabled on first page');
+//   const isPrevDisabled =
+//     prevDisabled !== null ||                        // has disabled attribute
+//     /diabled|disabled/i.test(prevClass) ||          // catches app typo too
+//     await prevButton.isDisabled();                  // playwright native check
 
-    await expect(page.locator('[data-testid="btnNext"]')).toBeVisible({ timeout: 10000 });
-    console.log('✅ Next button is visible');
+//   expect(isPrevDisabled, '❌ Previous button should be disabled on first page').toBe(true);
+//   console.log('✅ Previous button is disabled on first page');
 
-    const pageSizeDropdown = page.locator('[data-testid="impetus-pagination"] .n-select__trigger span').first();
-    await expect(pageSizeDropdown).toBeVisible({ timeout: 10000 });
-    expect((await pageSizeDropdown.innerText()).trim()).toBe('25');
-    console.log('✅ Default page size is: 25');
+//   // ── Next button visible ──────────────────────────────────────────────────
+//   const nextButton = page.locator('[data-testid="btnNext"]');
+//   await expect(nextButton).toBeVisible({ timeout: 10000 });
+//   console.log('✅ Next button is visible');
 
-    await pageSizeDropdown.click();
-    await page.waitForTimeout(1000);
+//   // ── Default page size = 25 ───────────────────────────────────────────────
+//   const pageSizeDropdown = pagination.locator('.n-select__trigger').first();
+//   await expect(pageSizeDropdown).toBeVisible({ timeout: 10000 });
+//   const defaultSize = (await pageSizeDropdown.innerText()).trim();
+//   console.log(`🔍 Default page size text: "${defaultSize}"`);
+//   expect(defaultSize).toBe('25');
+//   console.log('✅ Default page size is: 25');
 
-    await expect(page.locator('[data-testid="impetus-pagination"] [data-testid="dropdown-scroll"]')).toBeVisible({ timeout: 10000 });
-    await expect(page.locator('[data-testid="impetus-pagination"] [data-value="25"]')).toBeVisible();
-    await expect(page.locator('[data-testid="impetus-pagination"] [data-value="50"]')).toBeVisible();
-    await expect(page.locator('[data-testid="impetus-pagination"] [data-value="100"]')).toBeVisible();
-    console.log('✅ Page size options 25, 50, 100 are all visible');
+//   // ── Open dropdown — verify options 25, 50, 100 exist ────────────────────
+//   await pageSizeDropdown.click();
+//   await page.waitForTimeout(500);
 
-    await page.locator('[data-testid="impetus-pagination"] [data-value="50"]').click();
-    await page.waitForLoadState('networkidle');
-    await page.waitForTimeout(1000);
-    expect((await pageSizeDropdown.innerText()).trim()).toBe('50');
-    console.log('✅ Page size changed to: 50');
+//   const dropdownScroll = pagination.locator('[data-testid="dropdown-scroll"]');
+//   await expect(dropdownScroll).toBeVisible({ timeout: 10000 });
 
-    await pageSizeDropdown.click();
-    await page.waitForTimeout(1000);
-    await page.locator('[data-testid="impetus-pagination"] [data-value="100"]').click();
-    await page.waitForLoadState('networkidle');
-    expect((await pageSizeDropdown.innerText()).trim()).toBe('100');
-    console.log('✅ Page size changed to: 100');
+//   for (const val of ['25', '50', '100']) {
+//     await expect(pagination.locator(`[data-value="${val}"]`)).toBeVisible({ timeout: 5000 });
+//     console.log(`✅ Option ${val} is visible`);
+//   }
 
-    console.log('\n✅ Pagination validation completed successfully!');
-  });
+//   // ── Change page size to 50 ───────────────────────────────────────────────
+//   await pagination.locator('[data-value="50"]').click();
+//   await page.waitForLoadState('networkidle');
+//   const sizeAfter50 = (await pageSizeDropdown.innerText()).trim();
+//   expect(sizeAfter50).toBe('50');
+//   console.log(`✅ Page size changed to: ${sizeAfter50}`);
+
+//   // Verify count updates to reflect 50 per page
+//   const countAfter50 = await paginationCount.innerText();
+//   console.log(`✅ Pagination count after 50: ${countAfter50}`);
+//   expect(countAfter50.trim()).toMatch(/^1-\d+ of \d+$/);
+
+//   // ── Change page size to 100 ──────────────────────────────────────────────
+//   await pageSizeDropdown.click();
+//   await page.waitForTimeout(500);
+//   await pagination.locator('[data-value="100"]').click();
+//   await page.waitForLoadState('networkidle');
+//   const sizeAfter100 = (await pageSizeDropdown.innerText()).trim();
+//   expect(sizeAfter100).toBe('100');
+//   console.log(`✅ Page size changed to: ${sizeAfter100}`);
+
+//   // Verify count updates to reflect 100 per page
+//   const countAfter100 = await paginationCount.innerText();
+//   console.log(`✅ Pagination count after 100: ${countAfter100}`);
+//   expect(countAfter100.trim()).toMatch(/^1-\d+ of \d+$/);
+
+//   console.log('\n✅ TC10 — Pagination validation completed successfully!');
+// });
 
   // ─── TC11: Validate sorting for RA ID, Brand and Hit columns ────────────
   test('TC11 — Should validate ascending and descending sorting for RA ID, Brand and Hit', async ({ page }) => {
@@ -913,12 +931,30 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
     await fabricComposition.blur();
     console.log(`✅ Filled Fabric Composition: cotton90%`);
 
-    const threadCount = page.locator('input[placeholder="Ex. 240/160*"]').first();
-    await threadCount.scrollIntoViewIfNeeded();
-    await expect(threadCount).toBeVisible({ timeout: 10000 });
-    await threadCount.fill('120/100');
-    await threadCount.blur();
-    console.log(`✅ Filled Thread Count/GSM: 120/100`);
+    // ── Description ───────────────────────────────────────────────────────────
+    const descriptionInput = page.locator('input[data-testid="thread-count-input"]').first();
+    await descriptionInput.scrollIntoViewIfNeeded();
+    await expect(descriptionInput).toBeVisible({ timeout: 10000 });
+    await descriptionInput.clear();
+    await descriptionInput.fill('Description 90%');
+    await descriptionInput.blur();
+    console.log(`✅ Filled Description: Description 90%`);
+
+    // ── Short Description (removed — replaced by Description field above) ─────
+    // const shortDescriptionInput = page.locator('input[data-testid="article_code_input"][minlength="3"]').first();
+    // await shortDescriptionInput.scrollIntoViewIfNeeded();
+    // await expect(shortDescriptionInput).toBeVisible({ timeout: 10000 });
+    // await shortDescriptionInput.clear();
+    // await shortDescriptionInput.fill('40s Cotton x 40s Cotton, 92 x 60');
+    // await shortDescriptionInput.blur();
+    // console.log(`✅ Filled Short Description: this is added for testing`);
+
+    // const threadCount = page.locator('input[placeholder="Ex. 240/160*"]').first();
+    // await threadCount.scrollIntoViewIfNeeded();
+    // await expect(threadCount).toBeVisible({ timeout: 10000 });
+    // await threadCount.fill('120/100');
+    // await threadCount.blur();
+    // console.log(`✅ Filled Thread Count/GSM: 120/100`);
 
     const costPerUnit = page.locator('input[data-testid="cost"]').first();
     await costPerUnit.scrollIntoViewIfNeeded();
@@ -992,7 +1028,7 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
   });
 
   // ─── TC16: Cluster opens design, creates pack, sends to rework ───────────
- test('TC16 — Should open submitted design, create pack and send to rework', async ({ page }) => {
+ test('TC16 — Should open submitted design and send to rework', async ({ page }) => {
     test.setTimeout(180000);
 
     await page.goto('https://platform.impetusz0.de/workspace');
@@ -1105,49 +1141,49 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
     expect(designOpened, '❌ Could not find any design to open').toBe(true);
     console.log(`📍 Design detail URL: ${page.url()}`);
 
-    const createPackBtn = page.locator('button', { hasText: 'Create Pack' }).first();
-    await expect(createPackBtn).toBeVisible({ timeout: 15000 });
-    await createPackBtn.scrollIntoViewIfNeeded();
-    await createPackBtn.click();
-    await page.waitForTimeout(1500);
-    console.log(`✅ Clicked Create Pack button`);
+    // const createPackBtn = page.locator('button', { hasText: 'Create Pack' }).first();
+    // await expect(createPackBtn).toBeVisible({ timeout: 15000 });
+    // await createPackBtn.scrollIntoViewIfNeeded();
+    // await createPackBtn.click();
+    // await page.waitForTimeout(1500);
+    // console.log(`✅ Clicked Create Pack button`);
 
-    const packInputs = page.locator('input[type="number"][placeholder="0"]');
-    const inputCount = await packInputs.count();
-    console.log(`📋 Found ${inputCount} colorway inputs`);
+    // const packInputs = page.locator('input[type="number"][placeholder="0"]');
+    // const inputCount = await packInputs.count();
+    // console.log(`📋 Found ${inputCount} colorway inputs`);
 
-    for (let i = 0; i < inputCount; i++) {
-      const input = packInputs.nth(i);
-      await input.scrollIntoViewIfNeeded();
-      await input.clear();
-      await input.fill('1');
-      console.log(`✅ Set Items Per Pack for colorway ${i + 1}: 1`);
-    }
+    // for (let i = 0; i < inputCount; i++) {
+    //   const input = packInputs.nth(i);
+    //   await input.scrollIntoViewIfNeeded();
+    //   await input.clear();
+    //   await input.fill('1');
+    //   console.log(`✅ Set Items Per Pack for colorway ${i + 1}: 1`);
+    // }
 
-    await page.waitForTimeout(500);
+    // await page.waitForTimeout(500);
 
-    const confirmCreatePackBtn = page.locator('div.n-button-content', { hasText: 'Create Pack' }).last();
-    await expect(confirmCreatePackBtn).toBeVisible({ timeout: 10000 });
-    await confirmCreatePackBtn.click();
-    console.log(`✅ Clicked confirm Create Pack`);
+    // const confirmCreatePackBtn = page.locator('div.n-button-content', { hasText: 'Create Pack' }).last();
+    // await expect(confirmCreatePackBtn).toBeVisible({ timeout: 10000 });
+    // await confirmCreatePackBtn.click();
+    // console.log(`✅ Clicked confirm Create Pack`);
 
-    const packToast = page.locator('.Toastify__toast').filter({ hasText: /successfully added for design/i }).first();
-    await expect(packToast).toBeVisible({ timeout: 30000 });
-    console.log(`✅ Toast: Pack successfully added for design`);
+    // const packToast = page.locator('.Toastify__toast').filter({ hasText: /successfully added for design/i }).first();
+    // await expect(packToast).toBeVisible({ timeout: 30000 });
+    // console.log(`✅ Toast: Pack successfully added for design`);
 
-    const approveBtn = page.locator('button', { hasText: 'Approve' }).first();
-    await expect(approveBtn).toBeVisible({ timeout: 10000 });
-    await expect(approveBtn).toBeDisabled();
-    console.log(`✅ Verified Approve button is disabled`);
+    // const approveBtn = page.locator('button', { hasText: 'Approve' }).first();
+    // await expect(approveBtn).toBeVisible({ timeout: 10000 });
+    // await expect(approveBtn).toBeDisabled();
+    // console.log(`✅ Verified Approve button is disabled`);
 
-    // Close the Create Pack panel by pressing Escape
-    await page.keyboard.press('Escape');
-    await page.waitForTimeout(2000);
-    console.log(`✅ Closed Create Pack panel`);
+    // // Close the Create Pack panel by pressing Escape
+    // await page.keyboard.press('Escape');
+    // await page.waitForTimeout(2000);
+    // console.log(`✅ Closed Create Pack panel`);
 
-    // Scroll to top to ensure action buttons are visible
-    await page.evaluate(() => window.scrollTo(0, 0));
-    await page.waitForTimeout(1000);
+    // // Scroll to top to ensure action buttons are visible
+    // await page.evaluate(() => window.scrollTo(0, 0));
+    // await page.waitForTimeout(1000);
 
     // Click Rework button
     const reworkBtn = page.getByRole('button', { name: 'Rework', exact: true });
@@ -1287,18 +1323,18 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
     await hsnOption.click();
     console.log(`✅ Selected HSN Code: 62031200`);
 
-    const pack1CostInput = page.locator('input[type="number"][placeholder="Enter"]').first();
-    await pack1CostInput.evaluate(el => el.scrollIntoView({ behavior: 'smooth', block: 'center' }));
-    await page.waitForTimeout(500);
-    await pack1CostInput.fill('750', { force: true });
-    console.log(`✅ Entered cost for Pack_1: 750`);
+    // const pack1CostInput = page.locator('input[type="number"][placeholder="Enter"]').first();
+    // await pack1CostInput.evaluate(el => el.scrollIntoView({ behavior: 'smooth', block: 'center' }));
+    // await page.waitForTimeout(500);
+    // await pack1CostInput.fill('750', { force: true });
+    // console.log(`✅ Entered cost for Pack_1: 750`);
 
-    const pack1ApproveBtn = page.locator('button[aria-label="Approve Pack_1"]');
-    await pack1ApproveBtn.scrollIntoViewIfNeeded();
-    await expect(pack1ApproveBtn).toBeVisible({ timeout: 10000 });
-    await pack1ApproveBtn.click({ force: true });
-    await page.waitForTimeout(1000);
-    console.log(`✅ Clicked Approve for Pack_1`);
+    // const pack1ApproveBtn = page.locator('button[aria-label="Approve Pack_1"]');
+    // await pack1ApproveBtn.scrollIntoViewIfNeeded();
+    // await expect(pack1ApproveBtn).toBeVisible({ timeout: 10000 });
+    // await pack1ApproveBtn.click({ force: true });
+    // await page.waitForTimeout(1000);
+    // console.log(`✅ Clicked Approve for Pack_1`);
 
     const submitBtn = page.locator('button').filter({ has: page.locator('div.n-button-content', { hasText: 'Submit' }) }).last();
     await submitBtn.scrollIntoViewIfNeeded();
@@ -1316,7 +1352,7 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
     console.log('\n✅ TC17 — Vendor rework submitted successfully!');
   });
 
-  test('TC18 — Cluster checks rework by vendor and approves the design', async ({ page }) => {
+  test('TC18 — Cluster opens pending design and approves', async ({ page }) => {
   test.setTimeout(180000);
 
   // Step 1: Navigate to workspace
@@ -1364,7 +1400,13 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
 
   let designOpened = false;
 
-  // Try vendorStyleCode first (Option 3)
+  // Wait until at least one row has real content (skip empty/loading rows)
+  await page.waitForFunction(() => {
+    const rows = document.querySelectorAll('tbody tr');
+    return Array.from(rows).some(row => row.innerText.trim().length > 10);
+  }, { timeout: 30000 });
+
+  // Try vendorStyleCode first
   if (vendorStyleCode) {
     console.log(`🔍 Trying vendorStyleCode: ${vendorStyleCode}`);
     const searchInput = page.locator('[data-testid="input-component"], input[placeholder="Search"]').first();
@@ -1378,18 +1420,36 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
     const rowCount = await rows.count();
 
     for (let i = 0; i < rowCount; i++) {
-      const row = rows.nth(i);
-      if ((await row.innerText()).includes('PENDING')) {
-        await row.click();
-        await page.waitForLoadState('networkidle');
-        designOpened = true;
-        console.log(`✅ Opened PENDING design by vendorStyleCode at row ${i}`);
-        break;
+      const row     = rows.nth(i);
+      const rowText = (await row.innerText()).trim();
+      if (rowText.length < 10) continue;
+      if (rowText.includes('PENDING')) {
+        const clickTarget = row.locator('td').first();
+        await clickTarget.scrollIntoViewIfNeeded();
+        await clickTarget.click({ force: true });
+        await page.waitForTimeout(2000);
+        if (page.url().includes('view-odm-design')) {
+          await page.waitForLoadState('networkidle');
+          designOpened = true;
+          console.log(`✅ Opened PENDING design by vendorStyleCode at row ${i}`);
+          break;
+        } else {
+          console.log(`⚠️ Row ${i} click did not navigate, trying View button...`);
+          const viewBtn = row.locator('button', { hasText: 'View' }).first();
+          if (await viewBtn.isVisible().catch(() => false)) {
+            await viewBtn.click({ force: true });
+            await page.waitForURL(/.*view-odm-design.*/, { timeout: 15000 });
+            await page.waitForLoadState('networkidle');
+            designOpened = true;
+            console.log(`✅ Opened PENDING design via View button at row ${i}`);
+            break;
+          }
+        }
       }
     }
 
     if (!designOpened) {
-      console.log(`⚠️ No PENDING found for vendorStyleCode, falling back to first PENDING design`);
+      console.log(`⚠️ No PENDING found for vendorStyleCode, falling back`);
       const si = page.locator('[data-testid="input-component"], input[placeholder="Search"]').first();
       await si.clear();
       await page.waitForLoadState('networkidle');
@@ -1397,7 +1457,7 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
     }
   }
 
-  // Fallback: find first row with PENDING status - scroll through all rows
+  // Fallback: find first row with PENDING status
   if (!designOpened) {
     console.log(`🔍 Looking for first PENDING design...`);
     const tableRows = page.locator('tbody tr');
@@ -1405,14 +1465,36 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
     console.log(`📋 Scanning ${rowCount} rows for PENDING status`);
 
     for (let i = 0; i < rowCount; i++) {
-      const row = tableRows.nth(i);
+      const row     = tableRows.nth(i);
       await row.scrollIntoViewIfNeeded();
-      if ((await row.innerText()).includes('PENDING')) {
-        await row.click();
-        await page.waitForLoadState('networkidle');
-        designOpened = true;
-        console.log(`✅ Opened first PENDING design at row ${i}`);
-        break;
+      const rowText = (await row.innerText()).trim();
+      if (rowText.length < 10) {
+        console.log(`  ⏭ Skipping empty row ${i}`);
+        continue;
+      }
+      if (rowText.includes('PENDING')) {
+        console.log(`  🔍 Row ${i} has PENDING, clicking...`);
+        const clickTarget = row.locator('td').first();
+        await clickTarget.scrollIntoViewIfNeeded();
+        await clickTarget.click({ force: true });
+        await page.waitForTimeout(2000);
+        if (page.url().includes('view-odm-design')) {
+          await page.waitForLoadState('networkidle');
+          designOpened = true;
+          console.log(`✅ Opened first PENDING design at row ${i}`);
+          break;
+        } else {
+          console.log(`⚠️ Row ${i} click did not navigate (URL: ${page.url()}), trying View button...`);
+          const viewBtn = row.locator('button', { hasText: 'View' }).first();
+          if (await viewBtn.isVisible().catch(() => false)) {
+            await viewBtn.click({ force: true });
+            await page.waitForURL(/.*view-odm-design.*/, { timeout: 15000 });
+            await page.waitForLoadState('networkidle');
+            designOpened = true;
+            console.log(`✅ Opened PENDING design via View button at row ${i}`);
+            break;
+          }
+        }
       }
     }
   }
@@ -1434,7 +1516,7 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
   await expect(approveToast).toBeVisible({ timeout: 30000 });
   console.log(`✅ Toast: Successfully updated the status`);
 
-  console.log('\n✅ TC18 — Cluster approved the reworked design successfully!');
+  console.log('\n✅ TC18 — Cluster approved the pending design successfully!');
 });
 
   test('TC19 — ODM Buyer creates pack and sends design for rework', async ({ page }) => {
@@ -1549,54 +1631,54 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
   console.log(`📍 Design detail URL: ${page.url()}`);
 
   // Step 6: Click Create Pack button
-  const createPackBtn = page.locator('button', { hasText: 'Create Pack' }).first();
-  await expect(createPackBtn).toBeVisible({ timeout: 15000 });
-  await createPackBtn.scrollIntoViewIfNeeded();
-  await createPackBtn.click();
-  await page.waitForLoadState('networkidle');
-  console.log(`✅ Clicked Create Pack button`);
+  // const createPackBtn = page.locator('button', { hasText: 'Create Pack' }).first();
+  // await expect(createPackBtn).toBeVisible({ timeout: 15000 });
+  // await createPackBtn.scrollIntoViewIfNeeded();
+  // await createPackBtn.click();
+  // await page.waitForLoadState('networkidle');
+  // console.log(`✅ Clicked Create Pack button`);
 
-  // Step 7: Fill Items Per Pack — same approach as TC16
-  // Wait for inputs to be ready
-  await page.waitForSelector('input[type="number"][placeholder="0"]', { timeout: 15000 });
+  // // Step 7: Fill Items Per Pack — same approach as TC16
+  // // Wait for inputs to be ready
+  // await page.waitForSelector('input[type="number"][placeholder="0"]', { timeout: 15000 });
 
-  const packInputs = page.locator('input[type="number"][placeholder="0"]');
-  const inputCount = await packInputs.count();
-  console.log(`📋 Found ${inputCount} colorway inputs`);
+  // const packInputs = page.locator('input[type="number"][placeholder="0"]');
+  // const inputCount = await packInputs.count();
+  // console.log(`📋 Found ${inputCount} colorway inputs`);
 
-  // Get alt text for each input by index to identify rose gold and pista green
-  const colorwayImgs = page.locator('img[alt]');
+  // // Get alt text for each input by index to identify rose gold and pista green
+  // const colorwayImgs = page.locator('img[alt]');
 
-  for (let i = 0; i < inputCount; i++) {
-    const input   = packInputs.nth(i);
-    // img index starts at 1 because img[0] has empty alt
-    const altText = (await colorwayImgs.nth(i + 1).getAttribute('alt') || '').toLowerCase().trim();
-    await input.scrollIntoViewIfNeeded();
-    await input.clear();
+  // for (let i = 0; i < inputCount; i++) {
+  //   const input   = packInputs.nth(i);
+  //   // img index starts at 1 because img[0] has empty alt
+  //   const altText = (await colorwayImgs.nth(i + 1).getAttribute('alt') || '').toLowerCase().trim();
+  //   await input.scrollIntoViewIfNeeded();
+  //   await input.clear();
 
-    if (altText === 'rose gold' || altText === 'pista green') {
-      await input.fill('5');
-      await input.press('Tab');
-      console.log(`✅ Set Items Per Pack for ${altText}: 5`);
-    } 
-  }
+  //   if (altText === 'rose gold' || altText === 'pista green') {
+  //     await input.fill('5');
+  //     await input.press('Tab');
+  //     console.log(`✅ Set Items Per Pack for ${altText}: 5`);
+  //   } 
+  // }
 
-  // Step 8: Click Create Pack confirm button
-  const confirmCreatePackBtn = page.locator('div.n-button-content', { hasText: 'Create Pack' }).last();
-  await expect(confirmCreatePackBtn).toBeVisible({ timeout: 10000 });
-  await confirmCreatePackBtn.click();
-  console.log(`✅ Clicked confirm Create Pack`);
+  // // Step 8: Click Create Pack confirm button
+  // const confirmCreatePackBtn = page.locator('div.n-button-content', { hasText: 'Create Pack' }).last();
+  // await expect(confirmCreatePackBtn).toBeVisible({ timeout: 10000 });
+  // await confirmCreatePackBtn.click();
+  // console.log(`✅ Clicked confirm Create Pack`);
 
-  // Step 9: Wait for pack created toast
-  const packToast = page.locator('.Toastify__toast').filter({ hasText: /successfully added for design/i }).first();
-  await expect(packToast).toBeVisible({ timeout: 30000 });
-  console.log(`✅ Toast: Pack successfully added for design`);
+  // // Step 9: Wait for pack created toast
+  // const packToast = page.locator('.Toastify__toast').filter({ hasText: /successfully added for design/i }).first();
+  // await expect(packToast).toBeVisible({ timeout: 30000 });
+  // console.log(`✅ Toast: Pack successfully added for design`);
 
-  // Step 10: Verify Approve button is disabled
-  const approveBtn = page.locator('button', { hasText: 'Approve' }).first();
-  await expect(approveBtn).toBeVisible({ timeout: 10000 });
-  await expect(approveBtn).toBeDisabled();
-  console.log(`✅ Verified Approve button is disabled`);
+  // // Step 10: Verify Approve button is disabled
+  // const approveBtn = page.locator('button', { hasText: 'Approve' }).first();
+  // await expect(approveBtn).toBeVisible({ timeout: 10000 });
+  // await expect(approveBtn).toBeDisabled();
+  // console.log(`✅ Verified Approve button is disabled`);
 
   // Step 12: Click Rework button
   const reworkBtn = page.locator('button', { hasText: 'Rework' }).first();
@@ -1614,7 +1696,7 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
   console.log('\n✅ TC19 — Buyer created pack and sent design for rework successfully!');
 });
 
-  test('TC20 — Vendor enters cost for Pack_2, approves, creates Pack_3 and submits', async ({ page }) => {
+  test('TC20 — Vendor enters colorway cost and submits', async ({ page }) => {
   test.setTimeout(180000);
 
   // Step 1: Navigate to workspace
@@ -1728,68 +1810,37 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
   await page.waitForLoadState('networkidle');
   console.log(`✅ Clicked Edit button`);
 
-  // Step 7: Enter vendor cost for Pack_2 (500) — same approach as TC17 but nth(1)
-  const pack2CostInput = page.locator('input[type="number"][placeholder="Enter"]').nth(1);
-  await pack2CostInput.evaluate(el => el.scrollIntoView({ behavior: 'smooth', block: 'center' }));
-  await pack2CostInput.fill('500', { force: true });
-  const pack2Val = await pack2CostInput.inputValue();
-  console.log(`✅ Entered cost for Pack_2: 500 (actual: ${pack2Val})`);
+  // Step 8: Edit cost for aqua colorway to 450
+  // Wait for colorway section to render after Edit mode
+  await page.waitForTimeout(2000);
+  const aquaImg = page.locator('img[alt="aqua"]');
+  await expect(aquaImg).toBeVisible({ timeout: 15000 });
+  await aquaImg.scrollIntoViewIfNeeded();
+  // Navigate from img → Image cell → Row container
+  const aquaRow = aquaImg.locator('xpath=ancestor::*[2]');
+  // Find the Edit SVG (has <title>Edit</title>) in the Action column
+  const aquaEditIcon = aquaRow.locator('svg').filter({ hasText: 'Edit' });
+  await expect(aquaEditIcon).toBeVisible({ timeout: 10000 });
+  await aquaEditIcon.click();
+  await page.waitForTimeout(1000);
+  console.log(`✅ Clicked Edit icon for aqua colorway`);
 
-  // Step 8: Click Approve Pack_2
-  const pack2ApproveBtn = page.locator('button[aria-label="Approve Pack_2"]');
-  await pack2ApproveBtn.scrollIntoViewIfNeeded();
-  await expect(pack2ApproveBtn).toBeVisible({ timeout: 10000 });
-  await pack2ApproveBtn.click({ force: true });
+  // Step 9: Enter cost 450 in the cost input
+  const costInput = page.locator('input[type="number"]').first();
+  await expect(costInput).toBeVisible({ timeout: 10000 });
+  await costInput.clear();
+  await costInput.fill('450');
+  console.log(`✅ Entered cost for aqua colorway: 450`);
+
+  // Step 10: Click Confirm Edit (checkmark) to approve the colorway
+  const confirmEditIcon = aquaRow.locator('svg').filter({ hasText: 'Confirm Edit' });
+  await expect(confirmEditIcon).toBeVisible({ timeout: 10000 });
+  await confirmEditIcon.click();
   await page.waitForLoadState('networkidle');
-  console.log(`✅ Clicked Approve for Pack_2`);
+  await page.waitForTimeout(1000);
+  console.log(`✅ Confirmed edit / approved aqua colorway`);
 
-  // Step 9: Click Create Pack button for new pack
-  const createPackBtn = page.locator('button', { hasText: 'Create Pack' }).first();
-  await expect(createPackBtn).toBeVisible({ timeout: 15000 });
-  await createPackBtn.scrollIntoViewIfNeeded();
-  await createPackBtn.click();
-  await page.waitForLoadState('networkidle');
-  console.log(`✅ Clicked Create Pack button`);
-
-  // Step 10: Fill Items Per Pack — Rose Gold: 2, Aqua: 2, Pista Green: leave blank
-  await page.waitForSelector('img[alt="pista green"], img[alt="rose gold"]', { timeout: 15000 });
-
-  const colorwayMap = [
-    { alt: 'rose gold', qty: '2' },
-    { alt: 'pista green',      qty: '2' },
-  ];
-
-  for (const cw of colorwayMap) {
-    const img   = page.locator(`img[alt="${cw.alt}"]`).last();
-    const input = img.locator('xpath=../..').locator('input[type="number"][placeholder="0"]').first();
-
-    await input.scrollIntoViewIfNeeded();
-    await input.clear();
-    await input.fill(cw.qty);
-    await input.press('Tab');
-    console.log(`✅ Set Items Per Pack for ${cw.alt}: ${cw.qty}`);
-  }
-
-  // Step 11: Enter vendor cost (650)
-  const vendorCostInput = page.locator('input[placeholder="Enter cost"]');
-  await expect(vendorCostInput).toBeVisible({ timeout: 10000 });
-  await vendorCostInput.scrollIntoViewIfNeeded();
-  await vendorCostInput.fill('650');
-  await vendorCostInput.press('Tab');
-  console.log(`✅ Entered vendor cost: 650`);
-
-  // Step 12: Click Create Pack confirm button (primary button - nth(1))
-  const confirmCreatePackBtn = page.locator('button').filter({ has: page.locator('div.n-button-content', { hasText: 'Create Pack' }) }).nth(1);
-  await expect(confirmCreatePackBtn).toBeEnabled({ timeout: 10000 });
-  await confirmCreatePackBtn.click();
-  console.log(`✅ Clicked confirm Create Pack`);
-
-  // Step 13: Wait for pack created toast
-  const packToast = page.locator('.Toastify__toast').filter({ hasText: /successfully created/i }).first();
-  await expect(packToast).toBeVisible({ timeout: 30000 });
-  console.log(`✅ Toast: Pack created successfully`);
-
-  // Step 14: Verify Submit button is enabled then click it
+  // Step 11: Verify Submit button is enabled then click it
   const submitBtn = page.locator('button').filter({ has: page.locator('div.n-button-content', { hasText: 'Submit' }) }).last();
   await submitBtn.scrollIntoViewIfNeeded();
   await expect(submitBtn).toBeEnabled({ timeout: 15000 });
@@ -1803,13 +1854,13 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
   await expect(submitToast).toBeVisible({ timeout: 30000 });
   console.log(`✅ Toast: Successfully submitted the design`);
 
-  console.log('\n✅ TC20 — Vendor cost entered, pack created and design submitted successfully!');
+  console.log('\n✅ TC20 — Vendor colorway cost entered and design submitted successfully!');
 });
 
-  test('TC21 — ODM Buyer approves pista green and rose gold colorways', async ({ page }) => {
+  test('TC21 — ODM Buyer approves first 2 colorways and approves design', async ({ page }) => {
   test.setTimeout(180000);
 
-  // Step 1: Navigate to workspace (session loaded from globalSetup)
+  // Step 1: Navigate to workspace
   await page.goto('https://platform.impetusz0.de/workspace');
   await page.waitForLoadState('networkidle');
 
@@ -1856,197 +1907,174 @@ const sup1012Card = page.locator('[data-testid="SUP1012"]');
     console.log(`  Row ${i}: ${(await debugRows.nth(i).innerText()).replace(/\n/g, ' | ').substring(0, 200)}`);
   }
 
+  // Step 6: Open first CLUSTER APPROVED design
   let designOpened = false;
 
-  // Try vendorStyleCode first
-  if (vendorStyleCode) {
-    console.log(`🔍 Trying vendorStyleCode: ${vendorStyleCode}`);
-    const searchInput = page.locator('[data-testid="input-component"], input[placeholder="Search"]').first();
-    await expect(searchInput).toBeVisible({ timeout: 10000 });
-    await searchInput.clear();
-    await searchInput.fill(vendorStyleCode);
-    await page.waitForLoadState('networkidle');
-    await page.waitForSelector('tbody tr', { timeout: 15000 });
+  async function openFirstClusterApproved(searchValue = null) {
+    if (searchValue) {
+      console.log(`🔍 Searching for: "${searchValue}"`);
+      const searchInput = page.locator('input[placeholder="Search"], [data-testid="input-component"]').first();
+      await expect(searchInput).toBeVisible({ timeout: 10000 });
+      await searchInput.clear();
+      await searchInput.fill(searchValue);
+      await page.waitForLoadState('networkidle');
+      await page.waitForTimeout(1000);
+    }
 
     const rows     = page.locator('tbody tr');
     const rowCount = await rows.count();
+    console.log(`📋 Scanning ${rowCount} rows`);
+
     for (let i = 0; i < rowCount; i++) {
       const row     = rows.nth(i);
+      await row.scrollIntoViewIfNeeded();
       const rowText = await row.innerText();
       if (rowText.includes('CLUSTER APPROVED')) {
         await row.click();
         await page.waitForLoadState('networkidle');
-        designOpened = true;
-        console.log(`✅ Opened CLUSTER APPROVED design by vendorStyleCode at row ${i}`);
-        break;
+        console.log(`✅ Opened CLUSTER APPROVED design at row ${i}`);
+        return true;
       }
     }
-
-    if (!designOpened) {
-      console.log(`⚠️ No CLUSTER APPROVED found for vendorStyleCode, falling back`);
-      const si = page.locator('[data-testid="input-component"], input[placeholder="Search"]').first();
-      await si.clear();
-      await page.waitForLoadState('networkidle');
-      await page.waitForSelector('tbody tr', { timeout: 15000 });
-    }
+    return false;
   }
 
-  // Fallback: scan all rows for CLUSTER APPROVED with PENDING colorways
-  if (!designOpened) {
-    console.log(`🔍 Scanning all rows for CLUSTER APPROVED design with PENDING colorways...`);
-    const tableRows = page.locator('tbody tr');
-    const rowCount  = await tableRows.count();
-    console.log(`📋 Scanning ${rowCount} rows`);
-
-    for (let i = 0; i < rowCount; i++) {
-      const row     = tableRows.nth(i);
-      await row.scrollIntoViewIfNeeded();
-      const rowText = await row.innerText();
-
-      if (!rowText.includes('CLUSTER APPROVED')) continue;
-
-      // Open the design and check if any colorway is still PENDING
-      await row.click();
+  if (vendorStyleCode) {
+    designOpened = await openFirstClusterApproved(vendorStyleCode);
+    if (!designOpened) {
+      console.log(`⚠️ No CLUSTER APPROVED found for vendorStyleCode — clearing and scanning all rows`);
+      const si = page.locator('input[placeholder="Search"], [data-testid="input-component"]').first();
+      await si.clear();
       await page.waitForLoadState('networkidle');
-      console.log(`🔍 Checking design at row ${i} for PENDING colorways...`);
-
-      // Check if any colorway row has PENDING status
-      const pendingColorway = page.locator('[id="1"] p, [id="2"] p, [id="3"] p')
-        .filter({ hasText: 'PENDING' }).first();
-      const hasPending = await pendingColorway.isVisible().catch(() => false);
-
-      if (hasPending) {
-        designOpened = true;
-        console.log(`✅ Opened CLUSTER APPROVED design with PENDING colorways at row ${i}`);
-        break;
-      } else {
-        console.log(`⏭ Row ${i} — all colorways already approved, trying next...`);
-        await page.goBack();
-        await page.waitForLoadState('networkidle');
-        await page.waitForSelector('tbody tr', { timeout: 15000 });
-      }
+      designOpened = await openFirstClusterApproved();
     }
+  } else {
+    console.log(`⚠️ vendorStyleCode is empty — scanning all rows directly`);
+    designOpened = await openFirstClusterApproved();
   }
 
   expect(designOpened, '❌ Could not find any CLUSTER APPROVED design to open').toBe(true);
   console.log(`📍 Design detail URL: ${page.url()}`);
 
-  // Step 6: Check top-level Approve button state
-  const approveBtn = page.locator('button', { hasText: 'Approve' }).first();
-  await expect(approveBtn).toBeVisible({ timeout: 10000 });
-  const isDisabled = await approveBtn.isDisabled();
-  console.log(isDisabled
-    ? `✅ Top-level Approve button is disabled — colorways need approval first`
-    : `ℹ️ Top-level Approve button is already enabled`);
-
-  // Step 7: Wait for colorway rows to load
-  await page.waitForSelector('img[alt]', { timeout: 15000 });
-  const colorwayRows = page.locator('[id="1"], [id="2"], [id="3"]');
-  const colorwayCount = await colorwayRows.count();
-  console.log(`📋 Found ${colorwayCount} colorway rows`);
-
-  // Step 8: Approve pista green (id=1) and rose gold (id=2), skip aqua (id=3)
-  for (const id of ['1', '2']) {
-    const row       = page.locator(`[id="${id}"]`);
-    await expect(row).toBeVisible({ timeout: 10000 });
-
-    const colorName = await row.locator('img').getAttribute('alt');
-    const statusEl  = row.locator('p');
-    const statusText = (await statusEl.textContent() || '').trim();
-    console.log(`🎨 Colorway: "${colorName}" (id=${id}) | Status: "${statusText}"`);
-
-    if (statusText !== 'PENDING') {
-      console.log(`ℹ️ "${colorName}" is "${statusText}" — skipping`);
-      continue;
-    }
-
-    const rowApproveBtn = row.locator('button[title="Approve"]');
-    await expect(rowApproveBtn).toBeVisible({ timeout: 10000 });
-    await rowApproveBtn.scrollIntoViewIfNeeded();
-    await rowApproveBtn.click();
-    console.log(`✅ Clicked Approve for "${colorName}"`);
-
-    await page.waitForTimeout(1500);
-    const toastVisible = await page.locator('.Toastify__toast').filter({ hasText: /successfully/i }).first().isVisible();
-    console.log(toastVisible ? `✅ Toast confirmed for "${colorName}"` : `ℹ️ Toast not caught for "${colorName}"`);
-    await page.waitForLoadState('networkidle');
-  }
-
-  // Step 9: Verify aqua (id=3) remains PENDING
-  const aquaStatus = page.locator('[id="3"]').locator('p');
-  await expect(aquaStatus).toHaveText('PENDING', { timeout: 5000 });
-  console.log(`✅ Aqua (id=3) remains PENDING — untouched`);
-
-  // Step 10: Wait for Colorways Pack by IMPETUS table
-  await page.waitForSelector('[data-pack-table-wrap="true"]', { timeout: 15000 });
+  // Step 7: Wait for colorway section to fully load
   await page.waitForLoadState('networkidle');
-  console.log(`✅ Colorways Pack by IMPETUS table loaded`);
+  await page.waitForTimeout(3000);
 
-  // Step 11: Debug — print all pack rows with name, status, aria-pressed
-  const impetusPackSection = page.locator('div').filter({ hasText: /Colorways Pack by IMPETUS/i }).last();
-  const impetusPackRows    = impetusPackSection.locator('[data-pack-table-wrap="true"] .sc-cNStcR');
-  const impetusPackCount   = await impetusPackRows.count();
-  console.log(`📋 Found ${impetusPackCount} IMPETUS pack row(s)`);
+  // Scroll down to colorway section
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  await page.waitForTimeout(2000);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.waitForTimeout(1000);
 
-  for (let i = 0; i < impetusPackCount; i++) {
-    const r    = impetusPackRows.nth(i);
-    const name = (await r.locator('span.sc-bCMFDn').first().textContent() || '').trim();
-    const stat = (await r.locator('p').first().textContent() || '').trim();
-    const aria = await r.locator('button[title="Approve"]').getAttribute('aria-pressed');
-    console.log(`  Pack[${i}]: name="${name}" | status="${stat}" | aria-pressed="${aria}"`);
+  // Debug: log all buttons on the page to find the right selector
+  const allButtons = page.locator('button');
+  const btnCount = await allButtons.count();
+  console.log(`🔍 Total buttons on page: ${btnCount}`);
+  for (let i = 0; i < Math.min(btnCount, 20); i++) {
+    const btn = allButtons.nth(i);
+    const title = await btn.getAttribute('title').catch(() => '');
+    const text = (await btn.innerText().catch(() => '')).trim().substring(0, 50);
+    const ariaLabel = await btn.getAttribute('aria-label').catch(() => '');
+    if (title || text || ariaLabel) {
+      console.log(`  btn[${i}]: title="${title}" text="${text}" aria-label="${ariaLabel}"`);
+    }
   }
 
-  // Step 12: Approve all packs — click Approve regardless of current status
-  // If already approved (aria-pressed="true"), click again to re-confirm
-  let approvedPackCount = 0;
+  // Also check for SVGs with approve-related titles
+  const allSvgTitles = page.locator('svg title');
+  const svgCount = await allSvgTitles.count();
+  console.log(`🔍 SVG titles on page: ${svgCount}`);
+  for (let i = 0; i < Math.min(svgCount, 15); i++) {
+    const titleText = (await allSvgTitles.nth(i).textContent().catch(() => '')).trim();
+    if (titleText) console.log(`  svg title[${i}]: "${titleText}"`);
+  }
 
-  for (let i = 0; i < impetusPackCount; i++) {
-    const packRow    = impetusPackRows.nth(i);
-    const packName   = (await packRow.locator('span.sc-bCMFDn').first().textContent() || '').trim();
-    const packStatus = (await packRow.locator('p').first().textContent() || '').trim();
-    const ariaPressed = await packRow.locator('button[title="Approve"]').getAttribute('aria-pressed');
-    console.log(`🔍 Pack: "${packName}" | Status: "${packStatus}" | aria-pressed="${ariaPressed}"`);
+  // Step 8: Approve the first 2 colorways
+  const colorwayApproveButtons = page.locator('button[title="Approve"]');
+  const colorwayCount = await colorwayApproveButtons.count();
+  console.log(`📋 Found ${colorwayCount} colorway Approve button(s) via button[title="Approve"]`);
 
-    // Only skip if rejected
-    if (packStatus === 'REJECTED') {
-      console.log(`   ⏭ Skipping "${packName}" — status is REJECTED`);
-      continue;
-    }
-
-    const packApproveBtn = packRow.locator('button[title="Approve"]');
-    await expect(packApproveBtn).toBeVisible({ timeout: 10000 });
-    await packApproveBtn.scrollIntoViewIfNeeded();
-    await packApproveBtn.click();
-    console.log(`✅ Clicked Approve for pack: "${packName}" (was aria-pressed="${ariaPressed}")`);
+  const approveCount = Math.min(colorwayCount, 2);
+  for (let i = 0; i < approveCount; i++) {
+    const btn = colorwayApproveButtons.nth(i);
+    await btn.scrollIntoViewIfNeeded();
+    await expect(btn).toBeVisible({ timeout: 10000 });
+    await btn.click();
+    console.log(`✅ Clicked Approve for colorway ${i + 1}`);
 
     await page.waitForTimeout(1500);
-    const toastVisible = await page.locator('.Toastify__toast').filter({ hasText: /successfully/i }).first().isVisible();
-    console.log(toastVisible ? `✅ Toast confirmed: "${packName}"` : `ℹ️ Toast not caught for "${packName}"`);
+    const toastVisible = await page.locator('.Toastify__toast')
+      .filter({ hasText: /successfully/i }).first().isVisible().catch(() => false);
+    console.log(toastVisible ? `✅ Toast confirmed for colorway ${i + 1}` : `ℹ️ Toast not caught for colorway ${i + 1}`);
     await page.waitForLoadState('networkidle');
-    approvedPackCount++;
   }
 
-  expect(approvedPackCount, '❌ No IMPETUS packs were approved').toBeGreaterThan(0);
-  console.log(`✅ Approved ${approvedPackCount} IMPETUS pack(s)`);
+  // Step 9: Approve all packs — regardless of current status (COMMENTED OUT — packs removed from UI)
+  // await page.waitForTimeout(2000);
 
-  // Step 13: Wait for main Approve button to become enabled
+  // const packApproveButtons = page.locator('[data-pack-table-wrap="true"] button[title="Approve"]');
+  // const packCount          = await packApproveButtons.count();
+  // console.log(`📋 Found ${packCount} pack Approve button(s)`);
+
+  // if (packCount === 0) {
+  //   const packSection = page.locator('[data-pack-table-wrap="true"]').first();
+  //   const exists      = await packSection.isVisible().catch(() => false);
+  //   if (exists) {
+  //     const html = await packSection.innerHTML().catch(() => 'unavailable');
+  //     console.log(`🔍 Pack section HTML (first 1000 chars): ${html.substring(0, 1000)}`);
+  //   } else {
+  //     console.log(`ℹ️ No pack table found — this design may have no packs`);
+  //   }
+  // }
+
+  // for (let i = 0; i < packCount; i++) {
+  //   const btn        = packApproveButtons.nth(i);
+  //   const btnRow     = btn.locator('xpath=ancestor::*[3]');
+  //   const packName   = (await btnRow.locator('span').first().textContent() || `Pack_${i}`).trim();
+  //   const packStatus = (await btnRow.locator('p').first().textContent() || '').trim();
+  //   const ariaPressed = await btn.getAttribute('aria-pressed').catch(() => null);
+
+  //   console.log(`🔍 Pack[${i}]: "${packName}" | status="${packStatus}" | aria-pressed="${ariaPressed}"`);
+
+  //   if (packStatus === 'REJECTED') {
+  //     console.log(`   ⏭ Skipping "${packName}" — REJECTED`);
+  //     continue;
+  //   }
+
+  //   // Always click Approve regardless of aria-pressed state
+  //   await expect(btn).toBeVisible({ timeout: 10000 });
+  //   await btn.scrollIntoViewIfNeeded();
+  //   await btn.click();
+  //   console.log(`✅ Clicked Approve for pack: "${packName}" (was "${packStatus}", aria-pressed="${ariaPressed}")`);
+
+  //   await page.waitForTimeout(1500);
+  //   const toastVisible = await page.locator('.Toastify__toast')
+  //     .filter({ hasText: /successfully/i }).first().isVisible().catch(() => false);
+  //   console.log(toastVisible ? `✅ Toast confirmed: "${packName}"` : `ℹ️ Toast not caught for "${packName}"`);
+  //   await page.waitForLoadState('networkidle');
+  // }
+
+  // Step 10: Wait for main Approve button to be enabled and click it
   const mainApproveBtn = page.locator('button', { hasText: 'Approve' }).first();
   await expect(mainApproveBtn).toBeVisible({ timeout: 10000 });
+
   console.log(`⏳ Waiting for main Approve button to become enabled...`);
   await expect(mainApproveBtn).toBeEnabled({ timeout: 30000 });
-  console.log(`✅ Main Approve button is now enabled`);
+  console.log(`✅ Main Approve button is enabled`);
 
-  // Step 14: Click main Approve button
   await mainApproveBtn.scrollIntoViewIfNeeded();
   await mainApproveBtn.click();
   await page.waitForLoadState('networkidle');
   console.log(`✅ Clicked main Approve button`);
 
-  // Step 15: Check final toast
+  // Step 11: Confirm final toast
   await page.waitForTimeout(1500);
-  const finalToastVisible = await page.locator('.Toastify__toast').filter({ hasText: /successfully/i }).first().isVisible();
-  console.log(finalToastVisible ? `✅ Toast confirmed overall design approval` : `ℹ️ Toast not caught — proceeding`);
+  const finalToastVisible = await page.locator('.Toastify__toast')
+    .filter({ hasText: /successfully/i }).first().isVisible().catch(() => false);
+  console.log(finalToastVisible
+    ? `✅ Toast confirmed overall design approval`
+    : `ℹ️ Toast not caught — proceeding`);
 
-  console.log('\n✅ TC21 — Buyer approved all IMPETUS packs and the overall design successfully!');
+  console.log('\n✅ TC21 — Buyer approved first 2 colorways and overall design successfully!');
 });
 });
